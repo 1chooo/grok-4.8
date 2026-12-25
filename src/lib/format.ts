@@ -27,6 +27,13 @@ export function formatCompactEt(iso: string, locale: Locale): string {
   }).format(date)
 }
 
+export function formatMonthEt(iso: string, locale: Locale): string {
+  return new Intl.DateTimeFormat(intlLocale(locale), {
+    timeZone: 'America/New_York',
+    month: 'short',
+  }).format(new Date(iso))
+}
+
 export function formatShortDate(isoDate: string, locale: Locale): string {
   const date = new Date(`${isoDate}T12:00:00-05:00`)
   return new Intl.DateTimeFormat(intlLocale(locale), {

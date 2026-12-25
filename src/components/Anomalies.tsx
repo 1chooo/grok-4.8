@@ -28,7 +28,7 @@ export function Anomalies({ anomalies, events, locale }: AnomaliesProps) {
             const open = openId === anomaly.id
 
             return (
-              <div key={anomaly.id} className="anomaly-card">
+              <div key={anomaly.id} className="anomaly-card" data-open={open}>
                 <button
                   type="button"
                   className="anomaly-toggle"
