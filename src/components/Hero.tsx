@@ -38,7 +38,7 @@ export function Hero({ data, locale, holdCount, onHold, toast }: HeroProps) {
 
       <div className="page-shell pointer-events-none relative z-10 flex min-h-[calc(100svh-4.35rem)] flex-col items-center justify-center py-16 text-center sm:py-20">
         <div className="rise flex flex-col items-center gap-4">
-          <div className="inline-flex items-center gap-2 rounded-full bg-red-500/12 px-2.5 py-1 font-mono text-[0.7rem] text-red-400">
+          <div className="hero-status" role="status">
             <span className="status-dot" aria-hidden />
             <span>{t('scrubbed', locale)}</span>
           </div>
