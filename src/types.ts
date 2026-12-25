@@ -4,7 +4,7 @@ export type EventStamp = 'scrubbed' | 'new_promise' | 'flipflop' | 'perk'
 export type EventType = 'promise' | 'tease' | 'admission' | 'walkback' | 'perk'
 export type Outcome = 'pending' | 'missed' | 'kept' | 'superseded' | 'n/a'
 
-export type PersonFilter = 'all' | 'elon' | 'sui' | 'poteto' | 'perks'
+export type PersonFilter = 'all' | 'elon' | 'sui' | 'poteto' | 'grok' | 'perks'
 export type StampFilter = 'all' | EventStamp
 
 export interface PromisedWindow {
