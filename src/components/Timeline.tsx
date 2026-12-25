@@ -162,6 +162,16 @@ export function Timeline({ events, people, locale }: TimelineProps) {
     resetView()
   }
 
+  function clearFilters() {
+    setPersonFilter('all')
+    setStampFilter('all')
+    setMonthFilter('all')
+    resetView()
+  }
+
+  const filtersClear =
+    personFilter === 'all' && stampFilter === 'all' && monthFilter === 'all'
+
   const personLabel = (id: PersonFilter) =>
     id === 'all' ? t('all', locale) : id === 'perks' ? t('perks', locale) : id.toUpperCase()
 
@@ -225,11 +235,15 @@ export function Timeline({ events, people, locale }: TimelineProps) {
                     key={`person-${id}`}
                     type="button"
                     className="filter-chip"
-                    data-active={personFilter === id}
-                    onClick={() => updatePersonFilter(id)}
+                    data-active={id === 'all' ? filtersClear : personFilter === id}
+                    onClick={() =>
+                      id === 'all' ? clearFilters() : updatePersonFilter(id)
+                    }
                   >
                     {personLabel(id)}
-                    <span className="chip-count">{personCounts.get(id) ?? 0}</span>
+                    <span className="chip-count">
+                      {id === 'all' ? sorted.length : (personCounts.get(id) ?? 0)}
+                    </span>
                   </button>
                 ))}
                 <span className="log-pill-split" aria-hidden />
@@ -314,20 +328,18 @@ export function Timeline({ events, people, locale }: TimelineProps) {
                           </button>
 
                           {open ? (
-                            <>
-                              <p className="mt-2 text-sm leading-relaxed text-[var(--color-mute)]">
-                                {localize(locale, event.note_en, event.note_zh, event.note_zh_cn)}
-                              </p>
-                              <a
-                                href={event.url}
-                                target="_blank"
-                                rel="noreferrer"
-                                className="mt-1 inline-flex min-h-8 items-center font-mono text-xs text-[var(--color-mute)] hover:text-[var(--color-ink)]"
-                              >
-                                {t('viewReceipt', locale)}
-                              </a>
-                            </>
+                            <p className="mt-2 text-sm leading-relaxed text-[var(--color-mute)]">
+                              {localize(locale, event.note_en, event.note_zh, event.note_zh_cn)}
+                            </p>
                           ) : null}
+                          <a
+                            href={event.url}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="log-receipt-link"
+                          >
+                            {t('viewReceipt', locale)}
+                          </a>
                         </article>
                       </li>
                     )
