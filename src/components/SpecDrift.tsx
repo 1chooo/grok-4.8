@@ -19,10 +19,13 @@ export function SpecDrift({ items, locale }: SpecDriftProps) {
         <ol className="grid grid-cols-2 gap-2">
           {items.map((item, index) => {
             const latest = index === items.length - 1
+            const spanFull = latest && items.length % 2 === 1
             return (
               <li
                 key={item.id}
-                className="rounded-2xl border border-[var(--color-line)] bg-[var(--color-surface)] px-3.5 py-3"
+                className={`rounded-2xl border border-[var(--color-line)] bg-[var(--color-surface)] px-3.5 py-3${
+                  spanFull ? ' col-span-2' : ''
+                }`}
               >
                 <p className="font-mono text-xs text-[var(--color-mute)]">
                   {formatShortDate(item.date, locale)}
