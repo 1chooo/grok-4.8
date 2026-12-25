@@ -1,25 +1,9 @@
 import { useEffect, useRef } from 'react'
+import { BAYER_8, ditherColor } from '../lib/bayer'
 
 interface SnowdriftProps {
   enabled: boolean
 }
-
-const BAYER_8 = [
-  [0, 32, 8, 40, 2, 34, 10, 42],
-  [48, 16, 56, 24, 50, 18, 58, 26],
-  [12, 44, 4, 36, 14, 46, 6, 38],
-  [60, 28, 52, 20, 62, 30, 54, 22],
-  [3, 35, 11, 43, 1, 33, 9, 41],
-  [51, 19, 59, 27, 49, 17, 57, 25],
-  [15, 47, 7, 39, 13, 45, 5, 37],
-  [63, 31, 55, 23, 61, 29, 53, 21],
-].map((row) => row.map((value) => (value + 0.5) / 64))
-
-const STOPS = [
-  { t: 0, r: 71, g: 85, b: 105 },
-  { t: 0.46, r: 203, g: 213, b: 225 },
-  { t: 1, r: 255, g: 255, b: 255 },
-] as const
 
 const FPS = 28
 const FRAME_MS = 1000 / FPS
@@ -57,19 +41,6 @@ export function Snowdrift({ enabled }: SnowdriftProps) {
         0.055 * Math.sin(nx * Math.PI * 4.7 - time * 0.19) +
         0.028 * Math.sin(nx * Math.PI * 8.6 + time * 0.41)
       )
-    }
-
-    const colorFor = (brightness: number) => {
-      const t = Math.min(1, Math.max(0, brightness))
-      const next = STOPS.find((stop) => t <= stop.t) ?? STOPS[STOPS.length - 1]
-      const prev = [...STOPS].reverse().find((stop) => t >= stop.t) ?? STOPS[0]
-      const span = next.t - prev.t || 1
-      const mix = (t - prev.t) / span
-      return {
-        r: Math.round(prev.r + (next.r - prev.r) * mix),
-        g: Math.round(prev.g + (next.g - prev.g) * mix),
-        b: Math.round(prev.b + (next.b - prev.b) * mix),
-      }
     }
 
     const resize = () => {
@@ -127,7 +98,7 @@ export function Snowdrift({ enabled }: SnowdriftProps) {
           const threshold = BAYER_8[row % 8][col % 8]
           if (field < threshold) continue
 
-          const { r, g, b } = colorFor(field)
+          const { r, g, b } = ditherColor(field)
           const alpha = Math.round(70 + field * 170)
           ctx.fillStyle = `rgba(${r}, ${g}, ${b}, ${alpha / 255})`
           ctx.fillRect(x, y, dot, dot)

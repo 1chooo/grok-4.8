@@ -4,6 +4,7 @@ import { localize } from '../lib/localize'
 import { pad2, useMissionElapsed } from '../hooks/useMissionElapsed'
 import type { Locale, PromisesData } from '../types'
 import { HeroCards } from './HeroCards'
+import { HeroDither } from './HeroDither'
 
 interface HeroProps {
   data: PromisesData
@@ -32,6 +33,7 @@ export function Hero({ data, locale, holdCount, onHold, toast }: HeroProps) {
 
   return (
     <section className="hero-stage relative overflow-hidden border-b border-[var(--color-line)]">
+      <HeroDither />
       <HeroCards events={data.events} people={data.people} locale={locale} />
 
       <div className="page-shell pointer-events-none relative z-10 flex min-h-[calc(100svh-4.35rem)] flex-col items-center justify-center py-16 text-center sm:py-20">
