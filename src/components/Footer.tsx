@@ -13,10 +13,10 @@ const REPO_URL = 'https://github.com/1chooo/grok-4.8'
 
 export function Footer({ locale }: FooterProps) {
   return (
-    <footer className="pt-10 pb-8 sm:pt-12">
-      <div className="page-shell">
-        <div className="panel flex flex-col gap-4 p-4 sm:flex-row sm:items-center sm:justify-between sm:p-5">
-          <p className="text-lg font-semibold tracking-tight text-[var(--color-ink)]">
+    <footer className="pt-6 pb-6 sm:pt-8">
+      <div className="dash-shell">
+        <div className="panel flex flex-col gap-3 p-4 sm:flex-row sm:items-center sm:justify-between">
+          <p className="text-base font-semibold tracking-tight text-[var(--color-ink)]">
             {t('contribute', locale)}
           </p>
           <div className="flex flex-wrap gap-2">
@@ -39,7 +39,7 @@ export function Footer({ locale }: FooterProps) {
           </div>
         </div>
 
-        <div className="mt-6 space-y-2 text-sm leading-relaxed text-[var(--color-mute)]">
+        <div className="mt-4 space-y-1.5 text-sm leading-relaxed text-[var(--color-mute)]">
           <p>{t('footerDisclaimer', locale)}</p>
           <p>
             <a

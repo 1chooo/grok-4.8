@@ -74,6 +74,51 @@ export const copy = {
     'zh-TW': '任務日誌',
     'zh-CN': '任务日志',
   },
+  overview: {
+    en: 'Overview',
+    'zh-TW': '總覽',
+    'zh-CN': '总览',
+  },
+  historyTab: {
+    en: 'History',
+    'zh-TW': '歷代',
+    'zh-CN': '历代',
+  },
+  logTab: {
+    en: 'Log',
+    'zh-TW': '日誌',
+    'zh-CN': '日志',
+  },
+  trackRecord: {
+    en: 'Forecast vs. actual',
+    'zh-TW': '歷代預告 vs. 實際發佈',
+    'zh-CN': '历代预告 vs. 实际发布',
+  },
+  trackModel: {
+    en: 'Model',
+    'zh-TW': '模型',
+    'zh-CN': '模型',
+  },
+  trackPreview: {
+    en: 'Preview',
+    'zh-TW': '發預告',
+    'zh-CN': '发预告',
+  },
+  trackExpected: {
+    en: 'Expected',
+    'zh-TW': '預計發佈',
+    'zh-CN': '预计发布',
+  },
+  trackActual: {
+    en: 'Actual',
+    'zh-TW': '實際發佈',
+    'zh-CN': '实际发布',
+  },
+  trackNote: {
+    en: 'Beijing Time and public release records, compiled through Dec 24, 2026 from',
+    'zh-TW': '日期按北京時間與公開發佈紀錄，截至 2026.12.24，整理自',
+    'zh-CN': '日期按北京时间与公开发布记录，截至 2026.12.24，整理自',
+  },
   all: {
     en: 'All',
     'zh-TW': '全部',
@@ -126,6 +171,16 @@ export const copy = {
     'zh-TW': '此篩選下無事件。',
     'zh-CN': '此筛选下无事件。',
   },
+  showAll: {
+    en: 'Show all',
+    'zh-TW': '顯示全部',
+    'zh-CN': '显示全部',
+  },
+  showLess: {
+    en: 'Show less',
+    'zh-TW': '收合',
+    'zh-CN': '收起',
+  },
   footerDisclaimer: {
     en: 'Unofficial parody tracker. Not affiliated with SpaceX, SpaceXSI, or xAI.',
     'zh-TW': '非官方迷因追蹤站，與 SpaceX、SpaceXSI、xAI 無關。',
@@ -155,6 +210,12 @@ export function hypeHeadline(days: number, locale: Locale): string {
   if (locale === 'zh-TW') return `已經吹牛 ${days} 天了`
   if (locale === 'zh-CN') return `已经吹牛 ${days} 天了`
   return `${days} days of Grok 4.8 hype.`
+}
+
+export function showAllLabel(count: number, locale: Locale): string {
+  if (locale === 'zh-TW') return `顯示全部 ${count} 則收據`
+  if (locale === 'zh-CN') return `显示全部 ${count} 条收据`
+  return `Show all ${count} receipts`
 }
 
 export const holdToasts = [

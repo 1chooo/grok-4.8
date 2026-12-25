@@ -92,3 +92,28 @@ export interface PromisesData {
   anomalies: Anomaly[]
   events: PromiseEvent[]
 }
+
+export type TrackRecordStatus = 'late' | 'waiting' | 'pivoted'
+
+export interface TrackRecordRow {
+  id: string
+  model: string
+  preview_en: string
+  preview_zh: string
+  preview_zh_cn: string
+  expected_en: string
+  expected_zh: string
+  expected_zh_cn: string
+  actual_en: string
+  actual_zh: string
+  actual_zh_cn: string
+  delta: string | null
+  status: TrackRecordStatus
+}
+
+export interface TrackRecordData {
+  source_handle: string
+  source_url: string
+  as_of: string
+  rows: TrackRecordRow[]
+}
