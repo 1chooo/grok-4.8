@@ -4,21 +4,31 @@ import { Footer } from './components/Footer'
 import { Hero } from './components/Hero'
 import { Scoreboard } from './components/Scoreboard'
 import { SiteHeader } from './components/SiteHeader'
+import { Snowfall } from './components/Snowfall'
 import { SpecDrift } from './components/SpecDrift'
 import { Timeline } from './components/Timeline'
 import { useHoldCounter } from './hooks/useHoldCounter'
 import { useLocale } from './hooks/useLocale'
+import { useSnow } from './hooks/useSnow'
 import type { PromisesData } from './types'
 
 const data = promisesData as PromisesData
 
 export default function App() {
-  const { locale, toggle } = useLocale()
-  const { count, hold, toast } = useHoldCounter(locale)
+  const { locale, setLocale, locales } = useLocale()
+  const { count, hold, toast } = useHoldCounter()
+  const { enabled: snowEnabled, toggle: toggleSnow } = useSnow()
 
   return (
     <div id="top" className="min-h-screen">
-      <SiteHeader locale={locale} onToggleLocale={toggle} />
+      <Snowfall enabled={snowEnabled} />
+      <SiteHeader
+        locale={locale}
+        locales={locales}
+        onSetLocale={setLocale}
+        snowEnabled={snowEnabled}
+        onToggleSnow={toggleSnow}
+      />
       <main>
         <Hero
           data={data}

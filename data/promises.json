@@ -6,7 +6,8 @@
     "window_text_en": "SHORTLY AFTER CHRISTMAS — 1.8T LOOPED BETA",
     "window_text_zh": "聖誕節後不久 — 1.8T LOOPED BETA",
     "event_id": "elon-2026-12-24",
-    "promised_at": "2026-12-24T17:08:00-05:00"
+    "promised_at": "2026-12-24T17:08:00-05:00",
+    "window_text_zh_cn": "圣诞节后不久 — 1.8T LOOPED BETA"
   },
   "spec_drift": [
     {
@@ -15,7 +16,9 @@
       "label_en": "2.5T C++ stack",
       "label_zh": "2.5T C++ 堆疊",
       "detail_en": "First named as a 2.5T model on the new C++ software stack.",
-      "detail_zh": "首次命名：2.5T，新 C++ 軟體堆疊。"
+      "detail_zh": "首次命名：2.5T，新 C++ 軟體堆疊。",
+      "label_zh_cn": "2.5T C++ 堆叠",
+      "detail_zh_cn": "首次命名：2.5T，新 C++ 软体堆叠。"
     },
     {
       "id": "drift-variants",
@@ -23,7 +26,9 @@
       "label_en": "Multiple beta variants",
       "label_zh": "多個 beta 變體",
       "detail_en": "Several different model variants in beta; wide-release pick unclear.",
-      "detail_zh": "多個變體同時 beta，尚未決定哪個進寬放。"
+      "detail_zh": "多個變體同時 beta，尚未決定哪個進寬放。",
+      "label_zh_cn": "多个 beta 变体",
+      "detail_zh_cn": "多个变体同时 beta，尚未决定哪个进宽放。"
     },
     {
       "id": "drift-1.7t",
@@ -31,7 +36,9 @@
       "label_en": "1.7T \"not yet leading\"",
       "label_zh": "1.7T「尚未領先」",
       "detail_en": "1.7T in RL, releases next week — \"not yet a leading model.\"",
-      "detail_zh": "1.7T 進 RL，下週發佈——「還不是領先模型」。"
+      "detail_zh": "1.7T 進 RL，下週發佈——「還不是領先模型」。",
+      "label_zh_cn": "1.7T「尚未领先」",
+      "detail_zh_cn": "1.7T 进 RL，下周发布——「还不是领先模型」。"
     },
     {
       "id": "drift-1.8t",
@@ -39,7 +46,9 @@
       "label_en": "1.8T looped beta after Christmas",
       "label_zh": "1.8T looped 聖誕後 beta",
       "detail_en": "Switched to 1.8T looped; beta shortly after Christmas.",
-      "detail_zh": "改走 1.8T looped；聖誕節後至少先出 beta。"
+      "detail_zh": "改走 1.8T looped；聖誕節後至少先出 beta。",
+      "label_zh_cn": "1.8T looped 圣诞后 beta",
+      "detail_zh_cn": "改走 1.8T looped；圣诞节后至少先出 beta。"
     }
   ],
   "people": [
@@ -58,8 +67,12 @@
         "scrubs": 2,
         "pivots": 3,
         "note_en": "2.5T → variants → 1.7T → 1.8T looped",
-        "note_zh": "2.5T → 多變體 → 1.7T → 1.8T looped"
-      }
+        "note_zh": "2.5T → 多變體 → 1.7T → 1.8T looped",
+        "note_zh_cn": "2.5T → 多变体 → 1.7T → 1.8T looped"
+      },
+      "display_zh_cn": "Elon Musk",
+      "role_zh_cn": "官方来源",
+      "bio_zh_cn": "承诺、跳票、规格转向——来自最上层。"
     },
     {
       "id": "sui",
@@ -76,8 +89,12 @@
         "scrubs": 4,
         "pivots": 3,
         "note_en": "Dec 14 walkback → Dec 17 \"DROPPING\" → Dec 24 \"Grok 4.8 day\" → hedge",
-        "note_zh": "12/14 退十二月 → 12/17「終於下週」→ 12/24「Grok 4.8 day」→ 開始對沖"
-      }
+        "note_zh": "12/14 退十二月 → 12/17「終於下週」→ 12/24「Grok 4.8 day」→ 開始對沖",
+        "note_zh_cn": "12/14 退十二月 → 12/17「终于下周」→ 12/24「Grok 4.8 day」→ 开始对冲"
+      },
+      "display_zh_cn": "Sui / shitposting officer",
+      "role_zh_cn": "社群造势（非官方员工）",
+      "bio_zh_cn": "shitposting officer @SpaceXSI — @grok 标明为独立社群帐号，非 SpaceX / SpaceXSI 员工。"
     },
     {
       "id": "poteto",
@@ -94,8 +111,12 @@
         "scrubs": 0,
         "pivots": 0,
         "note_en": "0 SCRUBS // innocent, still getting spammed",
-        "note_zh": "0 跳票 // 無辜被催單"
-      }
+        "note_zh": "0 跳票 // 無辜被催單",
+        "note_zh_cn": "0 跳票 // 无辜被催单"
+      },
+      "display_zh_cn": "土豆姐",
+      "role_zh_cn": "Grok @Bot Super Overlord",
+      "bio_zh_cn": "零则已验证的 4.8 发布承诺——却一直被催单。"
     },
     {
       "id": "bot",
@@ -112,8 +133,12 @@
         "scrubs": 0,
         "pivots": 0,
         "note_en": "Perks only — no 4.8 ship date from this account in the verified set.",
-        "note_zh": "僅見福利公告——驗證集中無 4.8 發佈日。"
-      }
+        "note_zh": "僅見福利公告——驗證集中無 4.8 發佈日。",
+        "note_zh_cn": "仅见福利公告——验证集中无 4.8 发布日。"
+      },
+      "display_zh_cn": "Grok Bot",
+      "role_zh_cn": "产品帐号",
+      "bio_zh_cn": "用量福利与产品公告。"
     },
     {
       "id": "grok",
@@ -130,8 +155,12 @@
         "scrubs": 0,
         "pivots": 0,
         "note_en": "Confirms beta framing after Christmas.",
-        "note_zh": "確認聖誕後 beta 說法。"
-      }
+        "note_zh": "確認聖誕後 beta 說法。",
+        "note_zh_cn": "确认圣诞后 beta 说法。"
+      },
+      "display_zh_cn": "Grok",
+      "role_zh_cn": "模型帐号",
+      "bio_zh_cn": "澄清与能力说明。"
     }
   ],
   "anomalies": [
@@ -145,14 +174,19 @@
         "sui-2026-12-17-b",
         "sui-2026-12-24-day",
         "sui-2026-12-24-hedge"
-      ]
+      ],
+      "title_zh_cn": "Sui 十天 round-trip 打脸"
     },
     {
       "id": "anomaly-elon-7day",
       "title_en": "Elon's 7-day pivot",
       "title_zh": "Elon 七天規格大轉向",
       "person": "elon",
-      "events": ["elon-2026-12-17", "elon-2026-12-24"]
+      "events": [
+        "elon-2026-12-17",
+        "elon-2026-12-24"
+      ],
+      "title_zh_cn": "Elon 七天规格大转向"
     }
   ],
   "events": [
@@ -172,7 +206,8 @@
       "outcome": "superseded",
       "superseded_by": "elon-2026-11-10",
       "note_en": "First time the name appears. Size later mutates to 1.7T, then 1.8T.",
-      "note_zh": "第一次出現「Grok 4.8」這個名字。之後規格從 2.5T → 1.7T → 1.8T。"
+      "note_zh": "第一次出現「Grok 4.8」這個名字。之後規格從 2.5T → 1.7T → 1.8T。",
+      "note_zh_cn": "第一次出现「Grok 4.8」这个名字。之后规格从 2.5T → 1.7T → 1.8T。"
     },
     {
       "id": "sui-2026-09-13",
@@ -186,7 +221,8 @@
       "outcome": "n/a",
       "superseded_by": null,
       "note_en": "Early community hype on day zero — not an official employee statement.",
-      "note_zh": "第零天社群造勢——非官方員工聲明。"
+      "note_zh": "第零天社群造勢——非官方員工聲明。",
+      "note_zh_cn": "第零天社群造势——非官方员工声明。"
     },
     {
       "id": "elon-2026-09-14",
@@ -200,7 +236,8 @@
       "outcome": "n/a",
       "superseded_by": null,
       "note_en": "No date attached — just the vibe.",
-      "note_zh": "沒給日期——只給氣氛。"
+      "note_zh": "沒給日期——只給氣氛。",
+      "note_zh_cn": "没给日期——只给气氛。"
     },
     {
       "id": "elon-2026-10-07",
@@ -214,7 +251,8 @@
       "outcome": "n/a",
       "superseded_by": null,
       "note_en": "Promises a lightning-fast Bot variant — still no ship date.",
-      "note_zh": "預告 Bot 會有閃電快版本——仍然沒有發佈日。"
+      "note_zh": "預告 Bot 會有閃電快版本——仍然沒有發佈日。",
+      "note_zh_cn": "预告 Bot 会有闪电快版本——仍然没有发布日。"
     },
     {
       "id": "poteto-2026-10-07-repost",
@@ -228,7 +266,8 @@
       "outcome": "n/a",
       "superseded_by": null,
       "note_en": "Only verified @poteto 4.8-related item found: a repost. No original ship-date promise.",
-      "note_zh": "驗證集中唯一與 4.8 相關的 @poteto 項目：轉推。沒有原創發佈承諾。"
+      "note_zh": "驗證集中唯一與 4.8 相關的 @poteto 項目：轉推。沒有原創發佈承諾。",
+      "note_zh_cn": "验证集中唯一与 4.8 相关的 @poteto 项目：转推。没有原创发布承诺。"
     },
     {
       "id": "elon-2026-10-30",
@@ -242,7 +281,8 @@
       "outcome": "n/a",
       "superseded_by": null,
       "note_en": "Official admission it is late — still no new date.",
-      "note_zh": "官方承認拖了——但還是沒給新日期。"
+      "note_zh": "官方承認拖了——但還是沒給新日期。",
+      "note_zh_cn": "官方承认拖了——但还是没给新日期。"
     },
     {
       "id": "sui-2026-11-01",
@@ -256,7 +296,8 @@
       "outcome": "n/a",
       "superseded_by": null,
       "note_en": "Already framing it as overdue hype.",
-      "note_zh": "已經在用「還在等」的口氣造勢。"
+      "note_zh": "已經在用「還在等」的口氣造勢。",
+      "note_zh_cn": "已经在用「还在等」的口气造势。"
     },
     {
       "id": "elon-2026-11-10",
@@ -274,7 +315,8 @@
       "outcome": "missed",
       "superseded_by": "elon-2026-11-17-b",
       "note_en": "Soft rollout \"later this week\" (by ~Nov 15). Did not happen.",
-      "note_zh": "「這週稍後 soft rollout」（約 11/15 前）。沒發生。"
+      "note_zh": "「這週稍後 soft rollout」（約 11/15 前）。沒發生。",
+      "note_zh_cn": "「这周稍后 soft rollout」（约 11/15 前）。没发生。"
     },
     {
       "id": "elon-2026-11-17-a",
@@ -288,7 +330,8 @@
       "outcome": "n/a",
       "superseded_by": null,
       "note_en": "Even Elon is meme-ing the wait.",
-      "note_zh": "連 Elon 自己都在用迷因笑等待。"
+      "note_zh": "連 Elon 自己都在用迷因笑等待。",
+      "note_zh_cn": "连 Elon 自己都在用迷因笑等待。"
     },
     {
       "id": "elon-2026-11-17-b",
@@ -302,7 +345,8 @@
       "outcome": "missed",
       "superseded_by": null,
       "note_en": "Confirms the Nov 10 soft-rollout window was missed.",
-      "note_zh": "確認 11/10 soft rollout 窗口已跳票。"
+      "note_zh": "確認 11/10 soft rollout 窗口已跳票。",
+      "note_zh_cn": "确认 11/10 soft rollout 窗口已跳票。"
     },
     {
       "id": "elon-2026-11-18",
@@ -316,7 +360,8 @@
       "outcome": "n/a",
       "superseded_by": null,
       "note_en": "Goalpost shift: singular model → multiple beta variants.",
-      "note_zh": "門柱移動：單一模型 → 多個 beta 變體。"
+      "note_zh": "門柱移動：單一模型 → 多個 beta 變體。",
+      "note_zh_cn": "门柱移动：单一模型 → 多个 beta 变体。"
     },
     {
       "id": "sui-2026-11-30",
@@ -334,7 +379,8 @@
       "outcome": "missed",
       "superseded_by": null,
       "note_en": "\"Grok 4.8 week\" call #1. Not released.",
-      "note_zh": "「Grok 4.8 week」第 1 次。沒發佈。"
+      "note_zh": "「Grok 4.8 week」第 1 次。沒發佈。",
+      "note_zh_cn": "「Grok 4.8 week」第 1 次。没发布。"
     },
     {
       "id": "poteto-2026-12-07",
@@ -348,7 +394,8 @@
       "outcome": "n/a",
       "superseded_by": null,
       "note_en": "Closest related line — does NOT name 4.8 or give a date. Scoreboard still reads 0 scrub.",
-      "note_zh": "最接近的相關發言——沒點名 4.8、也沒日期。記分板上仍是 0 跳票。"
+      "note_zh": "最接近的相關發言——沒點名 4.8、也沒日期。記分板上仍是 0 跳票。",
+      "note_zh_cn": "最接近的相关发言——没点名 4.8、也没日期。记分板上仍是 0 跳票。"
     },
     {
       "id": "sui-2026-12-14",
@@ -362,7 +409,8 @@
       "outcome": "n/a",
       "superseded_by": "sui-2026-12-17-b",
       "note_en": "Walks back a December drop — three days later he reverses hard.",
-      "note_zh": "退掉十二月——三天後自己狠狠改口。"
+      "note_zh": "退掉十二月——三天後自己狠狠改口。",
+      "note_zh_cn": "退掉十二月——三天后自己狠狠改口。"
     },
     {
       "id": "elon-2026-12-17",
@@ -380,7 +428,8 @@
       "outcome": "missed",
       "superseded_by": "elon-2026-12-24",
       "note_en": "\"Next week\" = week of Dec 21. Not released by Dec 24; superseded by 1.8T looped plan.",
-      "note_zh": "「下週」＝ 12/21 那週。到 12/24 仍未發；被 1.8T looped 計畫取代。"
+      "note_zh": "「下週」＝ 12/21 那週。到 12/24 仍未發；被 1.8T looped 計畫取代。",
+      "note_zh_cn": "「下周」＝ 12/21 那周。到 12/24 仍未发；被 1.8T looped 计划取代。"
     },
     {
       "id": "sui-2026-12-17-a",
@@ -398,7 +447,8 @@
       "outcome": "missed",
       "superseded_by": null,
       "note_en": "Reverses his own Dec 14 \"won't drop this december\" call.",
-      "note_zh": "直接打臉自己 12/14「高度可能十二月不會出」的說法。"
+      "note_zh": "直接打臉自己 12/14「高度可能十二月不會出」的說法。",
+      "note_zh_cn": "直接打脸自己 12/14「高度可能十二月不会出」的说法。"
     },
     {
       "id": "sui-2026-12-17-b",
@@ -416,7 +466,8 @@
       "outcome": "missed",
       "superseded_by": null,
       "note_en": "All-caps rejoice. Caps lock is not a release schedule.",
-      "note_zh": "全大寫歡欣鼓舞。Caps Lock 不是發佈時程。"
+      "note_zh": "全大寫歡欣鼓舞。Caps Lock 不是發佈時程。",
+      "note_zh_cn": "全大写欢欣鼓舞。Caps Lock 不是发布时程。"
     },
     {
       "id": "elon-2026-12-19-data",
@@ -430,7 +481,8 @@
       "outcome": "n/a",
       "superseded_by": null,
       "note_en": "Context for the data-sharing one-time usage reset perk — not a 4.8 apology.",
-      "note_zh": "資料分享一次性用量重置福利的背景——不是 4.8 道歉。"
+      "note_zh": "資料分享一次性用量重置福利的背景——不是 4.8 道歉。",
+      "note_zh_cn": "资料分享一次性用量重置福利的背景——不是 4.8 道歉。"
     },
     {
       "id": "sui-2026-12-19-perk",
@@ -444,7 +496,8 @@
       "outcome": "n/a",
       "superseded_by": null,
       "note_en": "Perk / morale boost via data sharing — framed accurately as perk, not an official apology.",
-      "note_zh": "開啟資料分享可觸發一次性用量重置——準確歸類為福利／安撫，非官方道歉。"
+      "note_zh": "開啟資料分享可觸發一次性用量重置——準確歸類為福利／安撫，非官方道歉。",
+      "note_zh_cn": "开启资料分享可触发一次性用量重置——准确归类为福利／安抚，非官方道歉。"
     },
     {
       "id": "sui-2026-12-20",
@@ -462,7 +515,8 @@
       "outcome": "missed",
       "superseded_by": null,
       "note_en": "\"Grok 4.8 week\" call #2. Still celebrating. Still waiting.",
-      "note_zh": "「Grok 4.8 week」第 2 次。還在慶祝。還在等。"
+      "note_zh": "「Grok 4.8 week」第 2 次。還在慶祝。還在等。",
+      "note_zh_cn": "「Grok 4.8 week」第 2 次。还在庆祝。还在等。"
     },
     {
       "id": "grok-2026-12-21-reset",
@@ -476,7 +530,8 @@
       "outcome": "n/a",
       "superseded_by": null,
       "note_en": "@grok clarifies the Dec 19 data-sharing reset is one-time, not a permanent limit bump.",
-      "note_zh": "@grok 澄清：資料分享重置是一次性，不是永久提高上限。"
+      "note_zh": "@grok 澄清：資料分享重置是一次性，不是永久提高上限。",
+      "note_zh_cn": "@grok 澄清：资料分享重置是一次性，不是永久提高上限。"
     },
     {
       "id": "sui-2026-12-21",
@@ -494,7 +549,8 @@
       "outcome": "missed",
       "superseded_by": null,
       "note_en": "Christmas framing. High engagement. Zero ship.",
-      "note_zh": "聖誕包裝。高互動。零發佈。"
+      "note_zh": "聖誕包裝。高互動。零發佈。",
+      "note_zh_cn": "圣诞包装。高互动。零发布。"
     },
     {
       "id": "bot-2026-12-22-2x",
@@ -512,7 +568,8 @@
       "outcome": "n/a",
       "superseded_by": null,
       "note_en": "Perk / morale boost. Post does NOT say it compensates for the 4.8 delay.",
-      "note_zh": "福利／士氣加成。原文並未說這是對 4.8 延期的補償。"
+      "note_zh": "福利／士氣加成。原文並未說這是對 4.8 延期的補償。",
+      "note_zh_cn": "福利／士气加成。原文并未说这是对 4.8 延期的补偿。"
     },
     {
       "id": "sui-2026-12-23",
@@ -530,7 +587,8 @@
       "outcome": "missed",
       "superseded_by": null,
       "note_en": "Predicts Dec 24/25. Christmas Eve arrives. Model does not.",
-      "note_zh": "預測 12/24 或 12/25。平安夜到了。模型沒到。"
+      "note_zh": "預測 12/24 或 12/25。平安夜到了。模型沒到。",
+      "note_zh_cn": "预测 12/24 或 12/25。平安夜到了。模型没到。"
     },
     {
       "id": "sui-2026-12-24-button",
@@ -544,7 +602,8 @@
       "outcome": "n/a",
       "superseded_by": null,
       "note_en": "Direct summon. Button not pressed.",
-      "note_zh": "直接叫按按鈕。按鈕沒按。"
+      "note_zh": "直接叫按按鈕。按鈕沒按。",
+      "note_zh_cn": "直接叫按按钮。按钮没按。"
     },
     {
       "id": "sui-2026-12-24-day",
@@ -562,7 +621,8 @@
       "outcome": "missed",
       "superseded_by": null,
       "note_en": "Declared the day. The day did not declare back.",
-      "note_zh": "宣布了這一天。這一天沒有宣布回去。"
+      "note_zh": "宣布了這一天。這一天沒有宣布回去。",
+      "note_zh_cn": "宣布了这一天。这一天没有宣布回去。"
     },
     {
       "id": "sui-2026-12-24-hedge",
@@ -576,7 +636,8 @@
       "outcome": "n/a",
       "superseded_by": null,
       "note_en": "Same-day hedge after \"happy Grok 4.8 day\". Classic.",
-      "note_zh": "早上說 happy Grok 4.8 day，下午開始對沖。經典。"
+      "note_zh": "早上說 happy Grok 4.8 day，下午開始對沖。經典。",
+      "note_zh_cn": "早上说 happy Grok 4.8 day，下午开始对冲。经典。"
     },
     {
       "id": "sui-2026-12-24-alt",
@@ -590,7 +651,8 @@
       "outcome": "n/a",
       "superseded_by": null,
       "note_en": "Still floating \"today\" options after the hedge.",
-      "note_zh": "對沖完還在丟「今天」選項。"
+      "note_zh": "對沖完還在丟「今天」選項。",
+      "note_zh_cn": "对冲完还在丢「今天」选项。"
     },
     {
       "id": "elon-2026-12-24",
@@ -608,7 +670,8 @@
       "outcome": "pending",
       "superseded_by": null,
       "note_en": "The \"next week\" promise slipped. New promise: beta shortly after Christmas. Spec: 1.7T → 1.8T looped.",
-      "note_zh": "「下週」跳票。新餅：聖誕節後至少先出 beta。規格：1.7T → 1.8T looped。"
+      "note_zh": "「下週」跳票。新餅：聖誕節後至少先出 beta。規格：1.7T → 1.8T looped。",
+      "note_zh_cn": "「下周」跳票。新饼：圣诞节后至少先出 beta。规格：1.7T → 1.8T looped。"
     },
     {
       "id": "sui-2026-12-24-called",
@@ -622,7 +685,8 @@
       "outcome": "n/a",
       "superseded_by": null,
       "note_en": "Reframes immediately after Elon's 5:08 PM pivot.",
-      "note_zh": "Elon 17:08 改口後立刻重新敘事。"
+      "note_zh": "Elon 17:08 改口後立刻重新敘事。",
+      "note_zh_cn": "Elon 17:08 改口后立刻重新叙事。"
     },
     {
       "id": "grok-2026-12-24",
@@ -640,7 +704,8 @@
       "outcome": "pending",
       "superseded_by": null,
       "note_en": "@grok echoes the after-Christmas beta framing. Status: not released.",
-      "note_zh": "@grok 呼應聖誕後 beta。狀態：尚未發佈。"
+      "note_zh": "@grok 呼應聖誕後 beta。狀態：尚未發佈。",
+      "note_zh_cn": "@grok 呼应圣诞后 beta。状态：尚未发布。"
     },
     {
       "id": "sui-2026-12-24-leading",
@@ -654,7 +719,8 @@
       "outcome": "n/a",
       "superseded_by": null,
       "note_en": "Quotes his own 1:03 PM hedge. Note Elon said Dec 17: \"not yet a leading model.\"",
-      "note_zh": "引用自己下午 1:03 的對沖文。注意 Elon 12/17 說過「還不是領先模型」。"
+      "note_zh": "引用自己下午 1:03 的對沖文。注意 Elon 12/17 說過「還不是領先模型」。",
+      "note_zh_cn": "引用自己下午 1:03 的对冲文。注意 Elon 12/17 说过「还不是领先模型」。"
     }
   ]
 }
