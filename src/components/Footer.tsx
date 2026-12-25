@@ -16,7 +16,7 @@ export function Footer({ locale }: FooterProps) {
     <footer className="py-14">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="panel flex flex-col gap-5 p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
-          <p className="font-display text-lg font-semibold text-white">
+          <p className="text-lg font-semibold tracking-tight text-[var(--color-ink)]">
             {t('contribute', locale)}
           </p>
           <div className="flex flex-wrap gap-2">
@@ -24,7 +24,7 @@ export function Footer({ locale }: FooterProps) {
               href={ISSUE_URL}
               target="_blank"
               rel="noreferrer"
-              className="sx-btn inline-flex text-[0.75rem]"
+              className="sx-btn inline-flex text-sm"
             >
               {t('submitReceipt', locale)}
             </a>
@@ -32,7 +32,7 @@ export function Footer({ locale }: FooterProps) {
               href={DATA_URL}
               target="_blank"
               rel="noreferrer"
-              className="sx-btn sx-btn-ghost inline-flex text-[0.75rem]"
+              className="sx-btn sx-btn-ghost inline-flex text-sm"
             >
               {t('editData', locale)}
             </a>
@@ -46,7 +46,7 @@ export function Footer({ locale }: FooterProps) {
               href={REPO_URL}
               target="_blank"
               rel="noreferrer"
-              className="text-[var(--color-link)] hover:text-white"
+              className="text-[var(--color-mute)] hover:text-[var(--color-ink)]"
             >
               {REPO_URL}
             </a>

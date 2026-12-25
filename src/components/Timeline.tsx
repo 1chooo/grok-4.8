@@ -54,12 +54,12 @@ export function Timeline({ events, people, locale }: TimelineProps) {
   return (
     <section className="border-b border-[var(--color-line)] py-14" id="mission-log">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <h2 className="mb-8 font-display text-2xl font-semibold text-white sm:text-3xl">
+        <h2 className="mb-8 text-2xl font-semibold tracking-tight text-[var(--color-ink)] sm:text-3xl">
           {t('missionLog', locale)}
         </h2>
 
-        <div className="mb-6 space-y-3">
-          <div className="flex flex-wrap gap-2">
+        <div className="mb-6 space-y-2">
+          <div className="flex flex-wrap gap-1.5">
             {PERSON_FILTERS.map((id) => (
               <button
                 key={id}
@@ -76,7 +76,7 @@ export function Timeline({ events, people, locale }: TimelineProps) {
               </button>
             ))}
           </div>
-          <div className="flex flex-wrap gap-2">
+          <div className="flex flex-wrap gap-1.5">
             {STAMP_FILTERS.map((id) => (
               <button
                 key={id}
@@ -96,22 +96,22 @@ export function Timeline({ events, people, locale }: TimelineProps) {
         {filtered.length === 0 ? (
           <p className="panel p-6 text-sm text-[var(--color-mute)]">{t('noEvents', locale)}</p>
         ) : (
-          <ol className="relative space-y-4 border-l border-[var(--color-line)] pl-5 sm:pl-6">
+          <ol className="relative space-y-3 border-l border-[var(--color-line)] pl-5 sm:pl-6">
             {filtered.map((event) => {
               const person = peopleById.get(event.person)
               return (
                 <li key={event.id} className="relative">
-                  <span className="absolute top-5 -left-[1.45rem] h-2.5 w-2.5 border border-white bg-black sm:-left-[1.7rem]" />
+                  <span className="absolute top-6 -left-[1.4rem] h-2 w-2 rounded-full bg-zinc-600 sm:-left-[1.65rem]" />
                   <article className="panel p-4 sm:p-5">
                     <div className="flex flex-wrap items-center gap-2">
                       <Stamp stamp={event.stamp} locale={locale} />
-                      <span className="font-mono text-[0.65rem] text-[var(--color-mute)]">
+                      <span className="font-mono text-xs text-[var(--color-mute)]">
                         {formatEt(event.posted_at, locale)}
                       </span>
                     </div>
 
                     <div className="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                      <p className="font-display text-lg font-semibold text-white">
+                      <p className="text-base font-semibold tracking-tight text-[var(--color-ink)]">
                         {person
                           ? localize(
                               locale,
@@ -125,13 +125,13 @@ export function Timeline({ events, people, locale }: TimelineProps) {
                         href={`https://x.com/${person?.handle ?? event.person}`}
                         target="_blank"
                         rel="noreferrer"
-                        className="font-mono text-xs text-[var(--color-link)] hover:text-white"
+                        className="font-mono text-xs text-[var(--color-mute)] hover:text-[var(--color-ink)]"
                       >
                         @{person?.handle ?? event.person}
                       </a>
                     </div>
 
-                    <blockquote className="mt-3 border-l-2 border-[var(--color-line)] pl-3 text-sm leading-relaxed text-white sm:text-[0.95rem]">
+                    <blockquote className="quote mt-3 text-sm text-[var(--color-ink)] sm:text-[0.95rem]">
                       “{event.quote}”
                     </blockquote>
 
@@ -143,7 +143,7 @@ export function Timeline({ events, people, locale }: TimelineProps) {
                       href={event.url}
                       target="_blank"
                       rel="noreferrer"
-                      className="mt-4 inline-flex font-mono text-[0.68rem] tracking-[0.06em] text-[var(--color-link)] uppercase hover:text-white"
+                      className="mt-4 inline-flex font-mono text-xs text-[var(--color-mute)] hover:text-[var(--color-ink)]"
                     >
                       {t('viewReceipt', locale)}
                     </a>
