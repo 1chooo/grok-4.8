@@ -8,13 +8,13 @@ Unofficial SpaceX-styled **missed-release & broken-promises tracker** for Grok 4
 
 A static receipt archive of verified public X posts about Grok 4.8 — first named **Sep 13, 2026** — with:
 
-- Live `T+` mission elapsed clock
+- Mobile-first landing with live hype-day headline, `T+` clock, current promise, and floating receipt cards
 - Spec-drift / goalpost telemetry
 - Accountability scoreboard (Elon / Sui / 土豆姐)
 - Side-by-side “mission anomalies”
 - Full chronological mission log (filterable)
-- Bilingual UI (`繁中` / `EN`)
-- Local “HOLD FOR LAUNCH / 我也在等 🫓” counter
+- Language switcher (`EN` / `繁中` / `简中`)
+- Local “Hold for launch 🫓” / “我也在等 🫓” counter
 
 This is an **unofficial parody / meme site**. Not affiliated with SpaceX, SpaceXSI, or xAI.
 

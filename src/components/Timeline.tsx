@@ -52,14 +52,14 @@ export function Timeline({ events, people, locale }: TimelineProps) {
   }, [events, personFilter, stampFilter])
 
   return (
-    <section className="border-b border-[var(--color-line)] py-14" id="mission-log">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <h2 className="mb-8 text-2xl font-semibold tracking-tight text-[var(--color-ink)] sm:text-3xl">
+    <section className="border-b border-[var(--color-line)] py-10 sm:py-12" id="mission-log">
+      <div className="page-shell">
+        <h2 className="mb-5 text-xl font-semibold tracking-tight text-[var(--color-ink)] sm:text-2xl">
           {t('missionLog', locale)}
         </h2>
 
-        <div className="mb-6 space-y-2">
-          <div className="flex flex-wrap gap-1.5">
+        <div className="mb-5 space-y-2">
+          <div className="chip-scroll">
             {PERSON_FILTERS.map((id) => (
               <button
                 key={id}
@@ -76,7 +76,7 @@ export function Timeline({ events, people, locale }: TimelineProps) {
               </button>
             ))}
           </div>
-          <div className="flex flex-wrap gap-1.5">
+          <div className="chip-scroll">
             {STAMP_FILTERS.map((id) => (
               <button
                 key={id}
@@ -94,15 +94,14 @@ export function Timeline({ events, people, locale }: TimelineProps) {
         </div>
 
         {filtered.length === 0 ? (
-          <p className="panel p-6 text-sm text-[var(--color-mute)]">{t('noEvents', locale)}</p>
+          <p className="panel p-5 text-sm text-[var(--color-mute)]">{t('noEvents', locale)}</p>
         ) : (
-          <ol className="relative space-y-3 border-l border-[var(--color-line)] pl-5 sm:pl-6">
+          <ol className="space-y-3">
             {filtered.map((event) => {
               const person = peopleById.get(event.person)
               return (
-                <li key={event.id} className="relative">
-                  <span className="absolute top-6 -left-[1.4rem] h-2 w-2 rounded-full bg-zinc-600 sm:-left-[1.65rem]" />
-                  <article className="panel p-4 sm:p-5">
+                <li key={event.id}>
+                  <article className="panel p-4">
                     <div className="flex flex-wrap items-center gap-2">
                       <Stamp stamp={event.stamp} locale={locale} />
                       <span className="font-mono text-xs text-[var(--color-mute)]">
@@ -125,7 +124,7 @@ export function Timeline({ events, people, locale }: TimelineProps) {
                         href={`https://x.com/${person?.handle ?? event.person}`}
                         target="_blank"
                         rel="noreferrer"
-                        className="font-mono text-xs text-[var(--color-mute)] hover:text-[var(--color-ink)]"
+                        className="inline-flex min-h-8 items-center font-mono text-xs text-[var(--color-mute)] hover:text-[var(--color-ink)]"
                       >
                         @{person?.handle ?? event.person}
                       </a>
@@ -143,7 +142,7 @@ export function Timeline({ events, people, locale }: TimelineProps) {
                       href={event.url}
                       target="_blank"
                       rel="noreferrer"
-                      className="mt-4 inline-flex font-mono text-xs text-[var(--color-mute)] hover:text-[var(--color-ink)]"
+                      className="mt-3 inline-flex min-h-10 items-center font-mono text-xs text-[var(--color-mute)] hover:text-[var(--color-ink)]"
                     >
                       {t('viewReceipt', locale)}
                     </a>

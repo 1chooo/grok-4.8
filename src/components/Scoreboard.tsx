@@ -15,17 +15,17 @@ export function Scoreboard({ people, locale }: ScoreboardProps) {
   ) as Person[]
 
   return (
-    <section className="border-b border-[var(--color-line)] py-14">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <h2 className="mb-8 text-2xl font-semibold tracking-tight text-[var(--color-ink)] sm:text-3xl">
+    <section className="border-b border-[var(--color-line)] py-10 sm:py-12">
+      <div className="page-shell">
+        <h2 className="mb-5 text-xl font-semibold tracking-tight text-[var(--color-ink)] sm:text-2xl">
           {t('scoreboard', locale)}
         </h2>
 
-        <div className="grid gap-4 lg:grid-cols-3">
+        <div className="grid gap-3">
           {cards.map((person) => {
             const isPoteto = person.id === 'poteto'
             return (
-              <article key={person.id} className="panel p-5">
+              <article key={person.id} className="panel p-4 sm:p-5">
                 <div className="flex items-start justify-between gap-3">
                   <div>
                     <p className="text-lg font-semibold tracking-tight text-[var(--color-ink)]">
@@ -35,7 +35,7 @@ export function Scoreboard({ people, locale }: ScoreboardProps) {
                       href={`https://x.com/${person.handle}`}
                       target="_blank"
                       rel="noreferrer"
-                      className="mt-1 inline-block font-mono text-xs text-[var(--color-mute)] hover:text-[var(--color-ink)]"
+                      className="mt-1 inline-flex min-h-8 items-center font-mono text-xs text-[var(--color-mute)] hover:text-[var(--color-ink)]"
                     >
                       @{person.handle}
                     </a>

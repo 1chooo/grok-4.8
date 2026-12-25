@@ -14,25 +14,25 @@ export function Anomalies({ anomalies, events, locale }: AnomaliesProps) {
   const byId = new Map(events.map((e) => [e.id, e]))
 
   return (
-    <section className="border-b border-[var(--color-line)] py-14">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <h2 className="mb-8 text-2xl font-semibold tracking-tight text-[var(--color-ink)] sm:text-3xl">
+    <section className="border-b border-[var(--color-line)] py-10 sm:py-12">
+      <div className="page-shell">
+        <h2 className="mb-5 text-xl font-semibold tracking-tight text-[var(--color-ink)] sm:text-2xl">
           {t('anomalies', locale)}
         </h2>
 
-        <div className="space-y-6">
+        <div className="space-y-4">
           {anomalies.map((anomaly) => {
             const linked = anomaly.events
               .map((id) => byId.get(id))
               .filter(Boolean) as PromiseEvent[]
 
             return (
-              <div key={anomaly.id} className="panel p-5 sm:p-6">
-                <h3 className="mb-5 text-xl font-semibold tracking-tight text-[var(--color-ink)] sm:text-2xl">
+              <div key={anomaly.id} className="panel p-4 sm:p-5">
+                <h3 className="mb-4 text-lg font-semibold tracking-tight text-[var(--color-ink)] sm:text-xl">
                   {localize(locale, anomaly.title_en, anomaly.title_zh, anomaly.title_zh_cn)}
                 </h3>
 
-                <div className="grid gap-3 md:grid-cols-2">
+                <div className="grid gap-3">
                   {linked.map((event, index) => (
                     <article
                       key={event.id}
@@ -57,7 +57,7 @@ export function Anomalies({ anomalies, events, locale }: AnomaliesProps) {
                         href={event.url}
                         target="_blank"
                         rel="noreferrer"
-                        className="mt-4 inline-flex font-mono text-xs text-[var(--color-mute)] hover:text-[var(--color-ink)]"
+                        className="mt-3 inline-flex min-h-10 items-center font-mono text-xs text-[var(--color-mute)] hover:text-[var(--color-ink)]"
                       >
                         {t('viewReceipt', locale)}
                       </a>
