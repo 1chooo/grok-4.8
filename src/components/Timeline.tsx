@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { copy, showAllLabel, t } from '../i18n'
-import { formatCompactEt, formatEt, formatMonthEt } from '../lib/format'
-import { localize } from '../lib/localize'
+import { formatMonthEt } from '../lib/format'
 import type {
   EventStamp,
   Locale,
@@ -10,7 +9,7 @@ import type {
   PromiseEvent,
   StampFilter,
 } from '../types'
-import { Stamp } from './Stamp'
+import { XPostCard } from './XPostCard'
 
 interface TimelineProps {
   events: PromiseEvent[]
@@ -52,6 +51,10 @@ export function Timeline({ events, people, locale }: TimelineProps) {
   const peopleById = useMemo(
     () => new Map(people.map((p) => [p.id, p])),
     [people],
+  )
+  const eventsById = useMemo(
+    () => new Map(events.map((event) => [event.id, event])),
+    [events],
   )
 
   const sorted = useMemo(
@@ -133,7 +136,7 @@ export function Timeline({ events, people, locale }: TimelineProps) {
 
   useEffect(() => {
     const mq = window.matchMedia('(min-width: 900px)')
-    const apply = () => setPreviewCount(mq.matches ? 6 : 5)
+    const apply = () => setPreviewCount(mq.matches ? 4 : 3)
     apply()
     mq.addEventListener('change', apply)
     return () => mq.removeEventListener('change', apply)
@@ -273,62 +276,17 @@ export function Timeline({ events, people, locale }: TimelineProps) {
                   {visible.map((event) => {
                     const person = peopleById.get(event.person)
                     const open = openId === event.id
-                    const name = person
-                      ? localize(
-                          locale,
-                          person.name,
-                          person.display_zh,
-                          person.display_zh_cn,
-                        )
-                      : event.person
                     return (
                       <li key={event.id}>
-                        <article className="log-card" data-open={open}>
-                          <button
-                            type="button"
-                            className="log-toggle"
-                            aria-expanded={open}
-                            onClick={() => setOpenId(open ? null : event.id)}
-                          >
-                            <span className="min-w-0 flex-1">
-                              <span className="log-row-meta">
-                                <Stamp stamp={event.stamp} locale={locale} />
-                                <span className="font-mono text-[0.68rem] text-[var(--color-mute)]">
-                                  {open
-                                    ? formatEt(event.posted_at, locale)
-                                    : formatCompactEt(event.posted_at, locale)}
-                                </span>
-                                <span className="text-sm font-semibold tracking-tight text-[var(--color-ink)]">
-                                  {name}
-                                </span>
-                              </span>
-                              <span
-                                className={`quote mt-0.5 block text-sm text-[var(--color-ink)] ${
-                                  open ? '' : 'clamp-1'
-                                }`}
-                              >
-                                “{event.quote}”
-                              </span>
-                            </span>
-                            <span className="chevron mt-1" aria-hidden />
-                          </button>
-
-                          {open ? (
-                            <>
-                              <p className="mt-2 text-sm leading-relaxed text-[var(--color-mute)]">
-                                {localize(locale, event.note_en, event.note_zh, event.note_zh_cn)}
-                              </p>
-                              <a
-                                href={event.url}
-                                target="_blank"
-                                rel="noreferrer"
-                                className="mt-1 inline-flex min-h-8 items-center font-mono text-xs text-[var(--color-mute)] hover:text-[var(--color-ink)]"
-                              >
-                                {t('viewReceipt', locale)}
-                              </a>
-                            </>
-                          ) : null}
-                        </article>
+                        <XPostCard
+                          event={event}
+                          person={person}
+                          locale={locale}
+                          open={open}
+                          eventsById={eventsById}
+                          peopleById={peopleById}
+                          onToggle={() => setOpenId(open ? null : event.id)}
+                        />
                       </li>
                     )
                   })}

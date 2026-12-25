@@ -50,3 +50,12 @@ export function formatPromiseDay(iso: string, locale: Locale): string {
     day: 'numeric',
   }).format(new Date(iso))
 }
+
+export function formatPostDate(iso: string, locale: Locale): string {
+  return new Intl.DateTimeFormat(intlLocale(locale), {
+    timeZone: 'America/New_York',
+    year: 'numeric',
+    month: 'short',
+    day: 'numeric',
+  }).format(new Date(iso))
+}
