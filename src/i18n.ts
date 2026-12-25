@@ -3,26 +3,16 @@ import type { Locale } from './types'
 type Tri = { readonly en: string; readonly 'zh-TW': string; readonly 'zh-CN': string }
 
 export const copy = {
-  brand: 'MISSION // GROK 4.8',
+  brand: 'Grok 4.8',
   scrubbed: {
     en: 'Scrubbed',
     'zh-TW': '跳票',
     'zh-CN': '跳票',
   },
-  missionElapsed: {
-    en: 'Mission elapsed',
-    'zh-TW': '任務流逝',
-    'zh-CN': '任务流逝',
-  },
-  currentWindow: {
-    en: 'Current window',
-    'zh-TW': '目前窗口',
-    'zh-CN': '当前窗口',
-  },
   holdCta: {
-    en: 'Hold for launch / Still waiting 🫓',
-    'zh-TW': 'Hold for launch / 我也在等 🫓',
-    'zh-CN': 'Hold for launch / 我也在等 🫓',
+    en: 'Hold for launch 🫓',
+    'zh-TW': '我也在等 🫓',
+    'zh-CN': '我也在等 🫓',
   },
   holdsLogged: {
     en: 'Holds',
@@ -151,15 +141,20 @@ export const copy = {
     'zh-TW': '0 SCRUBS // 無辜被催單',
     'zh-CN': '0 SCRUBS // 无辜被催单',
   },
-  namedDate: '2026-09-13 · 21:24 ET',
 } as const
 
 export function t(
-  key: Exclude<keyof typeof copy, 'stampLabels' | 'brand' | 'namedDate'>,
+  key: Exclude<keyof typeof copy, 'stampLabels' | 'brand'>,
   locale: Locale,
 ): string {
   const value = copy[key] as Tri
   return value[locale]
+}
+
+export function hypeHeadline(days: number, locale: Locale): string {
+  if (locale === 'zh-TW') return `已經吹牛 ${days} 天了`
+  if (locale === 'zh-CN') return `已经吹牛 ${days} 天了`
+  return `${days} days of Grok 4.8 hype.`
 }
 
 export const holdToasts = [

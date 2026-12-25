@@ -4,6 +4,7 @@ import { Footer } from './components/Footer'
 import { Hero } from './components/Hero'
 import { Scoreboard } from './components/Scoreboard'
 import { SiteHeader } from './components/SiteHeader'
+import { Snowdrift } from './components/Snowdrift'
 import { Snowfall } from './components/Snowfall'
 import { SpecDrift } from './components/SpecDrift'
 import { Timeline } from './components/Timeline'
@@ -20,8 +21,9 @@ export default function App() {
   const { enabled: snowEnabled, toggle: toggleSnow } = useSnow()
 
   return (
-    <div id="top" className="min-h-screen">
+    <div id="top" className="min-h-screen pb-[calc(4.75rem+env(safe-area-inset-bottom))]">
       <Snowfall enabled={snowEnabled} />
+      <Snowdrift enabled={snowEnabled} />
       <SiteHeader
         locale={locale}
         locales={locales}
