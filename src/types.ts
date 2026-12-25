@@ -63,6 +63,9 @@ export interface PromiseEvent {
   note_en: string
   note_zh: string
   note_zh_cn: string
+  in_reply_to?: string | null
+  quoted_id?: string | null
+  repost_of?: string | null
 }
 
 export interface Anomaly {

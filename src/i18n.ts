@@ -166,6 +166,36 @@ export const copy = {
     'zh-TW': '查看原推 ↗',
     'zh-CN': '查看原帖 ↗',
   },
+  viewPostOnX: {
+    en: 'View post on X ↗',
+    'zh-TW': '在 X 查看原推 ↗',
+    'zh-CN': '在 X 查看原帖 ↗',
+  },
+  openPostOnX: {
+    en: 'Open post on X',
+    'zh-TW': '在 X 開啟原推',
+    'zh-CN': '在 X 打开原帖',
+  },
+  verifiedAccount: {
+    en: 'Verified account',
+    'zh-TW': '已驗證帳號',
+    'zh-CN': '已验证账号',
+  },
+  officialAccount: {
+    en: 'Official account',
+    'zh-TW': '官方帳號',
+    'zh-CN': '官方账号',
+  },
+  trackerNote: {
+    en: 'Tracker note',
+    'zh-TW': '追蹤備註',
+    'zh-CN': '追踪备注',
+  },
+  hideNote: {
+    en: 'Hide note',
+    'zh-TW': '收合備註',
+    'zh-CN': '收起备注',
+  },
   submitReceipt: {
     en: 'Submit receipt',
     'zh-TW': '回報新的餅',
@@ -226,6 +256,18 @@ export function showAllLabel(count: number, locale: Locale): string {
   if (locale === 'zh-TW') return `顯示全部 ${count} 則收據`
   if (locale === 'zh-CN') return `显示全部 ${count} 条收据`
   return `Show all ${count} receipts`
+}
+
+export function replyingToLabel(handle: string, locale: Locale): string {
+  if (locale === 'zh-TW') return `回覆 @${handle}`
+  if (locale === 'zh-CN') return `回复 @${handle}`
+  return `Replying to @${handle}`
+}
+
+export function repostedLabel(handle: string, locale: Locale): string {
+  if (locale === 'zh-TW') return `轉推 @${handle}`
+  if (locale === 'zh-CN') return `转推 @${handle}`
+  return `Reposted @${handle}`
 }
 
 export const holdToasts = [

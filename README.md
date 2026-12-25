@@ -11,7 +11,7 @@ A static receipt archive of verified public X posts about Grok 4.8 — first nam
 - Mobile-first landing with live hype-day headline, `T+` clock, current promise, and floating receipt cards
 - Compact below-the-fold dashboard: spec-drift strip, accountability, anomalies, forecast vs. actual history from xAI release notes and @elonmusk posts, and a dense mission log
 - Overview / History / Mission log tabs so receipts stay reachable without a long stacked feed
-- Compact mission log with a desktop filter rail, mobile sticky pills, and Show all receipts
+- Compact mission log with X-style post cards, a desktop filter rail, mobile sticky pills, and Show all receipts
 - Language switcher (`EN` / `繁中` / `简中`)
 - Local “Hold for launch 🫓” / “我也在等 🫓” counter
 

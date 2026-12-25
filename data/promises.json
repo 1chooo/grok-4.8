@@ -312,7 +312,8 @@
       "superseded_by": null,
       "note_en": "Only verified @poteto 4.8-related item found: a repost. No original ship-date promise.",
       "note_zh": "驗證集中唯一與 4.8 相關的 @poteto 項目：轉推。沒有原創發佈承諾。",
-      "note_zh_cn": "验证集中唯一与 4.8 相关的 @poteto 项目：转推。没有原创发布承诺。"
+      "note_zh_cn": "验证集中唯一与 4.8 相关的 @poteto 项目：转推。没有原创发布承诺。",
+      "repost_of": "elon-2026-10-07"
     },
     {
       "id": "elon-2026-10-30",
@@ -493,7 +494,8 @@
       "superseded_by": null,
       "note_en": "Reply to @eliebakouch. First public 1.7T-beats-2.5T pivot. No ship date. 1.8T looped already waiting in the wings.",
       "note_zh": "回覆 @eliebakouch。首次公開 1.7T 勝過 2.5T。沒給發佈日。1.8T looped 已在旁邊熱身。",
-      "note_zh_cn": "回复 @eliebakouch。首次公开 1.7T 胜过 2.5T。没给发布日。1.8T looped 已在旁边热身。"
+      "note_zh_cn": "回复 @eliebakouch。首次公开 1.7T 胜过 2.5T。没给发布日。1.8T looped 已在旁边热身。",
+      "in_reply_to": "eliebakouch"
     },
     {
       "id": "sui-2026-12-14",
@@ -682,7 +684,8 @@
       "superseded_by": null,
       "note_en": "Reply to @beffjezos. Training wrap-up for the 1.8T looped model — two days before the Christmas Eve spec switch.",
       "note_zh": "回覆 @beffjezos。1.8T looped 訓練收尾——距離平安夜規格轉向還有兩天。",
-      "note_zh_cn": "回复 @beffjezos。1.8T looped 训练收尾——距离平安夜规格转向还有两天。"
+      "note_zh_cn": "回复 @beffjezos。1.8T looped 训练收尾——距离平安夜规格转向还有两天。",
+      "in_reply_to": "beffjezos"
     },
     {
       "id": "bot-2026-12-22-2x",
@@ -852,7 +855,8 @@
       "superseded_by": null,
       "note_en": "Quotes his own 1:03 PM hedge. Note Elon said Dec 17: \"not yet a leading model.\"",
       "note_zh": "引用自己下午 1:03 的對沖文。注意 Elon 12/17 說過「還不是領先模型」。",
-      "note_zh_cn": "引用自己下午 1:03 的对冲文。注意 Elon 12/17 说过「还不是领先模型」。"
+      "note_zh_cn": "引用自己下午 1:03 的对冲文。注意 Elon 12/17 说过「还不是领先模型」。",
+      "quoted_id": "sui-2026-12-24-hedge"
     },
     {
       "id": "mattyp-2026-12-24",
@@ -867,7 +871,8 @@
       "superseded_by": null,
       "note_en": "Quote-tweet of Elon's Dec 24 pivot. SpaceXSI-badged amplification — no new date, just the update.",
       "note_zh": "引用 Elon 12/24 轉向文。SpaceXSI 員工轉傳——沒有新日期，就是那則更新。",
-      "note_zh_cn": "引用 Elon 12/24 转向文。SpaceXSI 员工转发——没有新日期，就是那则更新。"
+      "note_zh_cn": "引用 Elon 12/24 转向文。SpaceXSI 员工转发——没有新日期，就是那则更新。",
+      "quoted_id": "elon-2026-12-24"
     }
   ]
 }
