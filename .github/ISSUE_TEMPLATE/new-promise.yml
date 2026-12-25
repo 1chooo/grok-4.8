@@ -20,6 +20,7 @@ body:
         - poteto (@poteto)
         - bot (@bot)
         - grok (@grok)
+        - mattyp (@mattyp)
         - other
     validations:
       required: true

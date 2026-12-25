@@ -18,7 +18,7 @@ interface TimelineProps {
   locale: Locale
 }
 
-const PERSON_FILTERS: PersonFilter[] = ['all', 'elon', 'sui', 'poteto', 'perks']
+const PERSON_FILTERS: PersonFilter[] = ['all', 'elon', 'sui', 'poteto', 'grok', 'perks']
 const STAMP_FILTERS: StampFilter[] = [
   'all',
   'scrubbed',

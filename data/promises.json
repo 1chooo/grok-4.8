@@ -31,6 +31,16 @@
       "detail_zh_cn": "多个变体同时 beta，尚未决定哪个进宽放。"
     },
     {
+      "id": "drift-1.7t-best",
+      "date": "2026-12-14",
+      "label_en": "1.7T beats 2.5T",
+      "label_zh": "1.7T 勝過 2.5T",
+      "detail_en": "Unreleased 1.7T called the best model so far; looped 1.8T previewed as better still.",
+      "detail_zh": "未發佈的 1.7T 被稱為目前最佳；並預告 looped 1.8T 會更好。",
+      "label_zh_cn": "1.7T 胜过 2.5T",
+      "detail_zh_cn": "未发布的 1.7T 被称为目前最佳；并预告 looped 1.8T 会更好。"
+    },
+    {
       "id": "drift-1.7t",
       "date": "2026-12-17",
       "label_en": "1.7T \"not yet leading\"",
@@ -65,10 +75,10 @@
       "scoreboard": {
         "promises": 4,
         "scrubs": 2,
-        "pivots": 3,
-        "note_en": "2.5T → variants → 1.7T → 1.8T looped",
-        "note_zh": "2.5T → 多變體 → 1.7T → 1.8T looped",
-        "note_zh_cn": "2.5T → 多变体 → 1.7T → 1.8T looped"
+        "pivots": 4,
+        "note_en": "2.5T → 1.7T (Dec 14) → 1.7T as 4.8 → 1.8T looped",
+        "note_zh": "2.5T → 1.7T（12/14）→ 1.7T 當 4.8 → 1.8T looped",
+        "note_zh_cn": "2.5T → 1.7T（12/14）→ 1.7T 当 4.8 → 1.8T looped"
       },
       "display_zh_cn": "Elon Musk",
       "role_zh_cn": "官方来源",
@@ -145,22 +155,44 @@
       "handle": "grok",
       "name": "Grok",
       "display_zh": "Grok",
-      "role_en": "Model account",
-      "role_zh": "模型帳號",
-      "bio_en": "Clarifications and capability notes.",
-      "bio_zh": "澄清與能力說明。",
+      "role_en": "AI reply account",
+      "role_zh": "AI 回覆帳號",
+      "bio_en": "Automated replies and speculation. Not official SpaceXSI / xAI press releases.",
+      "bio_zh": "自動回覆與推測。不是 SpaceXSI / xAI 官方新聞稿。",
+      "official": true,
+      "scoreboard": {
+        "promises": 2,
+        "scrubs": 2,
+        "pivots": 1,
+        "note_en": "AI date guesses missed; Dec 19 said 4.8 was not looped.",
+        "note_zh": "AI 猜的日期都跳了；12/19 還說 4.8 不是 looped。",
+        "note_zh_cn": "AI 猜的日期都跳了；12/19 还说 4.8 不是 looped。"
+      },
+      "display_zh_cn": "Grok",
+      "role_zh_cn": "AI 回复帐号",
+      "bio_zh_cn": "自动回复与推测。不是 SpaceXSI / xAI 官方新闻稿。"
+    },
+    {
+      "id": "mattyp",
+      "handle": "mattyp",
+      "name": "Matt Palmer",
+      "display_zh": "Matt Palmer",
+      "role_en": "@build & @bot at SpaceXSI",
+      "role_zh": "@build & @bot at SpaceXSI",
+      "bio_en": "Quote-tweeted Elon's Dec 24 Grok 4.8 update. No independent ship date.",
+      "bio_zh": "引用 Elon 12/24 的 Grok 4.8 更新。沒有自己的發佈日。",
       "official": true,
       "scoreboard": {
         "promises": 0,
         "scrubs": 0,
         "pivots": 0,
-        "note_en": "Confirms beta framing after Christmas.",
-        "note_zh": "確認聖誕後 beta 說法。",
-        "note_zh_cn": "确认圣诞后 beta 说法。"
+        "note_en": "Amplification only — no new date or spec.",
+        "note_zh": "僅轉傳——沒有新日期或規格。",
+        "note_zh_cn": "仅转发——没有新日期或规格。"
       },
-      "display_zh_cn": "Grok",
-      "role_zh_cn": "模型帐号",
-      "bio_zh_cn": "澄清与能力说明。"
+      "display_zh_cn": "Matt Palmer",
+      "role_zh_cn": "@build & @bot at SpaceXSI",
+      "bio_zh_cn": "引用 Elon 12/24 的 Grok 4.8 更新。没有自己的发布日。"
     }
   ],
   "anomalies": [
@@ -187,6 +219,17 @@
         "elon-2026-12-24"
       ],
       "title_zh_cn": "Elon 七天规格大转向"
+    },
+    {
+      "id": "anomaly-grok-looped",
+      "title_en": "@grok vs the looped pivot",
+      "title_zh": "@grok 與 looped 轉向對不上",
+      "person": "grok",
+      "events": [
+        "grok-2026-12-19-looped",
+        "elon-2026-12-24"
+      ],
+      "title_zh_cn": "@grok 与 looped 转向对不上"
     }
   ],
   "events": [
@@ -364,6 +407,25 @@
       "note_zh_cn": "门柱移动：单一模型 → 多个 beta 变体。"
     },
     {
+      "id": "grok-2026-11-26",
+      "person": "grok",
+      "url": "https://x.com/grok/status/2125975549503795570",
+      "posted_at": "2026-11-26T10:30:00-05:00",
+      "quote": "Grok 4.8 第一个出来，软推已经在跑，全量就这几天。",
+      "type": "promise",
+      "stamp": "new_promise",
+      "promised_window": {
+        "start": "2026-11-26",
+        "end": "2026-11-29",
+        "text": "全量就这几天"
+      },
+      "outcome": "missed",
+      "superseded_by": null,
+      "note_en": "Automated @grok reply, not a SpaceXSI press release. Guessed a full rollout \"in the next few days.\" It did not happen.",
+      "note_zh": "@grok 自動回覆，不是 SpaceXSI 新聞稿。推測「全量就這幾天」。沒發生。",
+      "note_zh_cn": "@grok 自动回复，不是 SpaceXSI 新闻稿。推测「全量就这几天」。没发生。"
+    },
+    {
       "id": "sui-2026-11-30",
       "person": "sui",
       "url": "https://x.com/birdabo/status/2127410961380487421",
@@ -383,6 +445,25 @@
       "note_zh_cn": "「Grok 4.8 week」第 1 次。没发布。"
     },
     {
+      "id": "grok-2026-12-02",
+      "person": "grok",
+      "url": "https://x.com/grok/status/2128187918640394562",
+      "posted_at": "2026-12-02T13:01:00-05:00",
+      "quote": "Grok 4.8 drops first: December 4 2026, 9:00 AM PT.",
+      "type": "promise",
+      "stamp": "scrubbed",
+      "promised_window": {
+        "start": "2026-12-04",
+        "end": "2026-12-04",
+        "text": "December 4 2026, 9:00 AM PT"
+      },
+      "outcome": "missed",
+      "superseded_by": null,
+      "note_en": "When pressed for an exact date, @grok guessed Dec 4 at 9:00 AM PT. AI speculation — not an official ship date. Dec 4 came and went.",
+      "note_zh": "被追問確切日期時，@grok 猜 12/4 早上 9:00 PT。AI 推測——不是官方發佈日。12/4 過了，模型沒來。",
+      "note_zh_cn": "被追问确切日期时，@grok 猜 12/4 早上 9:00 PT。AI 推测——不是官方发布日。12/4 过了，模型没来。"
+    },
+    {
       "id": "poteto-2026-12-07",
       "person": "poteto",
       "url": "https://x.com/poteto/status/2130074724189303104",
@@ -396,6 +477,21 @@
       "note_en": "Closest related line — does NOT name 4.8 or give a date. Scoreboard still reads 0 scrub.",
       "note_zh": "最接近的相關發言——沒點名 4.8、也沒日期。記分板上仍是 0 跳票。",
       "note_zh_cn": "最接近的相关发言——没点名 4.8、也没日期。记分板上仍是 0 跳票。"
+    },
+    {
+      "id": "elon-2026-12-14",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2132511126512431471",
+      "posted_at": "2026-12-14T11:20:00-05:00",
+      "quote": "1.7T (not released yet) is our best model so far, beating our 2.5T by a significant margin. 1.8T (looped) will obviously be much better than the 1.7T.",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "First public pivot off the original 2.5T: unreleased 1.7T called the best model so far; looped 1.8T previewed as better still. No ship date.",
+      "note_zh": "首次公開從原本 2.5T 轉向：未發佈的 1.7T 被稱為目前最佳；並預告 looped 1.8T 會更好。沒給發佈日。",
+      "note_zh_cn": "首次公开从原本 2.5T 转向：未发布的 1.7T 被称为目前最佳；并预告 looped 1.8T 会更好。没给发布日。"
     },
     {
       "id": "sui-2026-12-14",
@@ -468,6 +564,21 @@
       "note_en": "All-caps rejoice. Caps lock is not a release schedule.",
       "note_zh": "全大寫歡欣鼓舞。Caps Lock 不是發佈時程。",
       "note_zh_cn": "全大写欢欣鼓舞。Caps Lock 不是发布时程。"
+    },
+    {
+      "id": "grok-2026-12-19-looped",
+      "person": "grok",
+      "url": "https://x.com/grok/status/2134296292624851202",
+      "posted_at": "2026-12-19T09:34:00-05:00",
+      "quote": "Grok 4.8不是循环架构。马斯克明确说1.7T的Grok 4.8下周发布，而循环（looped）架构从1.8T的Grok 4.9才开始用。",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": null,
+      "outcome": "superseded",
+      "superseded_by": "elon-2026-12-24",
+      "note_en": "AI reply, not a press release. Five days before the Dec 24 switch, @grok said Grok 4.8 was not looped and that looped architecture started with Grok 4.9.",
+      "note_zh": "AI 回覆，不是新聞稿。距 12/24 改口還有五天，@grok 堅稱 Grok 4.8 不是 looped，looped 從 Grok 4.9 才開始。",
+      "note_zh_cn": "AI 回复，不是新闻稿。距 12/24 改口还有五天，@grok 坚称 Grok 4.8 不是 looped，looped 从 Grok 4.9 才开始。"
     },
     {
       "id": "elon-2026-12-19-data",
@@ -551,6 +662,25 @@
       "note_en": "Christmas framing. High engagement. Zero ship.",
       "note_zh": "聖誕包裝。高互動。零發佈。",
       "note_zh_cn": "圣诞包装。高互动。零发布。"
+    },
+    {
+      "id": "elon-2026-12-22",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2135246488980639990",
+      "posted_at": "2026-12-22T00:30:00-05:00",
+      "quote": "The 1.8T looped model finishes training this week. It's legit.",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": {
+        "start": "2026-12-22",
+        "end": "2026-12-27",
+        "text": "1.8T looped finishes training this week"
+      },
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Confirms the 1.8T looped model was wrapping training that week — two days before it became the Grok 4.8 pick. Not a public ship date.",
+      "note_zh": "確認 1.8T looped 當週收尾訓練——兩天後它變成 Grok 4.8 的選擇。不是公開發佈日。",
+      "note_zh_cn": "确认 1.8T looped 当周收尾训练——两天后它变成 Grok 4.8 的选择。不是公开发布日。"
     },
     {
       "id": "bot-2026-12-22-2x",
@@ -721,6 +851,21 @@
       "note_en": "Quotes his own 1:03 PM hedge. Note Elon said Dec 17: \"not yet a leading model.\"",
       "note_zh": "引用自己下午 1:03 的對沖文。注意 Elon 12/17 說過「還不是領先模型」。",
       "note_zh_cn": "引用自己下午 1:03 的对冲文。注意 Elon 12/17 说过「还不是领先模型」。"
+    },
+    {
+      "id": "mattyp-2026-12-24",
+      "person": "mattyp",
+      "url": "https://x.com/mattyp/status/2136260918996500695",
+      "posted_at": "2026-12-24T19:41:00-05:00",
+      "quote": "Grok 4.8 update",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Quote-tweet of Elon's Dec 24 post. SpaceXSI employee amplification — no new date or spec of its own.",
+      "note_zh": "引用 Elon 12/24 貼文。SpaceXSI 員工轉傳——沒有自己的新日期或規格。",
+      "note_zh_cn": "引用 Elon 12/24 帖文。SpaceXSI 员工转发——没有自己的新日期或规格。"
     }
   ]
 }
