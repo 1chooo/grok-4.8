@@ -239,13 +239,27 @@ body::before {
 
 .chip-scroll {
   display: flex;
-  gap: 0.4rem;
+  flex-wrap: wrap;
+  gap: 0.28rem;
   overflow-x: auto;
   overscroll-behavior-x: contain;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
-  padding: 0.1rem 1.25rem 0.2rem 0;
-  mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 1.5rem), transparent 100%);
+  padding: 0.1rem 0 0.2rem;
+}
+
+@media (min-width: 640px) {
+  .chip-scroll {
+    flex-wrap: nowrap;
+    gap: 0.4rem;
+    padding-right: 1.25rem;
+    mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 1.5rem), transparent 100%);
+  }
+}
+
+#mission-log,
+#top {
+  scroll-margin-top: 5rem;
 }
 
 .chip-scroll::-webkit-scrollbar {
@@ -263,9 +277,15 @@ body::before {
   font-size: 0.8125rem;
   font-weight: 500;
   letter-spacing: -0.01em;
-  padding: 0.55rem 0.9rem;
+  padding: 0.55rem 0.55rem;
   cursor: pointer;
   transition: background 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+@media (min-width: 640px) {
+  .filter-chip {
+    padding-inline: 0.9rem;
+  }
 }
 
 .filter-chip:hover {
