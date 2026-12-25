@@ -101,19 +101,22 @@ export interface TrackRecordRow {
   preview_en: string
   preview_zh: string
   preview_zh_cn: string
+  preview_url: string
   expected_en: string
   expected_zh: string
   expected_zh_cn: string
   actual_en: string
   actual_zh: string
   actual_zh_cn: string
+  actual_url: string
   delta: string | null
   status: TrackRecordStatus
 }
 
 export interface TrackRecordData {
-  source_handle: string
-  source_url: string
   as_of: string
+  release_notes_url: string
+  promise_source_handle: string
+  promise_source_url: string
   rows: TrackRecordRow[]
 }

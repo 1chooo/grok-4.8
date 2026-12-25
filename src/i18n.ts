@@ -100,9 +100,9 @@ export const copy = {
     'zh-CN': '模型',
   },
   trackPreview: {
-    en: 'Preview',
-    'zh-TW': '發預告',
-    'zh-CN': '发预告',
+    en: 'Promised',
+    'zh-TW': 'X 承諾',
+    'zh-CN': 'X 承诺',
   },
   trackExpected: {
     en: 'Expected',
@@ -115,9 +115,19 @@ export const copy = {
     'zh-CN': '实际发布',
   },
   trackNote: {
-    en: 'Beijing Time and public release records, compiled through Dec 24, 2026 from',
-    'zh-TW': '日期按北京時間與公開發佈紀錄，截至 2026.12.24，整理自',
-    'zh-CN': '日期按北京时间与公开发布记录，截至 2026.12.24，整理自',
+    en: 'UTC / US Eastern. Official releases from',
+    'zh-TW': '日期採 UTC／美東。官方發佈紀錄：',
+    'zh-CN': '日期采 UTC／美东。官方发布记录：',
+  },
+  trackNoteJoin: {
+    en: '; promises from',
+    'zh-TW': '；承諾來自',
+    'zh-CN': '；承诺来自',
+  },
+  trackNoteRelease: {
+    en: 'xAI release notes',
+    'zh-TW': 'xAI 發佈紀錄',
+    'zh-CN': 'xAI 发布记录',
   },
   all: {
     en: 'All',

@@ -853,6 +853,16 @@ body::before {
   color: var(--color-soft);
 }
 
+.track-value a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+}
+
+.track-value a:hover {
+  color: var(--color-ink);
+}
+
 .track-cell[data-status="late"] .track-value,
 .track-cell[data-status="waiting"] .track-value {
   color: #fca5a5;
