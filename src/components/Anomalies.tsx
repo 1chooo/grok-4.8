@@ -16,11 +16,11 @@ export function Anomalies({ anomalies, events, locale }: AnomaliesProps) {
   return (
     <section className="border-b border-[var(--color-line)] py-14">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <h2 className="mb-8 font-display text-2xl font-semibold text-white sm:text-3xl">
+        <h2 className="mb-8 text-2xl font-semibold tracking-tight text-[var(--color-ink)] sm:text-3xl">
           {t('anomalies', locale)}
         </h2>
 
-        <div className="space-y-8">
+        <div className="space-y-6">
           {anomalies.map((anomaly) => {
             const linked = anomaly.events
               .map((id) => byId.get(id))
@@ -28,7 +28,7 @@ export function Anomalies({ anomalies, events, locale }: AnomaliesProps) {
 
             return (
               <div key={anomaly.id} className="panel p-5 sm:p-6">
-                <h3 className="mb-5 font-display text-xl font-semibold text-white sm:text-2xl">
+                <h3 className="mb-5 text-xl font-semibold tracking-tight text-[var(--color-ink)] sm:text-2xl">
                   {localize(locale, anomaly.title_en, anomaly.title_zh, anomaly.title_zh_cn)}
                 </h3>
 
@@ -36,18 +36,18 @@ export function Anomalies({ anomalies, events, locale }: AnomaliesProps) {
                   {linked.map((event, index) => (
                     <article
                       key={event.id}
-                      className="border border-[var(--color-line)] bg-black p-4"
+                      className="rounded-2xl bg-[var(--color-elevated)] p-4"
                     >
                       <div className="mb-3 flex flex-wrap items-center gap-2">
-                        <span className="font-mono text-[0.65rem] text-[var(--color-mute)]">
+                        <span className="font-mono text-xs text-[var(--color-mute)]">
                           {String(index + 1).padStart(2, '0')}
                         </span>
                         <Stamp stamp={event.stamp} locale={locale} />
-                        <span className="font-mono text-[0.65rem] text-[var(--color-mute)]">
+                        <span className="font-mono text-xs text-[var(--color-mute)]">
                           {formatEt(event.posted_at, locale)}
                         </span>
                       </div>
-                      <blockquote className="text-sm leading-relaxed text-white sm:text-[0.95rem]">
+                      <blockquote className="quote text-sm text-[var(--color-ink)] sm:text-[0.95rem]">
                         “{event.quote}”
                       </blockquote>
                       <p className="mt-3 text-sm leading-relaxed text-[var(--color-mute)]">
@@ -57,7 +57,7 @@ export function Anomalies({ anomalies, events, locale }: AnomaliesProps) {
                         href={event.url}
                         target="_blank"
                         rel="noreferrer"
-                        className="mt-4 inline-flex font-mono text-[0.68rem] tracking-[0.06em] text-[var(--color-link)] uppercase hover:text-white"
+                        className="mt-4 inline-flex font-mono text-xs text-[var(--color-mute)] hover:text-[var(--color-ink)]"
                       >
                         {t('viewReceipt', locale)}
                       </a>

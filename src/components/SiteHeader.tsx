@@ -28,19 +28,29 @@ export function SiteHeader({
   onToggleSnow,
 }: SiteHeaderProps) {
   return (
-    <header className="sticky top-0 z-40 border-b border-[var(--color-line)] bg-black/85 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-[var(--color-line)] bg-[rgba(9,9,11,0.82)] backdrop-blur-xl">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
-        <a href="#top" className="font-display text-sm tracking-[0.14em] text-white sm:text-base">
+        <a
+          href="#top"
+          className="text-sm font-semibold tracking-tight text-[var(--color-ink)] sm:text-[0.95rem]"
+        >
           {copy.brand}
         </a>
-        <div className="flex flex-wrap items-center gap-2">
-          <div className="flex items-center" role="group" aria-label="Language">
+        <div className="flex flex-wrap items-center gap-1.5">
+          <div
+            className="flex items-center rounded-full bg-[var(--color-elevated)] p-0.5"
+            role="group"
+            aria-label="Language"
+          >
             {locales.map((code) => (
               <button
                 key={code}
                 type="button"
-                className="sx-btn sx-btn-ghost inline-flex px-2.5 py-1.5 text-[0.65rem]"
-                data-active={locale === code}
+                className="rounded-full px-2.5 py-1.5 text-xs font-medium transition-colors"
+                style={{
+                  background: locale === code ? 'var(--color-hover)' : 'transparent',
+                  color: locale === code ? 'var(--color-ink)' : 'var(--color-mute)',
+                }}
                 onClick={() => onSetLocale(code)}
               >
                 {LOCALE_LABEL[code]}
@@ -49,7 +59,7 @@ export function SiteHeader({
           </div>
           <button
             type="button"
-            className="sx-btn sx-btn-ghost inline-flex px-2.5 py-1.5 text-[0.65rem]"
+            className="sx-btn sx-btn-ghost inline-flex px-2.5 py-1.5 text-xs"
             data-active={snowEnabled}
             onClick={onToggleSnow}
             aria-pressed={snowEnabled}
@@ -61,7 +71,7 @@ export function SiteHeader({
             href={ISSUE_URL}
             target="_blank"
             rel="noreferrer"
-            className="sx-btn hidden px-3 py-1.5 text-[0.7rem] sm:inline-flex"
+            className="sx-btn hidden px-3 py-1.5 text-xs sm:inline-flex"
           >
             {t('submitReceipt', locale)}
           </a>
@@ -69,7 +79,7 @@ export function SiteHeader({
             href={DATA_URL}
             target="_blank"
             rel="noreferrer"
-            className="sx-btn sx-btn-ghost hidden px-3 py-1.5 text-[0.7rem] md:inline-flex"
+            className="sx-btn sx-btn-ghost hidden px-3 py-1.5 text-xs md:inline-flex"
           >
             {t('editData', locale)}
           </a>

@@ -1,20 +1,24 @@
 @import "tailwindcss";
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/geist-mono";
 
 @theme {
-  --color-void: #000000;
-  --color-surface: #0a0a0a;
-  --color-panel: #111111;
-  --color-ink: #ffffff;
-  --color-mute: #c4c4cc;
-  --color-soft: #e2e2e6;
-  --color-line: rgba(255, 255, 255, 0.14);
-  --color-scrub: #ff3b30;
-  --color-amber: #e8a317;
-  --color-perk: #3ecf8e;
-  --color-link: #c8d0d8;
-  --font-display: "Barlow Condensed", "Space Grotesk", sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --font-body: "Noto Sans TC", "Noto Sans SC", "Space Grotesk", sans-serif;
+  --color-canvas: #09090b;
+  --color-surface: #111113;
+  --color-elevated: #141416;
+  --color-hover: #1a1a1e;
+  --color-ink: #fafafa;
+  --color-mute: #a1a1aa;
+  --color-soft: #d4d4d8;
+  --color-line: rgba(255, 255, 255, 0.08);
+  --color-line-strong: rgba(255, 255, 255, 0.14);
+  --color-scrub: #f87171;
+  --color-amber: #fcd34d;
+  --color-perk: #34d399;
+  --color-link: #a1a1aa;
+  --font-sans: "Geist Variable", "Noto Sans TC", "Noto Sans SC", ui-sans-serif,
+    system-ui, sans-serif;
+  --font-mono: "Geist Mono Variable", "Geist Variable", ui-monospace, monospace;
 }
 
 * {
@@ -29,9 +33,10 @@ body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
-  background: #000000;
+  background: var(--color-canvas);
   color: var(--color-ink);
-  font-family: var(--font-body);
+  font-family: var(--font-sans);
+  font-feature-settings: "ss01" on, "cv11" on;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -42,12 +47,9 @@ body::before {
   position: fixed;
   inset: 0;
   z-index: 0;
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.028) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
-  background-size: 56px 56px;
-  mask-image: radial-gradient(ellipse at 50% 0%, black 10%, transparent 70%);
-  opacity: 0.7;
+  background:
+    radial-gradient(ellipse 90% 50% at 50% -10%, rgba(255, 255, 255, 0.035), transparent 55%);
+  opacity: 1;
 }
 
 #root {
@@ -56,14 +58,8 @@ body::before {
 }
 
 ::selection {
-  background: rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.16);
   color: #fff;
-}
-
-.font-display {
-  font-family: var(--font-display);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
 }
 
 .font-mono {
@@ -71,78 +67,85 @@ body::before {
 }
 
 .panel {
-  background: #0a0a0a;
+  background: var(--color-surface);
   border: 1px solid var(--color-line);
+  border-radius: 1rem;
 }
 
 .sx-btn {
   align-items: center;
   justify-content: center;
-  gap: 0.5rem;
-  border: 1px solid #ffffff;
-  background: transparent;
-  color: #ffffff;
-  font-family: var(--font-display);
+  gap: 0.45rem;
+  border: 1px solid transparent;
+  border-radius: 0.75rem;
+  background: #ffffff;
+  color: #09090b;
+  font-family: var(--font-sans);
   font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  padding: 0.85rem 1.4rem;
+  font-size: 0.875rem;
+  letter-spacing: -0.01em;
+  padding: 0.7rem 1.15rem;
   cursor: pointer;
-  transition: background 160ms ease, color 160ms ease, border-color 160ms ease,
-    transform 160ms ease;
+  transition: background 140ms ease, color 140ms ease, border-color 140ms ease,
+    transform 140ms ease;
 }
 
 .sx-btn:hover {
-  background: #ffffff;
-  color: #000000;
+  background: #e4e4e7;
 }
 
 .sx-btn:active {
   transform: translateY(1px);
 }
 
+.sx-btn:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.35);
+  outline-offset: 2px;
+}
+
 .sx-btn-ghost {
-  border-color: rgba(255, 255, 255, 0.28);
+  background: transparent;
+  border-color: var(--color-line);
   color: var(--color-soft);
 }
 
 .sx-btn-ghost:hover {
-  border-color: #ffffff;
-  background: transparent;
-  color: #ffffff;
+  background: var(--color-hover);
+  border-color: var(--color-line-strong);
+  color: var(--color-ink);
 }
 
 .sx-btn-ghost[data-active="true"] {
-  border-color: #ffffff;
-  background: #ffffff;
-  color: #000000;
+  background: var(--color-hover);
+  border-color: var(--color-line-strong);
+  color: var(--color-ink);
 }
 
 .status-dot {
-  width: 0.5rem;
-  height: 0.5rem;
+  width: 0.45rem;
+  height: 0.45rem;
   border-radius: 9999px;
-  background: var(--color-scrub);
-  box-shadow: 0 0 0 0 rgba(255, 59, 48, 0.55);
+  background: #f87171;
+  box-shadow: 0 0 0 0 rgba(248, 113, 113, 0.45);
   animation: pulse-scrub 1.8s ease-out infinite;
 }
 
 @keyframes pulse-scrub {
   0% {
-    box-shadow: 0 0 0 0 rgba(255, 59, 48, 0.45);
+    box-shadow: 0 0 0 0 rgba(248, 113, 113, 0.4);
   }
   70% {
-    box-shadow: 0 0 0 8px rgba(255, 59, 48, 0);
+    box-shadow: 0 0 0 7px rgba(248, 113, 113, 0);
   }
   100% {
-    box-shadow: 0 0 0 0 rgba(255, 59, 48, 0);
+    box-shadow: 0 0 0 0 rgba(248, 113, 113, 0);
   }
 }
 
 @keyframes rise-in {
   from {
     opacity: 0;
-    transform: translateY(10px);
+    transform: translateY(8px);
   }
   to {
     opacity: 1;
@@ -153,7 +156,7 @@ body::before {
 @keyframes toast-in {
   from {
     opacity: 0;
-    transform: translateY(6px);
+    transform: translateY(4px);
   }
   to {
     opacity: 1;
@@ -162,84 +165,92 @@ body::before {
 }
 
 .rise {
-  animation: rise-in 650ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: rise-in 550ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .rise-delay-1 {
-  animation-delay: 70ms;
+  animation-delay: 60ms;
 }
 
 .rise-delay-2 {
-  animation-delay: 140ms;
+  animation-delay: 120ms;
 }
 
 .toast-pop {
-  animation: toast-in 200ms ease-out both;
+  animation: toast-in 180ms ease-out both;
+}
+
+.stamp {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  padding: 0.2rem 0.55rem;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
 }
 
 .stamp-scrubbed {
-  color: #ff6b63;
-  border-color: rgba(255, 59, 48, 0.45);
-  background: rgba(255, 59, 48, 0.1);
+  color: #f87171;
+  background: rgba(239, 68, 68, 0.12);
 }
 
 .stamp-new_promise {
-  color: #f0bc4d;
-  border-color: rgba(232, 163, 23, 0.45);
-  background: rgba(232, 163, 23, 0.1);
+  color: #fcd34d;
+  background: rgba(245, 158, 11, 0.12);
 }
 
 .stamp-flipflop {
-  color: #ff8a82;
-  border-color: rgba(255, 59, 48, 0.4);
-  background: rgba(255, 59, 48, 0.08);
+  color: #fb7185;
+  background: rgba(244, 63, 94, 0.12);
 }
 
 .stamp-perk {
-  color: #6ee7b0;
-  border-color: rgba(62, 207, 142, 0.45);
-  background: rgba(62, 207, 142, 0.1);
+  color: #34d399;
+  background: rgba(16, 185, 129, 0.12);
 }
 
 .filter-chip {
-  border: 1px solid rgba(255, 255, 255, 0.18);
+  border: 1px solid transparent;
+  border-radius: 9999px;
   background: transparent;
-  color: var(--color-soft);
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  padding: 0.45rem 0.7rem;
+  color: var(--color-mute);
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  padding: 0.4rem 0.75rem;
   cursor: pointer;
-  transition: border-color 140ms ease, color 140ms ease, background 140ms ease;
+  transition: background 140ms ease, color 140ms ease, border-color 140ms ease;
 }
 
 .filter-chip:hover {
-  border-color: rgba(255, 255, 255, 0.5);
-  color: #ffffff;
+  background: var(--color-hover);
+  color: var(--color-ink);
 }
 
 .filter-chip[data-active="true"] {
-  border-color: #ffffff;
-  color: #000000;
-  background: #ffffff;
+  background: var(--color-hover);
+  border-color: var(--color-line-strong);
+  color: var(--color-ink);
 }
 
 .drift-node {
-  width: 0.6rem;
-  height: 0.6rem;
-  border: 1px solid #ffffff;
-  background: #000000;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 9999px;
+  background: #3f3f46;
 }
 
 .drift-node[data-latest="true"] {
-  background: var(--color-amber);
-  border-color: var(--color-amber);
+  background: #fcd34d;
 }
 
 .t-plus {
+  font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
-  letter-spacing: 0.02em;
+  letter-spacing: -0.04em;
 }
 
 .snowfall-canvas {
@@ -249,6 +260,10 @@ body::before {
   pointer-events: none;
   width: 100%;
   height: 100%;
+}
+
+.quote {
+  line-height: 1.65;
 }
 
 @media (prefers-reduced-motion: reduce) {

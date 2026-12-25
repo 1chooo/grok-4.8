@@ -17,7 +17,7 @@ export function Scoreboard({ people, locale }: ScoreboardProps) {
   return (
     <section className="border-b border-[var(--color-line)] py-14">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <h2 className="mb-8 font-display text-2xl font-semibold text-white sm:text-3xl">
+        <h2 className="mb-8 text-2xl font-semibold tracking-tight text-[var(--color-ink)] sm:text-3xl">
           {t('scoreboard', locale)}
         </h2>
 
@@ -28,21 +28,23 @@ export function Scoreboard({ people, locale }: ScoreboardProps) {
               <article key={person.id} className="panel p-5">
                 <div className="flex items-start justify-between gap-3">
                   <div>
-                    <p className="font-display text-xl font-semibold text-white">
+                    <p className="text-lg font-semibold tracking-tight text-[var(--color-ink)]">
                       {localize(locale, person.name, person.display_zh, person.display_zh_cn)}
                     </p>
                     <a
                       href={`https://x.com/${person.handle}`}
                       target="_blank"
                       rel="noreferrer"
-                      className="mt-1 inline-block font-mono text-xs text-[var(--color-link)] hover:text-white"
+                      className="mt-1 inline-block font-mono text-xs text-[var(--color-mute)] hover:text-[var(--color-ink)]"
                     >
                       @{person.handle}
                     </a>
                   </div>
                   <span
-                    className={`font-mono text-[0.6rem] tracking-[0.08em] uppercase ${
-                      person.official ? 'text-[var(--color-mute)]' : 'text-[var(--color-amber)]'
+                    className={`rounded-full px-2 py-0.5 font-mono text-[0.65rem] ${
+                      person.official
+                        ? 'bg-[var(--color-hover)] text-[var(--color-mute)]'
+                        : 'bg-amber-500/12 text-amber-300'
                     }`}
                   >
                     {person.official ? t('official', locale) : t('community', locale)}
@@ -54,7 +56,7 @@ export function Scoreboard({ people, locale }: ScoreboardProps) {
                 </p>
 
                 {isPoteto ? (
-                  <p className="mt-3 inline-flex border border-white/20 px-2 py-1 font-mono text-[0.65rem] tracking-[0.06em] text-[var(--color-soft)] uppercase">
+                  <p className="mt-3 inline-flex rounded-full bg-[var(--color-hover)] px-2.5 py-1 font-mono text-[0.65rem] text-[var(--color-soft)]">
                     {t('potetoBadge', locale)}
                   </p>
                 ) : null}
@@ -72,7 +74,7 @@ export function Scoreboard({ people, locale }: ScoreboardProps) {
                     accent={person.scoreboard.pivots > 0 ? 'amber' : undefined}
                   />
                 </div>
-                <p className="mt-4 font-mono text-[0.7rem] leading-relaxed text-[var(--color-mute)]">
+                <p className="mt-4 font-mono text-xs leading-relaxed text-[var(--color-mute)]">
                   {localize(
                     locale,
                     person.scoreboard.note_en,
@@ -100,17 +102,15 @@ function Stat({
 }) {
   const color =
     accent === 'scrub'
-      ? 'text-[var(--color-scrub)]'
+      ? 'text-red-400'
       : accent === 'amber'
-        ? 'text-[var(--color-amber)]'
-        : 'text-white'
+        ? 'text-amber-300'
+        : 'text-[var(--color-ink)]'
 
   return (
     <div>
-      <p className="font-mono text-[0.6rem] tracking-[0.08em] text-[var(--color-mute)] uppercase">
-        {label}
-      </p>
-      <p className={`mt-1 font-display text-3xl font-bold ${color}`}>{value}</p>
+      <p className="font-mono text-[0.65rem] text-[var(--color-mute)]">{label}</p>
+      <p className={`mt-1 font-mono text-3xl font-medium tracking-tight ${color}`}>{value}</p>
     </div>
   )
 }
