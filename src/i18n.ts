@@ -74,6 +74,11 @@ export const copy = {
     'zh-TW': '任務日誌',
     'zh-CN': '任务日志',
   },
+  overview: {
+    en: 'Overview',
+    'zh-TW': '總覽',
+    'zh-CN': '总览',
+  },
   all: {
     en: 'All',
     'zh-TW': '全部',
@@ -126,6 +131,16 @@ export const copy = {
     'zh-TW': '此篩選下無事件。',
     'zh-CN': '此筛选下无事件。',
   },
+  showAll: {
+    en: 'Show all',
+    'zh-TW': '顯示全部',
+    'zh-CN': '显示全部',
+  },
+  showLess: {
+    en: 'Show less',
+    'zh-TW': '收合',
+    'zh-CN': '收起',
+  },
   footerDisclaimer: {
     en: 'Unofficial parody tracker. Not affiliated with SpaceX, SpaceXSI, or xAI.',
     'zh-TW': '非官方迷因追蹤站，與 SpaceX、SpaceXSI、xAI 無關。',
@@ -155,6 +170,10 @@ export function hypeHeadline(days: number, locale: Locale): string {
   if (locale === 'zh-TW') return `已經吹牛 ${days} 天了`
   if (locale === 'zh-CN') return `已经吹牛 ${days} 天了`
   return `${days} days of Grok 4.8 hype.`
+}
+
+export function showAllLabel(count: number, locale: Locale): string {
+  return `${t('showAll', locale)} ${count}`
 }
 
 export const holdToasts = [

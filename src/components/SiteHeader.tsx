@@ -24,7 +24,7 @@ export function SiteHeader({
 }: SiteHeaderProps) {
   return (
     <header className="sticky top-0 z-40 border-b border-[var(--color-line)] bg-[rgba(9,9,11,0.94)] backdrop-blur-xl">
-      <div className="page-shell flex items-center justify-between gap-2 py-2.5">
+      <div className="dash-shell flex items-center justify-between gap-2 py-2.5">
         <a
           href="#top"
           className="shrink-0 text-[0.95rem] font-semibold tracking-tight text-[var(--color-ink)]"
