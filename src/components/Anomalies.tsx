@@ -1,5 +1,6 @@
-import { copy } from '../i18n'
+import { t } from '../i18n'
 import { formatEt } from '../lib/format'
+import { localize } from '../lib/localize'
 import type { Anomaly, Locale, PromiseEvent } from '../types'
 import { Stamp } from './Stamp'
 
@@ -15,14 +16,9 @@ export function Anomalies({ anomalies, events, locale }: AnomaliesProps) {
   return (
     <section className="border-b border-[var(--color-line)] py-14">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <header className="mb-8">
-          <h2 className="font-display text-2xl font-semibold text-white sm:text-3xl">
-            {copy.anomalies[locale]}
-          </h2>
-          <p className="mt-2 text-sm text-[var(--color-mute)] sm:text-base">
-            {copy.anomaliesSub[locale]}
-          </p>
-        </header>
+        <h2 className="mb-8 font-display text-2xl font-semibold text-white sm:text-3xl">
+          {t('anomalies', locale)}
+        </h2>
 
         <div className="space-y-8">
           {anomalies.map((anomaly) => {
@@ -32,24 +28,15 @@ export function Anomalies({ anomalies, events, locale }: AnomaliesProps) {
 
             return (
               <div key={anomaly.id} className="panel p-5 sm:p-6">
-                <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
-                  <h3 className="font-display text-xl font-semibold text-[var(--color-scrub)] sm:text-2xl">
-                    {locale === 'zh' ? anomaly.title_zh : anomaly.title_en}
-                  </h3>
-                  <span className="font-mono text-[0.65rem] tracking-[0.1em] text-[var(--color-mute)] uppercase">
-                    {linked.length} RECEIPTS
-                  </span>
-                </div>
+                <h3 className="mb-5 font-display text-xl font-semibold text-white sm:text-2xl">
+                  {localize(locale, anomaly.title_en, anomaly.title_zh, anomaly.title_zh_cn)}
+                </h3>
 
-                <div
-                  className={`grid gap-3 ${
-                    linked.length > 2 ? 'md:grid-cols-2' : 'md:grid-cols-2'
-                  }`}
-                >
+                <div className="grid gap-3 md:grid-cols-2">
                   {linked.map((event, index) => (
                     <article
                       key={event.id}
-                      className="relative border border-[var(--color-line)] bg-black/50 p-4"
+                      className="border border-[var(--color-line)] bg-black p-4"
                     >
                       <div className="mb-3 flex flex-wrap items-center gap-2">
                         <span className="font-mono text-[0.65rem] text-[var(--color-mute)]">
@@ -64,15 +51,15 @@ export function Anomalies({ anomalies, events, locale }: AnomaliesProps) {
                         “{event.quote}”
                       </blockquote>
                       <p className="mt-3 text-sm leading-relaxed text-[var(--color-mute)]">
-                        {locale === 'zh' ? event.note_zh : event.note_en}
+                        {localize(locale, event.note_en, event.note_zh, event.note_zh_cn)}
                       </p>
                       <a
                         href={event.url}
                         target="_blank"
                         rel="noreferrer"
-                        className="mt-4 inline-flex font-mono text-[0.68rem] tracking-[0.06em] text-[var(--color-cyan)] uppercase hover:underline"
+                        className="mt-4 inline-flex font-mono text-[0.68rem] tracking-[0.06em] text-[var(--color-link)] uppercase hover:text-white"
                       >
-                        {copy.viewReceipt[locale]}
+                        {t('viewReceipt', locale)}
                       </a>
                     </article>
                   ))}

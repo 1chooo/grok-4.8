@@ -1,23 +1,27 @@
 import { useCallback, useEffect, useState } from 'react'
+import { localeTag } from '../lib/localize'
 import type { Locale } from '../types'
 
 const STORAGE_KEY = 'grok48-locale'
+const LOCALES: Locale[] = ['en', 'zh-TW', 'zh-CN']
 
 function readLocale(): Locale {
   try {
     const raw = localStorage.getItem(STORAGE_KEY)
-    if (raw === 'en' || raw === 'zh') return raw
+    if (raw === 'en' || raw === 'zh-TW' || raw === 'zh-CN') return raw
+    // Migrate previous zh default
+    if (raw === 'zh') return 'zh-TW'
   } catch {
     /* ignore */
   }
-  return 'zh'
+  return 'en'
 }
 
 export function useLocale() {
   const [locale, setLocaleState] = useState<Locale>(readLocale)
 
   useEffect(() => {
-    document.documentElement.lang = locale === 'zh' ? 'zh-Hant' : 'en'
+    document.documentElement.lang = localeTag(locale)
   }, [locale])
 
   const setLocale = useCallback((next: Locale) => {
@@ -29,9 +33,5 @@ export function useLocale() {
     }
   }, [])
 
-  const toggle = useCallback(() => {
-    setLocale(locale === 'zh' ? 'en' : 'zh')
-  }, [locale, setLocale])
-
-  return { locale, setLocale, toggle }
+  return { locale, setLocale, locales: LOCALES }
 }

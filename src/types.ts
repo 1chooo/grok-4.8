@@ -1,4 +1,4 @@
-export type Locale = 'zh' | 'en'
+export type Locale = 'en' | 'zh-TW' | 'zh-CN'
 
 export type EventStamp = 'scrubbed' | 'new_promise' | 'flipflop' | 'perk'
 export type EventType = 'promise' | 'tease' | 'admission' | 'walkback' | 'perk'
@@ -19,6 +19,7 @@ export interface PersonScoreboard {
   pivots: number
   note_en: string
   note_zh: string
+  note_zh_cn: string
 }
 
 export interface Person {
@@ -26,10 +27,13 @@ export interface Person {
   handle: string
   name: string
   display_zh: string
+  display_zh_cn: string
   role_en: string
   role_zh: string
+  role_zh_cn: string
   bio_en: string
   bio_zh: string
+  bio_zh_cn: string
   official: boolean
   scoreboard: PersonScoreboard
 }
@@ -39,8 +43,10 @@ export interface SpecDrift {
   date: string
   label_en: string
   label_zh: string
+  label_zh_cn: string
   detail_en: string
   detail_zh: string
+  detail_zh_cn: string
 }
 
 export interface PromiseEvent {
@@ -56,12 +62,14 @@ export interface PromiseEvent {
   superseded_by: string | null
   note_en: string
   note_zh: string
+  note_zh_cn: string
 }
 
 export interface Anomaly {
   id: string
   title_en: string
   title_zh: string
+  title_zh_cn: string
   person: string
   events: string[]
 }
@@ -69,6 +77,7 @@ export interface Anomaly {
 export interface LatestPromise {
   window_text_en: string
   window_text_zh: string
+  window_text_zh_cn: string
   event_id: string
   promised_at: string
 }

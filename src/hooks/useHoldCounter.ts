@@ -1,6 +1,5 @@
 import { useCallback, useState } from 'react'
 import { holdToasts } from '../i18n'
-import type { Locale } from '../types'
 
 const STORAGE_KEY = 'grok48-hold-count'
 
@@ -15,7 +14,7 @@ function readCount(): number {
   }
 }
 
-export function useHoldCounter(locale: Locale) {
+export function useHoldCounter() {
   const [count, setCount] = useState(readCount)
   const [toast, setToast] = useState<string | null>(null)
 
@@ -29,13 +28,12 @@ export function useHoldCounter(locale: Locale) {
       }
       return next
     })
-    const list = holdToasts[locale]
-    const message = list[Math.floor(Math.random() * list.length)]
+    const message = holdToasts[Math.floor(Math.random() * holdToasts.length)]
     setToast(message)
     window.setTimeout(() => {
       setToast((current) => (current === message ? null : current))
     }, 2800)
-  }, [locale])
+  }, [])
 
   return { count, hold, toast }
 }

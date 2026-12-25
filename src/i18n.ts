@@ -1,151 +1,174 @@
 import type { Locale } from './types'
 
+type Tri = { readonly en: string; readonly 'zh-TW': string; readonly 'zh-CN': string }
+
 export const copy = {
   brand: 'MISSION // GROK 4.8',
-  launchStatus: {
-    zh: '發射狀態',
-    en: 'LAUNCH STATUS',
-  },
   scrubbed: {
-    zh: '跳票 SCRUBBED',
     en: 'SCRUBBED',
+    'zh-TW': '跳票',
+    'zh-CN': '跳票',
   },
   missionElapsed: {
-    zh: '任務流逝時間',
     en: 'MISSION ELAPSED',
-  },
-  sinceNamed: {
-    zh: '自首次命名起算',
-    en: 'SINCE FIRST NAMED',
+    'zh-TW': '任務流逝',
+    'zh-CN': '任务流逝',
   },
   currentWindow: {
-    zh: '目前承諾窗口',
-    en: 'CURRENT PROMISE WINDOW',
+    en: 'CURRENT WINDOW',
+    'zh-TW': '目前窗口',
+    'zh-CN': '当前窗口',
   },
   holdCta: {
-    zh: 'HOLD FOR LAUNCH / 我也在等 🫓',
     en: 'HOLD FOR LAUNCH / STILL WAITING 🫓',
+    'zh-TW': 'HOLD FOR LAUNCH / 我也在等 🫓',
+    'zh-CN': 'HOLD FOR LAUNCH / 我也在等 🫓',
   },
   holdsLogged: {
-    zh: '本地 HOLD 次數',
-    en: 'LOCAL HOLDS LOGGED',
+    en: 'HOLDS',
+    'zh-TW': 'HOLD',
+    'zh-CN': 'HOLD',
+  },
+  snowOn: {
+    en: 'SNOW',
+    'zh-TW': '降雪',
+    'zh-CN': '降雪',
+  },
+  snowOff: {
+    en: 'SNOW',
+    'zh-TW': '降雪',
+    'zh-CN': '降雪',
   },
   specDrift: {
-    zh: '規格漂移 / GOALPOST TELEMETRY',
-    en: 'SPEC DRIFT / GOALPOST TELEMETRY',
-  },
-  specDriftSub: {
-    zh: 'Grok 4.8 規格一路突變的水平遙測。',
-    en: 'Horizontal telemetry of how Grok 4.8 kept mutating.',
+    en: 'SPEC DRIFT',
+    'zh-TW': '規格漂移',
+    'zh-CN': '规格漂移',
   },
   scoreboard: {
-    zh: '問責矩陣 / ACCOUNTABILITY',
-    en: 'ACCOUNTABILITY MATRIX',
+    en: 'ACCOUNTABILITY',
+    'zh-TW': '問責矩陣',
+    'zh-CN': '问责矩阵',
   },
-  scoreboardSub: {
-    zh: '誰畫餅、誰跳票、誰無辜被催。',
-    en: 'Who promised, who scrubbed, who got pinged for free.',
+  promises: {
+    en: 'PROMISES',
+    'zh-TW': '承諾',
+    'zh-CN': '承诺',
   },
-  promises: { zh: '承諾', en: 'PROMISES' },
-  scrubs: { zh: '跳票', en: 'SCRUBS' },
-  pivots: { zh: '轉向', en: 'PIVOTS' },
-  official: { zh: '官方', en: 'OFFICIAL' },
-  community: { zh: '社群造勢', en: 'COMMUNITY HYPE' },
+  scrubs: {
+    en: 'SCRUBS',
+    'zh-TW': '跳票',
+    'zh-CN': '跳票',
+  },
+  pivots: {
+    en: 'PIVOTS',
+    'zh-TW': '轉向',
+    'zh-CN': '转向',
+  },
+  official: {
+    en: 'OFFICIAL',
+    'zh-TW': '官方',
+    'zh-CN': '官方',
+  },
+  community: {
+    en: 'COMMUNITY',
+    'zh-TW': '社群',
+    'zh-CN': '社群',
+  },
   anomalies: {
-    zh: '打臉對照 / MISSION ANOMALIES',
-    en: 'RECEIPT SHOWDOWN / MISSION ANOMALIES',
-  },
-  anomaliesSub: {
-    zh: '最狠的並排收據。',
-    en: 'The side-by-side receipts that hit hardest.',
+    en: 'MISSION ANOMALIES',
+    'zh-TW': '打臉對照',
+    'zh-CN': '打脸对照',
   },
   missionLog: {
-    zh: '完整任務日誌 / MISSION LOG',
-    en: 'FULL CHRONOLOGICAL MISSION LOG',
+    en: 'MISSION LOG',
+    'zh-TW': '任務日誌',
+    'zh-CN': '任务日志',
   },
-  missionLogSub: {
-    zh: '每一則已驗證事件，附原推收據。',
-    en: 'Every verified event with the original X receipt.',
+  all: {
+    en: 'ALL',
+    'zh-TW': '全部',
+    'zh-CN': '全部',
   },
-  filterPerson: { zh: '人物', en: 'PERSON' },
-  filterType: { zh: '類型', en: 'TYPE' },
-  all: { zh: '全部', en: 'ALL' },
-  perks: { zh: '安撫', en: 'PERKS' },
+  perks: {
+    en: 'PERKS',
+    'zh-TW': '安撫',
+    'zh-CN': '安抚',
+  },
   stampLabels: {
-    scrubbed: { zh: '跳票 SCRUBBED', en: 'SCRUBBED' },
-    new_promise: { zh: '新餅 NEW TARGET', en: 'NEW TARGET' },
-    flipflop: { zh: '打臉 FLIP-FLOP', en: 'FLIP-FLOP' },
-    perk: { zh: '安撫 PERK', en: 'PERK' },
+    scrubbed: {
+      en: 'SCRUBBED',
+      'zh-TW': '跳票',
+      'zh-CN': '跳票',
+    },
+    new_promise: {
+      en: 'NEW TARGET',
+      'zh-TW': '新餅',
+      'zh-CN': '新饼',
+    },
+    flipflop: {
+      en: 'FLIP-FLOP',
+      'zh-TW': '打臉',
+      'zh-CN': '打脸',
+    },
+    perk: {
+      en: 'PERK',
+      'zh-TW': '安撫',
+      'zh-CN': '安抚',
+    },
   },
   viewReceipt: {
-    zh: 'VIEW RECEIPT ON X ↗',
-    en: 'VIEW RECEIPT ON X ↗',
+    en: 'VIEW ON X ↗',
+    'zh-TW': '查看原推 ↗',
+    'zh-CN': '查看原帖 ↗',
   },
   submitReceipt: {
-    zh: 'SUBMIT NEW RECEIPT / 回報新的餅',
-    en: 'SUBMIT NEW RECEIPT / REPORT A PROMISE',
+    en: 'SUBMIT RECEIPT',
+    'zh-TW': '回報新的餅',
+    'zh-CN': '回报新的饼',
   },
   editData: {
-    zh: 'EDIT DATA ON GITHUB',
-    en: 'EDIT DATA ON GITHUB',
+    en: 'EDIT DATA',
+    'zh-TW': '編輯資料',
+    'zh-CN': '编辑数据',
   },
   noEvents: {
-    zh: '此濾鏡下無事件。',
     en: 'No events match these filters.',
+    'zh-TW': '此篩選下無事件。',
+    'zh-CN': '此筛选下无事件。',
   },
   footerDisclaimer: {
-    zh: '非官方迷因／惡搞追蹤站，與 SpaceX、SpaceXSI、xAI 無關。資料來自公開 X 貼文，僅供娛樂與問責存檔。',
-    en: 'Unofficial parody / meme tracker. Not affiliated with SpaceX, SpaceXSI, or xAI. Data from public X posts for entertainment and accountability archival.',
+    en: 'Unofficial parody tracker. Not affiliated with SpaceX, SpaceXSI, or xAI.',
+    'zh-TW': '非官方迷因追蹤站，與 SpaceX、SpaceXSI、xAI 無關。',
+    'zh-CN': '非官方迷因追踪站，与 SpaceX、SpaceXSI、xAI 无关。',
   },
-  footerRepo: {
-    zh: '原始碼與資料',
-    en: 'Source & data',
-  },
-  et: {
-    zh: '美東時間 ET',
-    en: 'ET',
-  },
-  communityNote: {
-    zh: '非官方員工',
-    en: 'NOT AN EMPLOYEE',
+  contribute: {
+    en: 'KEEP THE RECEIPTS',
+    'zh-TW': '一起補收據',
+    'zh-CN': '一起补收据',
   },
   potetoBadge: {
-    zh: '0 SCRUBS // 無辜被催單',
     en: '0 SCRUBS // INNOCENT',
+    'zh-TW': '0 SCRUBS // 無辜被催單',
+    'zh-CN': '0 SCRUBS // 无辜被催单',
   },
-  namedDate: {
-    zh: '2026-09-13 · 21:24 ET',
-    en: '2026-09-13 · 21:24 ET',
-  },
+  namedDate: '2026-09-13 · 21:24 ET',
 } as const
 
-type Localized = { readonly zh: string; readonly en: string }
-
-export function t(key: keyof typeof copy, locale: Locale): string {
-  const value = copy[key]
-  if (typeof value === 'string') return value
-  return (value as Localized)[locale]
+export function t(
+  key: Exclude<keyof typeof copy, 'stampLabels' | 'brand' | 'namedDate'>,
+  locale: Locale,
+): string {
+  const value = copy[key] as Tri
+  return value[locale]
 }
 
-export const holdToasts = {
-  zh: [
-    'HOLD LOGGED — LAUNCH SCRUBBED AGAIN',
-    'TELEMETRY ACK — STILL NO FAIRING',
-    'PAD HOLD CONFIRMED — T-MINUS UNKNOWN',
-    'REQUEST QUEUED — RANGE SAFETY SAYS NO',
-    'HOLD ACCEPTED — BETA AFTER CHRISTMAS™',
-    'MISSION CLOCK TICKING — MODEL NOT',
-    'FLATBREAD SECURED — LAUNCH VEHICLE MISSING',
-    'GO/NO-GO: NO-GO — TRY AGAIN NEVER',
-  ],
-  en: [
-    'HOLD LOGGED — LAUNCH SCRUBBED AGAIN',
-    'TELEMETRY ACK — STILL NO FAIRING',
-    'PAD HOLD CONFIRMED — T-MINUS UNKNOWN',
-    'REQUEST QUEUED — RANGE SAFETY SAYS NO',
-    'HOLD ACCEPTED — BETA AFTER CHRISTMAS™',
-    'MISSION CLOCK TICKING — MODEL NOT',
-    'FLATBREAD SECURED — LAUNCH VEHICLE MISSING',
-    'GO/NO-GO: NO-GO — TRY AGAIN NEVER',
-  ],
-}
+export const holdToasts = [
+  'HOLD LOGGED — LAUNCH SCRUBBED AGAIN',
+  'TELEMETRY ACK — STILL NO FAIRING',
+  'PAD HOLD CONFIRMED — T-MINUS UNKNOWN',
+  'REQUEST QUEUED — RANGE SAFETY SAYS NO',
+  'HOLD ACCEPTED — BETA AFTER CHRISTMAS™',
+  'MISSION CLOCK TICKING — MODEL NOT',
+  'FLATBREAD SECURED — LAUNCH VEHICLE MISSING',
+  'GO/NO-GO: NO-GO — TRY AGAIN NEVER',
+] as const
