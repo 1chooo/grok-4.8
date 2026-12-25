@@ -147,8 +147,8 @@ export const copy = {
     },
     perk: {
       en: 'Perk',
-      'zh-TW': '安撫',
-      'zh-CN': '安抚',
+      'zh-TW': '安撫貼',
+      'zh-CN': '安抚帖',
     },
   },
   viewReceipt: {

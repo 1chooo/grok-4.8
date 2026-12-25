@@ -584,6 +584,20 @@ body::before {
   padding: 0;
 }
 
+.log-receipt-link {
+  display: inline-flex;
+  min-height: 1.55rem;
+  align-items: center;
+  margin-top: 0.12rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--color-mute);
+}
+
+.log-receipt-link:hover {
+  color: var(--color-ink);
+}
+
 .clamp-1,
 .clamp-2 {
   display: -webkit-box;
@@ -1141,13 +1155,19 @@ body::before {
   left: 0;
   right: 0;
   bottom: 0;
-  z-index: 3;
+  z-index: 0;
   display: block;
   width: 100%;
   height: calc(6.1rem + env(safe-area-inset-bottom));
   pointer-events: none;
   image-rendering: pixelated;
   mask-image: linear-gradient(to bottom, transparent 0%, #000 22%, #000 100%);
+}
+
+main,
+footer {
+  position: relative;
+  z-index: 1;
 }
 
 .quote {
