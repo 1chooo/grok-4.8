@@ -4,21 +4,6 @@
   "as_of": "2026-12-24",
   "rows": [
     {
-      "id": "grok-4.20",
-      "model": "Grok 4.20",
-      "preview_en": "Dec 10, 2025",
-      "preview_zh": "2025.12.10",
-      "preview_zh_cn": "2025.12.10",
-      "expected_en": "~Dec 31 · ~3 weeks",
-      "expected_zh": "約 12 月 31 日 · 約 3 週",
-      "expected_zh_cn": "约 12 月 31 日 · 约 3 周",
-      "actual_en": "Feb 18, 2026 · 70 days · public beta",
-      "actual_zh": "2026.02.18 · 70 天後公測",
-      "actual_zh_cn": "2026.02.18 · 70 天后公测",
-      "delta": "~3.3×",
-      "status": "late"
-    },
-    {
       "id": "grok-4.6",
       "model": "Grok 4.6",
       "preview_en": "Jul 30, 2026",
