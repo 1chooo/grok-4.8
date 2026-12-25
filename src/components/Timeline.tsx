@@ -303,7 +303,7 @@ export function Timeline({ events, people, locale }: TimelineProps) {
                                 </span>
                               </span>
                               <span
-                                className={`quote mt-1 block text-sm text-[var(--color-ink)] ${
+                                className={`quote mt-0.5 block text-sm text-[var(--color-ink)] ${
                                   open ? '' : 'clamp-1'
                                 }`}
                               >
@@ -314,19 +314,20 @@ export function Timeline({ events, people, locale }: TimelineProps) {
                           </button>
 
                           {open ? (
-                            <p className="mt-2 text-sm leading-relaxed text-[var(--color-mute)]">
-                              {localize(locale, event.note_en, event.note_zh, event.note_zh_cn)}
-                            </p>
+                            <>
+                              <p className="mt-2 text-sm leading-relaxed text-[var(--color-mute)]">
+                                {localize(locale, event.note_en, event.note_zh, event.note_zh_cn)}
+                              </p>
+                              <a
+                                href={event.url}
+                                target="_blank"
+                                rel="noreferrer"
+                                className="mt-1 inline-flex min-h-8 items-center font-mono text-xs text-[var(--color-mute)] hover:text-[var(--color-ink)]"
+                              >
+                                {t('viewReceipt', locale)}
+                              </a>
+                            </>
                           ) : null}
-
-                          <a
-                            href={event.url}
-                            target="_blank"
-                            rel="noreferrer"
-                            className="mt-1 inline-flex min-h-8 items-center font-mono text-xs text-[var(--color-mute)] hover:text-[var(--color-ink)]"
-                          >
-                            {t('viewReceipt', locale)}
-                          </a>
                         </article>
                       </li>
                     )
