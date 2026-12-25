@@ -23,7 +23,7 @@ export function SiteHeader({
   onToggleSnow,
 }: SiteHeaderProps) {
   return (
-    <header className="sticky top-0 z-40 border-b border-[var(--color-line)] bg-[rgba(9,9,11,0.94)] backdrop-blur-xl">
+    <header className="sticky top-0 z-40 border-b border-[var(--color-line)] bg-[var(--color-canvas)]">
       <div className="dash-shell flex items-center justify-between gap-2 py-2.5">
         <a
           href="#top"

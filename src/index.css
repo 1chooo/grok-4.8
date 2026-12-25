@@ -105,8 +105,8 @@ body::before {
   top: 69px;
   z-index: 30;
   padding-block: 0.45rem 0.2rem;
-  background: linear-gradient(to bottom, rgba(9, 9, 11, 0.98), rgba(9, 9, 11, 0.92));
-  box-shadow: 0 -1px 0 rgba(9, 9, 11, 0.98);
+  background: var(--color-canvas);
+  box-shadow: 0 -1px 0 var(--color-canvas);
 }
 
 .dash-tabs {
@@ -453,11 +453,11 @@ body::before {
 
 .log-pills {
   position: sticky;
-  top: calc(69px + 4.35rem);
+  top: calc(69px + 4.3125rem);
   z-index: 20;
   margin: 0 0 0.55rem;
   padding: 0.2rem 0 0.35rem;
-  background: linear-gradient(to bottom, rgba(9, 9, 11, 0.98), rgba(9, 9, 11, 0.9));
+  background: var(--color-canvas);
 }
 
 .chip-scroll.log-pill-row {
