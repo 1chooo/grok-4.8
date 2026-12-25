@@ -663,24 +663,68 @@ body::before {
   color: var(--color-ink);
 }
 
-.status-dot {
-  width: 0.45rem;
-  height: 0.45rem;
+.hero-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 2.15rem;
+  padding: 0.42rem 0.95rem 0.42rem 0.72rem;
+  border: 1px solid #ff4d4d;
   border-radius: 9999px;
-  background: #f87171;
-  box-shadow: 0 0 0 0 rgba(248, 113, 113, 0.45);
-  animation: pulse-scrub 1.8s ease-out infinite;
+  background:
+    linear-gradient(180deg, rgba(92, 12, 16, 0.92), rgba(28, 6, 8, 0.94));
+  box-shadow:
+    0 0 0 1px rgba(255, 77, 77, 0.28),
+    0 0 22px rgba(239, 68, 68, 0.38),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  line-height: 1;
+  text-transform: uppercase;
+  text-shadow: 0 0 12px rgba(255, 77, 77, 0.35);
+}
+
+.status-dot {
+  width: 0.58rem;
+  height: 0.58rem;
+  flex: 0 0 auto;
+  border-radius: 9999px;
+  background: #ff4d4d;
+  box-shadow:
+    0 0 0 0 rgba(239, 68, 68, 0.7),
+    0 0 10px rgba(255, 77, 77, 0.95);
+  animation: pulse-scrub 1.6s ease-out infinite;
 }
 
 @keyframes pulse-scrub {
   0% {
-    box-shadow: 0 0 0 0 rgba(248, 113, 113, 0.4);
+    box-shadow:
+      0 0 0 0 rgba(239, 68, 68, 0.7),
+      0 0 10px rgba(255, 77, 77, 0.95);
   }
   70% {
-    box-shadow: 0 0 0 7px rgba(248, 113, 113, 0);
+    box-shadow:
+      0 0 0 8px rgba(239, 68, 68, 0),
+      0 0 10px rgba(255, 77, 77, 0.95);
   }
   100% {
-    box-shadow: 0 0 0 0 rgba(248, 113, 113, 0);
+    box-shadow:
+      0 0 0 0 rgba(239, 68, 68, 0),
+      0 0 10px rgba(255, 77, 77, 0.95);
+  }
+}
+
+@media (max-width: 639px) {
+  .hero-status {
+    min-height: 2.05rem;
+    padding: 0.4rem 0.88rem 0.4rem 0.68rem;
+    font-size: 0.78rem;
+    letter-spacing: 0.14em;
   }
 }
 
@@ -851,6 +895,16 @@ body::before {
   font-size: 0.8rem;
   line-height: 1.35;
   color: var(--color-soft);
+}
+
+.track-value a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+}
+
+.track-value a:hover {
+  color: var(--color-ink);
 }
 
 .track-cell[data-status="late"] .track-value,
@@ -1168,6 +1222,7 @@ body::before {
 @media (prefers-reduced-motion: reduce) {
   .status-dot {
     animation: none;
+    box-shadow: 0 0 10px rgba(255, 77, 77, 0.95);
   }
 
   .rise,

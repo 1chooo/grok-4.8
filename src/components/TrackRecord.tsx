@@ -35,6 +35,7 @@ export function TrackRecord({ data, locale }: TrackRecordProps) {
               <TrackCell
                 label={t('trackPreview', locale)}
                 value={localize(locale, row.preview_en, row.preview_zh, row.preview_zh_cn)}
+                href={row.preview_url}
               />
               <TrackCell
                 label={t('trackExpected', locale)}
@@ -43,6 +44,7 @@ export function TrackRecord({ data, locale }: TrackRecordProps) {
               <TrackCell
                 label={t('trackActual', locale)}
                 value={localize(locale, row.actual_en, row.actual_zh, row.actual_zh_cn)}
+                href={row.actual_url}
                 status={row.status}
               />
             </article>
@@ -51,8 +53,12 @@ export function TrackRecord({ data, locale }: TrackRecordProps) {
 
         <p className="track-note">
           {t('trackNote', locale)}{' '}
-          <a href={data.source_url} target="_blank" rel="noreferrer">
-            @{data.source_handle}
+          <a href={data.release_notes_url} target="_blank" rel="noreferrer">
+            {t('trackNoteRelease', locale)}
+          </a>
+          {t('trackNoteJoin', locale)}{' '}
+          <a href={data.promise_source_url} target="_blank" rel="noreferrer">
+            @{data.promise_source_handle}
           </a>
         </p>
       </div>
@@ -63,16 +69,26 @@ export function TrackRecord({ data, locale }: TrackRecordProps) {
 function TrackCell({
   label,
   value,
+  href,
   status,
 }: {
   label: string
   value: string
+  href?: string
   status?: TrackRecordStatus
 }) {
   return (
     <div className="track-cell" role="cell" data-status={status}>
       <span className="track-label">{label}</span>
-      <span className="track-value">{value}</span>
+      <span className="track-value">
+        {href ? (
+          <a href={href} target="_blank" rel="noreferrer">
+            {value}
+          </a>
+        ) : (
+          value
+        )}
+      </span>
     </div>
   )
 }
