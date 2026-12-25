@@ -1,0 +1,69 @@
+name: Submit new receipt / 回報新的餅
+description: Report a verified Grok 4.8 promise, scrub, flip-flop, or perk with an X URL.
+title: "[receipt] "
+labels: ["receipt"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit a verified public X post about Grok 4.8.
+        Please include the exact quote and ET timestamp when possible.
+        Do not invent quotes or dates.
+
+  - type: dropdown
+    id: person
+    attributes:
+      label: Person / 人物
+      options:
+        - elon (@elonmusk)
+        - sui (@birdabo)
+        - poteto (@poteto)
+        - bot (@bot)
+        - grok (@grok)
+        - other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: stamp
+    attributes:
+      label: Event type / 類型
+      options:
+        - new_promise (新餅)
+        - scrubbed (跳票)
+        - flipflop (打臉)
+        - perk (安撫)
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: X post URL
+      description: Must be an x.com/.../status/... link
+      placeholder: https://x.com/elonmusk/status/...
+    validations:
+      required: true
+
+  - type: textarea
+    id: quote
+    attributes:
+      label: Verbatim quote (English as posted)
+      description: Copy the post text exactly. Do not paraphrase.
+    validations:
+      required: true
+
+  - type: input
+    id: posted_at
+    attributes:
+      label: Posted at (ET preferred)
+      description: Example — 2026-12-24 5:08 PM ET
+      placeholder: 2026-12-24 5:08 PM ET
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Commentary / 備註 (optional)
+      description: Bilingual notes welcome. Keep it factual.

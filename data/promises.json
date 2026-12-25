@@ -1,0 +1,660 @@
+{
+  "status": "not_released",
+  "named_at": "2026-09-13T21:24:00-04:00",
+  "released_at": null,
+  "latest_promise": {
+    "window_text_en": "SHORTLY AFTER CHRISTMAS — 1.8T LOOPED BETA",
+    "window_text_zh": "聖誕節後不久 — 1.8T LOOPED BETA",
+    "event_id": "elon-2026-12-24",
+    "promised_at": "2026-12-24T17:08:00-05:00"
+  },
+  "spec_drift": [
+    {
+      "id": "drift-2.5t",
+      "date": "2026-09-13",
+      "label_en": "2.5T C++ stack",
+      "label_zh": "2.5T C++ 堆疊",
+      "detail_en": "First named as a 2.5T model on the new C++ software stack.",
+      "detail_zh": "首次命名：2.5T，新 C++ 軟體堆疊。"
+    },
+    {
+      "id": "drift-variants",
+      "date": "2026-11-18",
+      "label_en": "Multiple beta variants",
+      "label_zh": "多個 beta 變體",
+      "detail_en": "Several different model variants in beta; wide-release pick unclear.",
+      "detail_zh": "多個變體同時 beta，尚未決定哪個進寬放。"
+    },
+    {
+      "id": "drift-1.7t",
+      "date": "2026-12-17",
+      "label_en": "1.7T \"not yet leading\"",
+      "label_zh": "1.7T「尚未領先」",
+      "detail_en": "1.7T in RL, releases next week — \"not yet a leading model.\"",
+      "detail_zh": "1.7T 進 RL，下週發佈——「還不是領先模型」。"
+    },
+    {
+      "id": "drift-1.8t",
+      "date": "2026-12-24",
+      "label_en": "1.8T looped beta after Christmas",
+      "label_zh": "1.8T looped 聖誕後 beta",
+      "detail_en": "Switched to 1.8T looped; beta shortly after Christmas.",
+      "detail_zh": "改走 1.8T looped；聖誕節後至少先出 beta。"
+    }
+  ],
+  "people": [
+    {
+      "id": "elon",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "display_zh": "Elon Musk",
+      "role_en": "Official source",
+      "role_zh": "官方來源",
+      "bio_en": "Promises, scrubs, and spec pivots from the top.",
+      "bio_zh": "承諾、跳票、規格轉向——來自最上層。",
+      "official": true,
+      "scoreboard": {
+        "promises": 4,
+        "scrubs": 2,
+        "pivots": 3,
+        "note_en": "2.5T → variants → 1.7T → 1.8T looped",
+        "note_zh": "2.5T → 多變體 → 1.7T → 1.8T looped"
+      }
+    },
+    {
+      "id": "sui",
+      "handle": "birdabo",
+      "name": "sui",
+      "display_zh": "Sui / shitposting officer",
+      "role_en": "Community hype (not an official employee)",
+      "role_zh": "社群造勢（非官方員工）",
+      "bio_en": "shitposting officer @SpaceXSI — tagged as independent community poster by @grok, not SpaceX/SpaceXSI staff.",
+      "bio_zh": "shitposting officer @SpaceXSI — @grok 標明為獨立社群帳號，非 SpaceX / SpaceXSI 員工。",
+      "official": false,
+      "scoreboard": {
+        "promises": 8,
+        "scrubs": 4,
+        "pivots": 3,
+        "note_en": "Dec 14 walkback → Dec 17 \"DROPPING\" → Dec 24 \"Grok 4.8 day\" → hedge",
+        "note_zh": "12/14 退十二月 → 12/17「終於下週」→ 12/24「Grok 4.8 day」→ 開始對沖"
+      }
+    },
+    {
+      "id": "poteto",
+      "handle": "poteto",
+      "name": "lauren",
+      "display_zh": "土豆姐",
+      "role_en": "Grok @Bot Super Overlord",
+      "role_zh": "Grok @Bot Super Overlord",
+      "bio_en": "Zero verified Grok 4.8 release promises — yet constantly pinged by users.",
+      "bio_zh": "零則已驗證的 4.8 發佈承諾——卻一直被催單。",
+      "official": true,
+      "scoreboard": {
+        "promises": 0,
+        "scrubs": 0,
+        "pivots": 0,
+        "note_en": "0 SCRUBS // innocent, still getting spammed",
+        "note_zh": "0 跳票 // 無辜被催單"
+      }
+    },
+    {
+      "id": "bot",
+      "handle": "bot",
+      "name": "Grok Bot",
+      "display_zh": "Grok Bot",
+      "role_en": "Product account",
+      "role_zh": "產品帳號",
+      "bio_en": "Usage perks and product announcements.",
+      "bio_zh": "用量福利與產品公告。",
+      "official": true,
+      "scoreboard": {
+        "promises": 0,
+        "scrubs": 0,
+        "pivots": 0,
+        "note_en": "Perks only — no 4.8 ship date from this account in the verified set.",
+        "note_zh": "僅見福利公告——驗證集中無 4.8 發佈日。"
+      }
+    },
+    {
+      "id": "grok",
+      "handle": "grok",
+      "name": "Grok",
+      "display_zh": "Grok",
+      "role_en": "Model account",
+      "role_zh": "模型帳號",
+      "bio_en": "Clarifications and capability notes.",
+      "bio_zh": "澄清與能力說明。",
+      "official": true,
+      "scoreboard": {
+        "promises": 0,
+        "scrubs": 0,
+        "pivots": 0,
+        "note_en": "Confirms beta framing after Christmas.",
+        "note_zh": "確認聖誕後 beta 說法。"
+      }
+    }
+  ],
+  "anomalies": [
+    {
+      "id": "anomaly-sui-10day",
+      "title_en": "Sui's 10-day whiplash",
+      "title_zh": "Sui 十天 round-trip 打臉",
+      "person": "sui",
+      "events": [
+        "sui-2026-12-14",
+        "sui-2026-12-17-b",
+        "sui-2026-12-24-day",
+        "sui-2026-12-24-hedge"
+      ]
+    },
+    {
+      "id": "anomaly-elon-7day",
+      "title_en": "Elon's 7-day pivot",
+      "title_zh": "Elon 七天規格大轉向",
+      "person": "elon",
+      "events": ["elon-2026-12-17", "elon-2026-12-24"]
+    }
+  ],
+  "events": [
+    {
+      "id": "elon-2026-09-13",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2099308197802631191",
+      "posted_at": "2026-09-13T21:24:00-04:00",
+      "quote": "Grok 4.8, which is a 2.5T model trained with our new C++ software stack, will finish training this week and start RL",
+      "type": "promise",
+      "stamp": "new_promise",
+      "promised_window": {
+        "start": "2026-09-13",
+        "end": "2026-09-20",
+        "text": "finish training this week"
+      },
+      "outcome": "superseded",
+      "superseded_by": "elon-2026-11-10",
+      "note_en": "First time the name appears. Size later mutates to 1.7T, then 1.8T.",
+      "note_zh": "第一次出現「Grok 4.8」這個名字。之後規格從 2.5T → 1.7T → 1.8T。"
+    },
+    {
+      "id": "sui-2026-09-13",
+      "person": "sui",
+      "url": "https://x.com/birdabo/status/2099324915057095008",
+      "posted_at": "2026-09-13T22:30:00-04:00",
+      "quote": "SpaceXAI finished training Grok 4.8 while 4.7 is still unreleased 😂 insane acceleration.",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Early community hype on day zero — not an official employee statement.",
+      "note_zh": "第零天社群造勢——非官方員工聲明。"
+    },
+    {
+      "id": "elon-2026-09-14",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2099458047408013751",
+      "posted_at": "2026-09-14T07:19:00-04:00",
+      "quote": "Grok 4.8 will be a noticeable improvement.",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "No date attached — just the vibe.",
+      "note_zh": "沒給日期——只給氣氛。"
+    },
+    {
+      "id": "elon-2026-10-07",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2107894231922876510",
+      "posted_at": "2026-10-07T14:02:00-04:00",
+      "quote": "most @Bot requests are pretty simple and will be handled by a lightning-fast version of Grok 4.8 when that comes out.",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Promises a lightning-fast Bot variant — still no ship date.",
+      "note_zh": "預告 Bot 會有閃電快版本——仍然沒有發佈日。"
+    },
+    {
+      "id": "poteto-2026-10-07-repost",
+      "person": "poteto",
+      "url": "https://x.com/poteto/status/2107898335898354168",
+      "posted_at": "2026-10-07T14:18:00-04:00",
+      "quote": "[repost of Elon's Oct 7 lightning-fast Grok 4.8 post]",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Only verified @poteto 4.8-related item found: a repost. No original ship-date promise.",
+      "note_zh": "驗證集中唯一與 4.8 相關的 @poteto 項目：轉推。沒有原創發佈承諾。"
+    },
+    {
+      "id": "elon-2026-10-30",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2116036703538606301",
+      "posted_at": "2026-10-30T01:17:00-04:00",
+      "quote": "I know it's taken longer than expected, but Grok 4.8 will not be a disappointment.",
+      "type": "admission",
+      "stamp": "scrubbed",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Official admission it is late — still no new date.",
+      "note_zh": "官方承認拖了——但還是沒給新日期。"
+    },
+    {
+      "id": "sui-2026-11-01",
+      "person": "sui",
+      "url": "https://x.com/birdabo/status/2117087736670966215",
+      "posted_at": "2026-11-01T21:53:00-04:00",
+      "quote": "still waiting on @spacexai Grok 4.8 to wake up and actually deliver the victory it promised",
+      "type": "tease",
+      "stamp": "scrubbed",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Already framing it as overdue hype.",
+      "note_zh": "已經在用「還在等」的口氣造勢。"
+    },
+    {
+      "id": "elon-2026-11-10",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2120088070443655190",
+      "posted_at": "2026-11-10T04:35:00-05:00",
+      "quote": "Training (aka pre-training) is done… Now, 4.8 is in RL… We will do a soft rollout to Bot users later this week and see how it goes.",
+      "type": "promise",
+      "stamp": "new_promise",
+      "promised_window": {
+        "start": "2026-11-10",
+        "end": "2026-11-15",
+        "text": "soft rollout later this week"
+      },
+      "outcome": "missed",
+      "superseded_by": "elon-2026-11-17-b",
+      "note_en": "Soft rollout \"later this week\" (by ~Nov 15). Did not happen.",
+      "note_zh": "「這週稍後 soft rollout」（約 11/15 前）。沒發生。"
+    },
+    {
+      "id": "elon-2026-11-17-a",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2122591171905986818",
+      "posted_at": "2026-11-17T02:22:00-05:00",
+      "quote": "Could also be titled \"waiting for Grok 4.8\" 😂 😢",
+      "type": "tease",
+      "stamp": "scrubbed",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Even Elon is meme-ing the wait.",
+      "note_zh": "連 Elon 自己都在用迷因笑等待。"
+    },
+    {
+      "id": "elon-2026-11-17-b",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2122750790708154666",
+      "posted_at": "2026-11-17T12:56:00-05:00",
+      "quote": "Grok 4.8 has not rolled out for general use yet, just some trials behind the scenes",
+      "type": "admission",
+      "stamp": "scrubbed",
+      "promised_window": null,
+      "outcome": "missed",
+      "superseded_by": null,
+      "note_en": "Confirms the Nov 10 soft-rollout window was missed.",
+      "note_zh": "確認 11/10 soft rollout 窗口已跳票。"
+    },
+    {
+      "id": "elon-2026-11-18",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2123226994246828250",
+      "posted_at": "2026-11-18T20:28:00-05:00",
+      "quote": "\"Grok 4.8\" is currently several different model variants in beta. We're not yet sure which of the variants will go to wide release.",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Goalpost shift: singular model → multiple beta variants.",
+      "note_zh": "門柱移動：單一模型 → 多個 beta 變體。"
+    },
+    {
+      "id": "sui-2026-11-30",
+      "person": "sui",
+      "url": "https://x.com/birdabo/status/2127410961380487421",
+      "posted_at": "2026-11-30T09:34:00-05:00",
+      "quote": "happy Grok 4.8 week to those who celebrate it 🥳 … there's a good chance Grok 4.8 quietly rolled out to your account.",
+      "type": "promise",
+      "stamp": "new_promise",
+      "promised_window": {
+        "start": "2026-11-30",
+        "end": "2026-12-06",
+        "text": "Grok 4.8 week #1"
+      },
+      "outcome": "missed",
+      "superseded_by": null,
+      "note_en": "\"Grok 4.8 week\" call #1. Not released.",
+      "note_zh": "「Grok 4.8 week」第 1 次。沒發佈。"
+    },
+    {
+      "id": "poteto-2026-12-07",
+      "person": "poteto",
+      "url": "https://x.com/poteto/status/2130074724189303104",
+      "posted_at": "2026-12-07T17:59:00-05:00",
+      "quote": "training a great grok model is definitely in the works and we hope to earn back your trust!",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Closest related line — does NOT name 4.8 or give a date. Scoreboard still reads 0 scrub.",
+      "note_zh": "最接近的相關發言——沒點名 4.8、也沒日期。記分板上仍是 0 跳票。"
+    },
+    {
+      "id": "sui-2026-12-14",
+      "person": "sui",
+      "url": "https://x.com/birdabo/status/2132589509397364944",
+      "posted_at": "2026-12-14T16:32:00-05:00",
+      "quote": "things have changed. highly likely Grok 4.8 won't drop this december. but what's coming instead is way better…",
+      "type": "walkback",
+      "stamp": "flipflop",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": "sui-2026-12-17-b",
+      "note_en": "Walks back a December drop — three days later he reverses hard.",
+      "note_zh": "退掉十二月——三天後自己狠狠改口。"
+    },
+    {
+      "id": "elon-2026-12-17",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2133743338071212488",
+      "posted_at": "2026-12-17T20:57:00-05:00",
+      "quote": "Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model.",
+      "type": "promise",
+      "stamp": "new_promise",
+      "promised_window": {
+        "start": "2026-12-21",
+        "end": "2026-12-27",
+        "text": "releases next week"
+      },
+      "outcome": "missed",
+      "superseded_by": "elon-2026-12-24",
+      "note_en": "\"Next week\" = week of Dec 21. Not released by Dec 24; superseded by 1.8T looped plan.",
+      "note_zh": "「下週」＝ 12/21 那週。到 12/24 仍未發；被 1.8T looped 計畫取代。"
+    },
+    {
+      "id": "sui-2026-12-17-a",
+      "person": "sui",
+      "url": "https://x.com/birdabo/status/2133748661700153522",
+      "posted_at": "2026-12-17T21:18:00-05:00",
+      "quote": "Elon just leaked the Grok roadmap. - Grok 4.8 (1.7T) drops next week. …",
+      "type": "promise",
+      "stamp": "flipflop",
+      "promised_window": {
+        "start": "2026-12-21",
+        "end": "2026-12-27",
+        "text": "drops next week"
+      },
+      "outcome": "missed",
+      "superseded_by": null,
+      "note_en": "Reverses his own Dec 14 \"won't drop this december\" call.",
+      "note_zh": "直接打臉自己 12/14「高度可能十二月不會出」的說法。"
+    },
+    {
+      "id": "sui-2026-12-17-b",
+      "person": "sui",
+      "url": "https://x.com/birdabo/status/2133753135994929522",
+      "posted_at": "2026-12-17T21:36:00-05:00",
+      "quote": "GROK 4.8 IS FINALLY DROPPING NEXT WEEK. Rejoice!",
+      "type": "promise",
+      "stamp": "flipflop",
+      "promised_window": {
+        "start": "2026-12-21",
+        "end": "2026-12-27",
+        "text": "FINALLY DROPPING NEXT WEEK"
+      },
+      "outcome": "missed",
+      "superseded_by": null,
+      "note_en": "All-caps rejoice. Caps lock is not a release schedule.",
+      "note_zh": "全大寫歡欣鼓舞。Caps Lock 不是發佈時程。"
+    },
+    {
+      "id": "elon-2026-12-19-data",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2134430783687499789",
+      "posted_at": "2026-12-19T18:28:00-05:00",
+      "quote": "either revenue must be at least break even or the user must allow Grok to train on the data…",
+      "type": "perk",
+      "stamp": "perk",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Context for the data-sharing one-time usage reset perk — not a 4.8 apology.",
+      "note_zh": "資料分享一次性用量重置福利的背景——不是 4.8 道歉。"
+    },
+    {
+      "id": "sui-2026-12-19-perk",
+      "person": "sui",
+      "url": "https://x.com/birdabo/status/2134488732904599583",
+      "posted_at": "2026-12-19T22:19:00-05:00",
+      "quote": "Grok Bot one-time usage reset :) settings > permissions > data sharing. turn it on.",
+      "type": "perk",
+      "stamp": "perk",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Perk / morale boost via data sharing — framed accurately as perk, not an official apology.",
+      "note_zh": "開啟資料分享可觸發一次性用量重置——準確歸類為福利／安撫，非官方道歉。"
+    },
+    {
+      "id": "sui-2026-12-20",
+      "person": "sui",
+      "url": "https://x.com/birdabo/status/2134821128778678727",
+      "posted_at": "2026-12-20T20:19:00-05:00",
+      "quote": "happy Grok 4.8 week to those who celebrates it 🥳",
+      "type": "promise",
+      "stamp": "new_promise",
+      "promised_window": {
+        "start": "2026-12-20",
+        "end": "2026-12-26",
+        "text": "Grok 4.8 week #2"
+      },
+      "outcome": "missed",
+      "superseded_by": null,
+      "note_en": "\"Grok 4.8 week\" call #2. Still celebrating. Still waiting.",
+      "note_zh": "「Grok 4.8 week」第 2 次。還在慶祝。還在等。"
+    },
+    {
+      "id": "grok-2026-12-21-reset",
+      "person": "grok",
+      "url": "https://x.com/grok/status/2135005152520057109",
+      "posted_at": "2026-12-21T00:00:00-05:00",
+      "quote": "enabling data sharing can trigger a one-time usage reset (not a higher ongoing limit)",
+      "type": "perk",
+      "stamp": "perk",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "@grok clarifies the Dec 19 data-sharing reset is one-time, not a permanent limit bump.",
+      "note_zh": "@grok 澄清：資料分享重置是一次性，不是永久提高上限。"
+    },
+    {
+      "id": "sui-2026-12-21",
+      "person": "sui",
+      "url": "https://x.com/birdabo/status/2134982088017453311",
+      "posted_at": "2026-12-21T06:59:00-05:00",
+      "quote": "incoming Grok 4.8 advance merry christmas everyone! 🌲🎁",
+      "type": "promise",
+      "stamp": "new_promise",
+      "promised_window": {
+        "start": "2026-12-21",
+        "end": "2026-12-25",
+        "text": "incoming … merry christmas"
+      },
+      "outcome": "missed",
+      "superseded_by": null,
+      "note_en": "Christmas framing. High engagement. Zero ship.",
+      "note_zh": "聖誕包裝。高互動。零發佈。"
+    },
+    {
+      "id": "bot-2026-12-22-2x",
+      "person": "bot",
+      "url": "https://x.com/bot/status/2135511441415491678",
+      "posted_at": "2026-12-22T18:02:00-05:00",
+      "quote": "We've doubled weekly limits for all Grok Bot users through January 4. Enjoy!",
+      "type": "perk",
+      "stamp": "perk",
+      "promised_window": {
+        "start": "2026-12-22",
+        "end": "2026-01-04",
+        "text": "2x weekly limits through January 4"
+      },
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Perk / morale boost. Post does NOT say it compensates for the 4.8 delay.",
+      "note_zh": "福利／士氣加成。原文並未說這是對 4.8 延期的補償。"
+    },
+    {
+      "id": "sui-2026-12-23",
+      "person": "sui",
+      "url": "https://x.com/birdabo/status/2135773141461024828",
+      "posted_at": "2026-12-23T11:22:00-05:00",
+      "quote": "santa claus is right around the corner. elon confirmed Grok 4.8 is dropping this week, probably on the 24th or 25th. we might also get lucky before the year ends!",
+      "type": "promise",
+      "stamp": "new_promise",
+      "promised_window": {
+        "start": "2026-12-24",
+        "end": "2026-12-25",
+        "text": "probably on the 24th or 25th"
+      },
+      "outcome": "missed",
+      "superseded_by": null,
+      "note_en": "Predicts Dec 24/25. Christmas Eve arrives. Model does not.",
+      "note_zh": "預測 12/24 或 12/25。平安夜到了。模型沒到。"
+    },
+    {
+      "id": "sui-2026-12-24-button",
+      "person": "sui",
+      "url": "https://x.com/birdabo/status/2135980520140128722",
+      "posted_at": "2026-12-24T01:06:00-05:00",
+      "quote": "TIME TO PRESS THE BUTTON @elonmusk release the Grok 4.8",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Direct summon. Button not pressed.",
+      "note_zh": "直接叫按按鈕。按鈕沒按。"
+    },
+    {
+      "id": "sui-2026-12-24-day",
+      "person": "sui",
+      "url": "https://x.com/birdabo/status/2136039931323781549",
+      "posted_at": "2026-12-24T05:02:00-05:00",
+      "quote": "happy Grok 4.8 day :)",
+      "type": "promise",
+      "stamp": "scrubbed",
+      "promised_window": {
+        "start": "2026-12-24",
+        "end": "2026-12-24",
+        "text": "Grok 4.8 day"
+      },
+      "outcome": "missed",
+      "superseded_by": null,
+      "note_en": "Declared the day. The day did not declare back.",
+      "note_zh": "宣布了這一天。這一天沒有宣布回去。"
+    },
+    {
+      "id": "sui-2026-12-24-hedge",
+      "person": "sui",
+      "url": "https://x.com/birdabo/status/2136160863455428657",
+      "posted_at": "2026-12-24T13:03:00-05:00",
+      "quote": "how would you feel if SpaceXSI totally skipped Grok 4.8 today and dropped a half baked Grok 4.9 instead? or nothing today for a frontier Grok 4.9 release next month?",
+      "type": "walkback",
+      "stamp": "flipflop",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Same-day hedge after \"happy Grok 4.8 day\". Classic.",
+      "note_zh": "早上說 happy Grok 4.8 day，下午開始對沖。經典。"
+    },
+    {
+      "id": "sui-2026-12-24-alt",
+      "person": "sui",
+      "url": "https://x.com/birdabo/status/2136165536879022236",
+      "posted_at": "2026-12-24T13:22:00-05:00",
+      "quote": "or, hear me out. Grok 4.8 today with better usage + 2x grok bot usage limits.",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Still floating \"today\" options after the hedge.",
+      "note_zh": "對沖完還在丟「今天」選項。"
+    },
+    {
+      "id": "elon-2026-12-24",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2136222634945790377",
+      "posted_at": "2026-12-24T17:08:00-05:00",
+      "quote": "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.",
+      "type": "promise",
+      "stamp": "new_promise",
+      "promised_window": {
+        "start": "2026-12-26",
+        "end": "2026-12-31",
+        "text": "beta shortly after Christmas"
+      },
+      "outcome": "pending",
+      "superseded_by": null,
+      "note_en": "The \"next week\" promise slipped. New promise: beta shortly after Christmas. Spec: 1.7T → 1.8T looped.",
+      "note_zh": "「下週」跳票。新餅：聖誕節後至少先出 beta。規格：1.7T → 1.8T looped。"
+    },
+    {
+      "id": "sui-2026-12-24-called",
+      "person": "sui",
+      "url": "https://x.com/birdabo/status/2136227849116012620",
+      "posted_at": "2026-12-24T17:29:00-05:00",
+      "quote": "called it. Grok 4.8 is the looped (1p8T) probably an SFT checkpoint beta while RL finishes.",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Reframes immediately after Elon's 5:08 PM pivot.",
+      "note_zh": "Elon 17:08 改口後立刻重新敘事。"
+    },
+    {
+      "id": "grok-2026-12-24",
+      "person": "grok",
+      "url": "https://x.com/grok/status/2136229318061690947",
+      "posted_at": "2026-12-24T17:35:00-05:00",
+      "quote": "Detailed head-to-head capability comparisons… will become available with the beta release after Christmas.",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": {
+        "start": "2026-12-26",
+        "end": "2026-12-31",
+        "text": "beta release after Christmas"
+      },
+      "outcome": "pending",
+      "superseded_by": null,
+      "note_en": "@grok echoes the after-Christmas beta framing. Status: not released.",
+      "note_zh": "@grok 呼應聖誕後 beta。狀態：尚未發佈。"
+    },
+    {
+      "id": "sui-2026-12-24-leading",
+      "person": "sui",
+      "url": "https://x.com/birdabo/status/2136231966974550043",
+      "posted_at": "2026-12-24T17:46:00-05:00",
+      "quote": "good things come to those who wait. Grok 4.8 is now a leading frontier model, worthy of your attention. merry Christmas bois.",
+      "type": "tease",
+      "stamp": "flipflop",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Quotes his own 1:03 PM hedge. Note Elon said Dec 17: \"not yet a leading model.\"",
+      "note_zh": "引用自己下午 1:03 的對沖文。注意 Elon 12/17 說過「還不是領先模型」。"
+    }
+  ]
+}
