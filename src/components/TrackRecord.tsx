@@ -1,6 +1,7 @@
 import { t } from '../i18n'
 import { localize } from '../lib/localize'
 import type { Locale, TrackRecordData, TrackRecordStatus } from '../types'
+import { DelayBenchmark } from './DelayBenchmark'
 
 interface TrackRecordProps {
   data: TrackRecordData
@@ -12,6 +13,8 @@ export function TrackRecord({ data, locale }: TrackRecordProps) {
     <section className="dash-block" id="track-record">
       <div className="dash-shell">
         <h2 className="dash-title">{t('trackRecord', locale)}</h2>
+
+        <DelayBenchmark data={data} locale={locale} />
 
         <div className="track-table" role="table" aria-label={t('trackRecord', locale)}>
           <div className="track-head" role="row">

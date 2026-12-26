@@ -114,6 +114,10 @@ export interface TrackRecordRow {
   actual_url: string
   delta: string | null
   status: TrackRecordStatus
+  window_start: string
+  window_end: string
+  released_on: string | null
+  benchmark: boolean
 }
 
 export interface TrackRecordData {
