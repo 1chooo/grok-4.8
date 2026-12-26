@@ -129,6 +129,51 @@ export const copy = {
     'zh-TW': 'xAI 發佈紀錄',
     'zh-CN': 'xAI 发布记录',
   },
+  delayBenchmark: {
+    en: 'Grok Delay Benchmark',
+    'zh-TW': 'Grok 延遲基準',
+    'zh-CN': 'Grok 延迟基准',
+  },
+  delayBenchmarkSub: {
+    en: 'Days after Elon’s first announced window until the actual release. Higher is later.',
+    'zh-TW': '從 Elon 首次宣佈的發佈窗口，到實際發佈經過的天數。越高代表越晚。',
+    'zh-CN': '从 Elon 首次宣布的发布窗口，到实际发布经过的天数。越高代表越晚。',
+  },
+  delayDaysAxis: {
+    en: 'Days late',
+    'zh-TW': '延遲天數',
+    'zh-CN': '延迟天数',
+  },
+  delayStillCounting: {
+    en: 'still counting',
+    'zh-TW': '仍在累計',
+    'zh-CN': '仍在累计',
+  },
+  delayNotOut: {
+    en: 'still not out',
+    'zh-TW': '尚未發佈',
+    'zh-CN': '尚未发布',
+  },
+  delayExport: {
+    en: 'Export PNG',
+    'zh-TW': '匯出 PNG',
+    'zh-CN': '导出 PNG',
+  },
+  delayExporting: {
+    en: 'Exporting…',
+    'zh-TW': '匯出中…',
+    'zh-CN': '导出中…',
+  },
+  delayExportHint: {
+    en: 'Download share card',
+    'zh-TW': '下載分享圖卡',
+    'zh-CN': '下载分享图卡',
+  },
+  delayExportError: {
+    en: 'Could not export the share card. Try again.',
+    'zh-TW': '無法匯出分享圖卡，請再試一次。',
+    'zh-CN': '无法导出分享图卡，请再试一次。',
+  },
   all: {
     en: 'All',
     'zh-TW': '全部',
@@ -250,6 +295,71 @@ export function hypeHeadline(days: number, locale: Locale): string {
   if (locale === 'zh-TW') return `已經吹牛 ${days} 天了`
   if (locale === 'zh-CN') return `已经吹牛 ${days} 天了`
   return `${days} days of Grok 4.8 hype.`
+}
+
+export function delayPromisedLabel(
+  locale: Locale,
+  windowStart: string,
+  windowEnd: string,
+  byDeadline: boolean,
+): string {
+  const range = formatDelayRange(windowStart, windowEnd, locale)
+  const end = formatDelayDay(windowEnd, locale)
+  if (byDeadline) {
+    if (locale === 'zh-TW') return `承諾 ${end} 前`
+    if (locale === 'zh-CN') return `承诺 ${end} 前`
+    return `promised by ${end}`
+  }
+  if (locale === 'zh-TW') return `承諾 ${range}`
+  if (locale === 'zh-CN') return `承诺 ${range}`
+  return `promised ${range}`
+}
+
+export function delayOutcomeLabel(
+  locale: Locale,
+  releasedOn: string | null,
+): string {
+  if (!releasedOn) return t('delayNotOut', locale)
+  const day = formatDelayDay(releasedOn, locale)
+  if (locale === 'zh-TW') return `${day} 發佈`
+  if (locale === 'zh-CN') return `${day} 发布`
+  return `shipped ${day}`
+}
+
+export function delayFootnote(locale: Locale, asOf: string): string {
+  if (locale === 'zh-TW') {
+    return `截止日 = Elon 首次宣佈窗口的最後一天。斜線 = 仍在累計，截至 ${asOf}。僅採用已核實的 xAI 發佈日與 @elonmusk 承諾。`
+  }
+  if (locale === 'zh-CN') {
+    return `截止日 = Elon 首次宣布窗口的最后一天。斜线 = 仍在累计，截至 ${asOf}。仅采用已核实的 xAI 发布日与 @elonmusk 承诺。`
+  }
+  return `Deadline = last day of Elon’s first announced window. Striped cap = still counting, as of ${asOf}. Verified xAI release dates and @elonmusk promises only.`
+}
+
+function formatDelayDay(isoDate: string, locale: Locale): string {
+  const date = new Date(`${isoDate}T12:00:00-05:00`)
+  return new Intl.DateTimeFormat(locale === 'en' ? 'en-US' : locale, {
+    timeZone: 'America/New_York',
+    month: 'short',
+    day: 'numeric',
+  }).format(date)
+}
+
+function formatDelayRange(start: string, end: string, locale: Locale): string {
+  if (start === end) return formatDelayDay(end, locale)
+  const startDay = formatDelayDay(start, locale)
+  const endDay = formatDelayDay(end, locale)
+  if (locale === 'en' && start.slice(0, 7) === end.slice(0, 7)) {
+    const month = startDay.replace(/\s+\d+$/, '')
+    const startNum = start.slice(8).replace(/^0/, '')
+    const endNum = end.slice(8).replace(/^0/, '')
+    return `${month} ${startNum}–${endNum}`
+  }
+  if (locale !== 'en' && start.slice(0, 7) === end.slice(0, 7)) {
+    const endNum = end.slice(8).replace(/^0/, '')
+    return `${startDay}–${endNum}日`
+  }
+  return `${startDay}–${endDay}`
 }
 
 export function showAllLabel(count: number, locale: Locale): string {

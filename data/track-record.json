@@ -19,7 +19,11 @@
       "actual_zh_cn": "2026.08.12 · 晚 5–6 天",
       "actual_url": "https://x.ai/news/grok-4-6",
       "delta": "~1.9×",
-      "status": "late"
+      "status": "late",
+      "window_start": "2026-08-06",
+      "window_end": "2026-08-07",
+      "released_on": "2026-08-12",
+      "benchmark": true
     },
     {
       "id": "grok-4.7",
@@ -36,7 +40,11 @@
       "actual_zh_cn": "2026.09.21 · 晚 9–10 天",
       "actual_url": "https://x.ai/news/grok-4-7",
       "delta": "2×",
-      "status": "late"
+      "status": "late",
+      "window_start": "2026-09-11",
+      "window_end": "2026-09-12",
+      "released_on": "2026-09-21",
+      "benchmark": true
     },
     {
       "id": "grok-4.8-nov",
@@ -53,7 +61,11 @@
       "actual_zh_cn": "尚未发布 · 已等 44+ 天",
       "actual_url": "https://docs.x.ai/developers/release-notes",
       "delta": null,
-      "status": "waiting"
+      "status": "waiting",
+      "window_start": "2026-11-10",
+      "window_end": "2026-11-15",
+      "released_on": null,
+      "benchmark": true
     },
     {
       "id": "grok-4.8-dec",
@@ -70,7 +82,11 @@
       "actual_zh_cn": "12/24 转向 · 圣诞后 beta",
       "actual_url": "https://x.com/elonmusk/status/2136222634945790377",
       "delta": null,
-      "status": "pivoted"
+      "status": "pivoted",
+      "window_start": "2026-12-21",
+      "window_end": "2026-12-27",
+      "released_on": null,
+      "benchmark": false
     }
   ]
 }

@@ -9,7 +9,7 @@ Unofficial SpaceX-styled **missed-release & broken-promises tracker** for Grok 4
 A static receipt archive of verified public X posts about Grok 4.8 — first named **Sep 13, 2026** — with:
 
 - Mobile-first landing with live hype-day headline, `T+` clock, current promise, and floating receipt cards
-- Compact below-the-fold dashboard: spec-drift strip, accountability, anomalies, forecast vs. actual history from xAI release notes and @elonmusk posts, and a dense mission log
+- Compact below-the-fold dashboard: spec-drift strip, accountability, anomalies, a live Grok Delay Benchmark bar chart with PNG share-card export, forecast vs. actual history from xAI release notes and @elonmusk posts, and a dense mission log
 - Overview / History / Mission log tabs so receipts stay reachable without a long stacked feed
 - Compact mission log with X-style post cards, a desktop filter rail, mobile sticky pills, and Show all receipts
 - Language switcher (`EN` / `繁中` / `简中`)
