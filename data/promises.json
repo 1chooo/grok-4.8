@@ -873,6 +873,38 @@
       "note_zh": "引用 Elon 12/24 轉向文。SpaceXSI 員工轉傳——沒有新日期，就是那則更新。",
       "note_zh_cn": "引用 Elon 12/24 转向文。SpaceXSI 员工转发——没有新日期，就是那则更新。",
       "quoted_id": "elon-2026-12-24"
+    },
+    {
+      "id": "elon-2026-12-26-neon",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2137043760143814680",
+      "posted_at": "2026-12-26T23:31:51-05:00",
+      "quote": "Grok 4.8 is bearing Neon on several benchmarks, but, if Neon 2 numbers are right, we probably need the 3.6T to match Neon 2",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Reply to @TimSweeneyEpic. Capability claim that unreleased Grok 4.8 is beating Gemini Neon on several benchmarks. 3.6T is framed as a later model needed to match Neon 2, not a replacement of the 1.8T Grok 4.8. Typo \"bearing\" kept as posted. Not a release.",
+      "note_zh": "回覆 @TimSweeneyEpic。能力宣稱：未發佈的 Grok 4.8 在多項基準勝過 Gemini Neon。3.6T 被說成之後用來追上 Neon 2 的模型，不是取代 1.8T Grok 4.8。原文錯字「bearing」照錄。不是發佈。",
+      "note_zh_cn": "回复 @TimSweeneyEpic。能力宣称：未发布的 Grok 4.8 在多项基准胜过 Gemini Neon。3.6T 被说成之后用来追上 Neon 2 的模型，不是取代 1.8T Grok 4.8。原文错字「bearing」照录。不是发布。",
+      "in_reply_to": "TimSweeneyEpic"
+    },
+    {
+      "id": "elon-2026-12-27-aa",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2137052839180681674",
+      "posted_at": "2026-12-27T00:07:56-05:00",
+      "quote": "These are the last AA benchmarks, but we’ve made many improvements since then",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Reply in the same thread. First public internal AA Intelligence Index v5.1.1 chart for the 1.8T candidate. Visible: 1.8T frontrunner #6 at 56.8; d47-500B front runner #13 at 46.7; d47-1224-soup (-a) #17 at 43.1; 1.8T SFT base #20 at 38.1; Grok 4.7 #26 at 34.4; 1.7T SFT base #29 at 32.6. Elon says later improvements are not on this chart. Still not released.",
+      "note_zh": "同一串回覆。首次公開 1.8T 候選的內部 AA Intelligence Index v5.1.1 圖。可見：1.8T frontrunner #6 為 56.8；d47-500B front runner #13 為 46.7；d47-1224-soup (-a) #17 為 43.1；1.8T SFT base #20 為 38.1；Grok 4.7 #26 為 34.4；1.7T SFT base #29 為 32.6。Elon 說之後的改進不在這張圖上。仍未發佈。",
+      "note_zh_cn": "同一串回复。首次公开 1.8T 候选的内部 AA Intelligence Index v5.1.1 图。可见：1.8T frontrunner #6 为 56.8；d47-500B front runner #13 为 46.7；d47-1224-soup (-a) #17 为 43.1；1.8T SFT base #20 为 38.1；Grok 4.7 #26 为 34.4；1.7T SFT base #29 为 32.6。Elon 说之后的改进不在这张图上。仍未发布。",
+      "in_reply_to": "elonmusk"
     }
   ]
 }
