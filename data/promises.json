@@ -905,6 +905,38 @@
       "note_zh": "同一串回覆。首次公開 1.8T 候選的內部 AA Intelligence Index v5.1.1 圖。可見：1.8T frontrunner #6 為 56.8；d47-500B front runner #13 為 46.7；d47-1224-soup (-a) #17 為 43.1；1.8T SFT base #20 為 38.1；Grok 4.7 #26 為 34.4；1.7T SFT base #29 為 32.6。Elon 說之後的改進不在這張圖上。仍未發佈。",
       "note_zh_cn": "同一串回复。首次公开 1.8T 候选的内部 AA Intelligence Index v5.1.1 图。可见：1.8T frontrunner #6 为 56.8；d47-500B front runner #13 为 46.7；d47-1224-soup (-a) #17 为 43.1；1.8T SFT base #20 为 38.1；Grok 4.7 #26 为 34.4；1.7T SFT base #29 为 32.6。Elon 说之后的改进不在这张图上。仍未发布。",
       "in_reply_to": "elonmusk"
+    },
+    {
+      "id": "elon-2026-12-27-sims",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2137217981189173338",
+      "posted_at": "2026-12-27T11:04:08-05:00",
+      "quote": "Grok 1.8T should be able to whip that out super fast.\n\nWe are focused tuning the esthetics and realism of sims and games right now.",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Reply to @tetsuoai, who quoted Elon's earlier Grok 4.8 / 1.8T benchmark post, said he built a Quake engine with Grok 4.7, and wants the 1.8T in Grok Build. Training-focus update: the unreleased 1.8T (Grok 4.8) is being tuned for aesthetics and realism of sims and games. Spelling \"esthetics\" kept as posted. Not a release, and the promised window is unchanged.",
+      "note_zh": "回覆 @tetsuoai。對方引用 Elon 稍早的 Grok 4.8／1.8T 基準貼文，說自己用 Grok 4.7 做了 Quake 引擎，並希望 1.8T 進 Grok Build。訓練焦點更新：未發佈的 1.8T（Grok 4.8）正在調校模擬與遊戲的美學與真實感。原文拼法「esthetics」照錄。不是發佈，承諾窗口不變。",
+      "note_zh_cn": "回复 @tetsuoai。对方引用 Elon 稍早的 Grok 4.8／1.8T 基准帖，说自己用 Grok 4.7 做了 Quake 引擎，并希望 1.8T 进 Grok Build。训练焦点更新：未发布的 1.8T（Grok 4.8）正在调校模拟与游戏的美学与真实感。原文拼法「esthetics」照录。不是发布，承诺窗口不变。",
+      "in_reply_to": "tetsuoai"
+    },
+    {
+      "id": "elon-2026-12-27-chip",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2137253348294434837",
+      "posted_at": "2026-12-27T13:24:41-05:00",
+      "quote": "Latest results this morning show that the Grok 1.8T is meeting or exceeding all frontier models (that are accessible to the public) at real-world chip design",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Reply to @XFreeze. New public capability claim that the unreleased Grok 1.8T meets or exceeds publicly accessible frontier models on real-world chip design. Not a release, no new date.",
+      "note_zh": "回覆 @XFreeze。新的公開能力宣稱：未發佈的 Grok 1.8T 在真實世界晶片設計上達到或超過可公開使用的前沿模型。不是發佈，沒有新日期。",
+      "note_zh_cn": "回复 @XFreeze。新的公开能力宣称：未发布的 Grok 1.8T 在真实世界芯片设计上达到或超过可公开使用的前沿模型。不是发布，没有新日期。",
+      "in_reply_to": "XFreeze"
     }
   ]
 }
