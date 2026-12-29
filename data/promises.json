@@ -937,6 +937,38 @@
       "note_zh": "回覆 @XFreeze。新的公開能力宣稱：未發佈的 Grok 1.8T 在真實世界晶片設計上達到或超過可公開使用的前沿模型。不是發佈，沒有新日期。",
       "note_zh_cn": "回复 @XFreeze。新的公开能力宣称：未发布的 Grok 1.8T 在真实世界芯片设计上达到或超过可公开使用的前沿模型。不是发布，没有新日期。",
       "in_reply_to": "XFreeze"
+    },
+    {
+      "id": "elon-2026-12-28-codebench",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2137706627075809637",
+      "posted_at": "2026-12-28T19:25:51-05:00",
+      "quote": "We had to create Codebench v5, as Grok 4.8 found v4 too easy",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Reply to @theaidesk_. New public capability claim that they had to create Codebench v5 because Grok 4.8 found v4 too easy. Not a release, no new date.",
+      "note_zh": "回覆 @theaidesk_。新的公開能力宣稱：因為 Grok 4.8 覺得 v4 太簡單，所以必須另做 Codebench v5。不是發佈，沒有新日期。",
+      "note_zh_cn": "回复 @theaidesk_。新的公开能力宣称：因为 Grok 4.8 觉得 v4 太简单，所以必须另做 Codebench v5。不是发布，没有新日期。",
+      "in_reply_to": "theaidesk_"
+    },
+    {
+      "id": "elon-2026-12-28-partner-beta",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2137710054447194571",
+      "posted_at": "2026-12-28T19:39:28-05:00",
+      "quote": "Just beta testing within SpaceX, Tesla and trusted partners",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Reply to @Polymarket, whose post said SpaceXSI's next Grok model was projected to be released tomorrow with a 90% chance. Elon says Grok 4.8 is only being beta tested within SpaceX, Tesla, and trusted partners. Limited internal/partner beta, not a public beta or full launch, and no new public release date. Polymarket's \"tomorrow\" projection is not an Elon promise. Status remains not released; the Dec 24 after-Christmas beta window is unchanged.",
+      "note_zh": "回覆 @Polymarket。對方貼文稱 SpaceXSI 下一代 Grok 模型預計明天發佈——90% 機率。Elon 說 Grok 4.8 目前只在 SpaceX、Tesla 與受信任合作夥伴內做 beta 測試。這是有限的內部／合作夥伴 beta，不是公開 beta 或全面上線，也沒有新的公開發佈日。Polymarket 的「明天」預測不是 Elon 的承諾。狀態仍為尚未發佈；12/24 聖誕後 beta 窗口不變。",
+      "note_zh_cn": "回复 @Polymarket。对方帖文称 SpaceXSI 下一代 Grok 模型预计明天发布——90% 概率。Elon 说 Grok 4.8 目前只在 SpaceX、Tesla 与受信任合作伙伴内做 beta 测试。这是有限的内部／合作伙伴 beta，不是公开 beta 或全面上线，也没有新的公开发布日。Polymarket 的「明天」预测不是 Elon 的承诺。状态仍为尚未发布；12/24 圣诞后 beta 窗口不变。",
+      "in_reply_to": "Polymarket"
     }
   ]
 }
