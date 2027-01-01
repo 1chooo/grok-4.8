@@ -165,6 +165,16 @@ export function Timeline({ events, people, locale }: TimelineProps) {
     resetView()
   }
 
+  function clearFilters() {
+    setPersonFilter('all')
+    setStampFilter('all')
+    setMonthFilter('all')
+    resetView()
+  }
+
+  const filtersClear =
+    personFilter === 'all' && stampFilter === 'all' && monthFilter === 'all'
+
   const personLabel = (id: PersonFilter) =>
     id === 'all' ? t('all', locale) : id === 'perks' ? t('perks', locale) : id.toUpperCase()
 
@@ -228,11 +238,15 @@ export function Timeline({ events, people, locale }: TimelineProps) {
                     key={`person-${id}`}
                     type="button"
                     className="filter-chip"
-                    data-active={personFilter === id}
-                    onClick={() => updatePersonFilter(id)}
+                    data-active={id === 'all' ? filtersClear : personFilter === id}
+                    onClick={() =>
+                      id === 'all' ? clearFilters() : updatePersonFilter(id)
+                    }
                   >
                     {personLabel(id)}
-                    <span className="chip-count">{personCounts.get(id) ?? 0}</span>
+                    <span className="chip-count">
+                      {id === 'all' ? sorted.length : (personCounts.get(id) ?? 0)}
+                    </span>
                   </button>
                 ))}
                 <span className="log-pill-split" aria-hidden />
