@@ -8,7 +8,8 @@ const root = path.resolve(__dirname, '..')
 const outPath = path.join(root, 'public', 'og.png')
 
 const namedAt = Date.parse('2026-09-13T21:24:00-04:00')
-const days = Math.floor(Math.max(0, Date.now() - namedAt) / 86400000)
+const landedAt = Date.parse('2026-12-31T15:43:42-05:00')
+const days = Math.floor(Math.max(0, landedAt - namedAt) / 86400000)
 
 const html = `<!doctype html>
 <html>
@@ -104,12 +105,12 @@ const html = `<!doctype html>
   <div class="frame">
     <div class="top">
       <div>MISSION // GROK 4.8</div>
-      <div class="status"><span class="dot"></span>LAUNCH STATUS: SCRUBBED</div>
+      <div class="status"><span class="dot"></span>LANDED AS GROK 5</div>
     </div>
     <div>
-      <div class="title">MISSION ELAPSED</div>
+      <div class="title">GROK 4.8 NEVER LAUNCHED</div>
       <div class="days"><span>T+</span> ${days}D</div>
-      <div class="sub">CURRENT WINDOW · BETA SHORTLY AFTER CHRISTMAS · 1.8T LOOPED</div>
+      <div class="sub">LANDED AS GROK 5 LIMITED BETA · 1K → 10K USERS · +46 DAYS</div>
     </div>
     <div class="footer">1CHOOO.GITHUB.IO/GROK-4.8 · UNOFFICIAL RECEIPT ARCHIVE</div>
   </div>

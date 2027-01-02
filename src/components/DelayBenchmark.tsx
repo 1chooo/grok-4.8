@@ -27,7 +27,8 @@ export function DelayBenchmark({ data, locale }: DelayBenchmarkProps) {
   const max = axisMaxFor(bars)
   const ticks = axisTicks(max)
   const asOf = formatShortDate(today, locale)
-  const footnote = delayFootnote(locale, asOf)
+  const stillCounting = bars.some((bar) => bar.ongoing)
+  const footnote = delayFootnote(locale, asOf, stillCounting)
   const [exporting, setExporting] = useState(false)
   const [exportError, setExportError] = useState(false)
 
@@ -104,6 +105,7 @@ export function DelayBenchmark({ data, locale }: DelayBenchmarkProps) {
                     key={bar.id}
                     className="delay-col"
                     data-ongoing={bar.ongoing}
+                    data-final={bar.countFromDeadline && !bar.ongoing}
                     data-rank={index}
                   >
                     <div className="delay-col-track">
@@ -137,6 +139,8 @@ export function DelayBenchmark({ data, locale }: DelayBenchmarkProps) {
               <span>{captions[index]?.outcome}</span>
               {bar.ongoing ? (
                 <span className="delay-counting">{t('delayStillCounting', locale)}</span>
+              ) : bar.countFromDeadline ? (
+                <span className="delay-counting">{t('delayFinal', locale)}</span>
               ) : null}
             </div>
           ))}
@@ -154,10 +158,11 @@ export function DelayBenchmark({ data, locale }: DelayBenchmarkProps) {
 }
 
 function captionFor(bar: DelayBar, locale: Locale) {
-  const byDeadline = bar.windowStart !== bar.windowEnd && bar.ongoing
+  const byDeadline =
+    bar.windowStart !== bar.windowEnd && (bar.ongoing || bar.countFromDeadline)
   return {
     model: bar.model,
     promised: delayPromisedLabel(locale, bar.windowStart, bar.windowEnd, byDeadline),
-    outcome: delayOutcomeLabel(locale, bar.releasedOn),
+    outcome: delayOutcomeLabel(locale, bar.releasedOn, bar.countFromDeadline),
   }
 }

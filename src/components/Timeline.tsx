@@ -31,6 +31,7 @@ const STAMP_FILTERS: StampFilter[] = [
   'new_promise',
   'flipflop',
   'perk',
+  'landed',
 ]
 
 function monthKey(iso: string): string {

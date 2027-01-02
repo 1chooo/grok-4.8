@@ -12,6 +12,7 @@ export interface DelayBar {
   windowEnd: string
   releasedOn: string | null
   ongoing: boolean
+  countFromDeadline: boolean
   delayMin: number
   delayMax: number
   heightValue: number
@@ -33,9 +34,11 @@ export function daysBetween(start: string, end: string): number {
   return Math.max(0, Math.round((to - from) / 86_400_000))
 }
 
-export function formatDelayValue(bar: Pick<DelayBar, 'ongoing' | 'delayMin' | 'delayMax'>): string {
+export function formatDelayValue(
+  bar: Pick<DelayBar, 'ongoing' | 'countFromDeadline' | 'delayMin' | 'delayMax'>,
+): string {
   if (bar.ongoing) return `≥${bar.delayMin}`
-  if (bar.delayMin === bar.delayMax) return String(bar.delayMin)
+  if (bar.countFromDeadline || bar.delayMin === bar.delayMax) return String(bar.delayMin)
   return `${bar.delayMin}–${bar.delayMax}`
 }
 
@@ -56,10 +59,11 @@ export function buildDelayBars(rows: TrackRecordRow[], today: string): DelayBar[
     .filter((row) => row.benchmark)
     .map((row) => {
       const ongoing = row.released_on == null
+      const countFromDeadline = Boolean(row.count_from_deadline)
       const endDate = row.released_on ?? today
       const delayMin = daysBetween(row.window_end, endDate)
       const delayMax = daysBetween(row.window_start, endDate)
-      const heightValue = ongoing ? delayMin : delayMax
+      const heightValue = ongoing || countFromDeadline ? delayMin : delayMax
       const bar: DelayBar = {
         id: row.id,
         model: row.model,
@@ -67,6 +71,7 @@ export function buildDelayBars(rows: TrackRecordRow[], today: string): DelayBar[
         windowEnd: row.window_end,
         releasedOn: row.released_on,
         ongoing,
+        countFromDeadline,
         delayMin,
         delayMax,
         heightValue,

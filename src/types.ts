@@ -1,8 +1,9 @@
 export type Locale = 'en' | 'zh-TW' | 'zh-CN'
 
-export type EventStamp = 'scrubbed' | 'new_promise' | 'flipflop' | 'perk'
-export type EventType = 'promise' | 'tease' | 'admission' | 'walkback' | 'perk'
+export type EventStamp = 'scrubbed' | 'new_promise' | 'flipflop' | 'perk' | 'landed'
+export type EventType = 'promise' | 'tease' | 'admission' | 'walkback' | 'perk' | 'release'
 export type Outcome = 'pending' | 'missed' | 'kept' | 'superseded' | 'n/a'
+export type TrackerStatus = 'not_released' | 'landed_as_grok_5'
 
 export type PersonFilter = 'all' | 'elon' | 'sui' | 'poteto' | 'grok' | 'perks'
 export type StampFilter = 'all' | EventStamp
@@ -86,9 +87,10 @@ export interface LatestPromise {
 }
 
 export interface PromisesData {
-  status: string
+  status: TrackerStatus | string
   named_at: string
   released_at: string | null
+  shipped_as?: string | null
   latest_promise: LatestPromise
   spec_drift: SpecDrift[]
   people: Person[]
@@ -96,7 +98,7 @@ export interface PromisesData {
   events: PromiseEvent[]
 }
 
-export type TrackRecordStatus = 'late' | 'waiting' | 'pivoted'
+export type TrackRecordStatus = 'late' | 'waiting' | 'pivoted' | 'landed'
 
 export interface TrackRecordRow {
   id: string
@@ -118,6 +120,7 @@ export interface TrackRecordRow {
   window_end: string
   released_on: string | null
   benchmark: boolean
+  count_from_deadline?: boolean
 }
 
 export interface TrackRecordData {

@@ -60,6 +60,41 @@ const AVATARS: Record<string, AvatarSpec> = {
     ring: 'rgba(232, 185, 35, 0.42)',
     mono: 'xAI',
   },
+  SpaceXSI: {
+    kind: 'xai',
+    bg: '#050505',
+    fg: '#f7f9f9',
+    ring: 'rgba(232, 185, 35, 0.42)',
+    mono: 'SI',
+  },
+  leerob: {
+    kind: 'mono',
+    bg: '#101418',
+    fg: '#93c5fd',
+    ring: 'rgba(147, 197, 253, 0.36)',
+    mono: 'LR',
+  },
+  ArtificialAnlys: {
+    kind: 'mono',
+    bg: '#141210',
+    fg: '#fcd34d',
+    ring: 'rgba(252, 211, 77, 0.34)',
+    mono: 'AA',
+  },
+  rauchg: {
+    kind: 'mono',
+    bg: '#101614',
+    fg: '#6ee7b7',
+    ring: 'rgba(110, 231, 183, 0.34)',
+    mono: 'GR',
+  },
+  VineethSendil: {
+    kind: 'mono',
+    bg: '#16141c',
+    fg: '#c4b5fd',
+    ring: 'rgba(196, 181, 253, 0.36)',
+    mono: 'VS',
+  },
 }
 
 const FALLBACK: AvatarSpec = {

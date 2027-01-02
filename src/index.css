@@ -964,6 +964,25 @@ body::before {
   text-shadow: 0 0 12px rgba(255, 77, 77, 0.35);
 }
 
+.hero-status[data-landed='true'] {
+  border-color: #34d399;
+  background:
+    linear-gradient(180deg, rgba(6, 48, 36, 0.92), rgba(6, 22, 18, 0.94));
+  box-shadow:
+    0 0 0 1px rgba(52, 211, 153, 0.28),
+    0 0 22px rgba(16, 185, 129, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  text-shadow: 0 0 12px rgba(52, 211, 153, 0.35);
+}
+
+.hero-status[data-landed='true'] .status-dot {
+  background: #34d399;
+  box-shadow:
+    0 0 0 0 rgba(16, 185, 129, 0.7),
+    0 0 10px rgba(52, 211, 153, 0.95);
+  animation: none;
+}
+
 .status-dot {
   width: 0.58rem;
   height: 0.58rem;
@@ -1070,6 +1089,11 @@ body::before {
 .stamp-perk {
   color: #34d399;
   background: rgba(16, 185, 129, 0.12);
+}
+
+.stamp-landed {
+  color: #6ee7b7;
+  background: rgba(16, 185, 129, 0.16);
 }
 
 .chip-scroll {
@@ -1248,7 +1272,8 @@ body::before {
   background: #71717a;
 }
 
-.delay-col[data-ongoing='true'] .delay-bar {
+.delay-col[data-ongoing='true'] .delay-bar,
+.delay-col[data-final='true'] .delay-bar {
   background: #fafafa;
 }
 
@@ -1391,6 +1416,10 @@ body::before {
   background: rgba(252, 211, 77, 0.04);
 }
 
+.track-row[data-status="landed"] {
+  background: rgba(52, 211, 153, 0.05);
+}
+
 .track-model {
   display: flex;
   min-width: 0;
@@ -1448,6 +1477,10 @@ body::before {
 
 .track-cell[data-status="pivoted"] .track-value {
   color: #fcd34d;
+}
+
+.track-cell[data-status="landed"] .track-value {
+  color: #6ee7b7;
 }
 
 .track-note {

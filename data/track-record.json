@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2027-01-01",
   "release_notes_url": "https://docs.x.ai/developers/release-notes",
   "promise_source_handle": "elonmusk",
   "promise_source_url": "https://x.com/elonmusk",
@@ -48,7 +48,7 @@
     },
     {
       "id": "grok-4.8-nov",
-      "model": "Grok 4.8",
+      "model": "Grok 4.8 → Grok 5",
       "preview_en": "Nov 10, 2026",
       "preview_zh": "2026.11.10",
       "preview_zh_cn": "2026.11.10",
@@ -56,16 +56,17 @@
       "expected_en": "by Nov 15 · 5 days",
       "expected_zh": "11/15 前 · 5 天",
       "expected_zh_cn": "11/15 前 · 5 天",
-      "actual_en": "Not released · 44+ days",
-      "actual_zh": "尚未發佈 · 已等 44+ 天",
-      "actual_zh_cn": "尚未发布 · 已等 44+ 天",
-      "actual_url": "https://docs.x.ai/developers/release-notes",
-      "delta": null,
-      "status": "waiting",
+      "actual_en": "Dec 31, 2026 · landed as Grok 5 beta · +46 days",
+      "actual_zh": "2026.12.31 · 以 Grok 5 beta 落地 · 晚 46 天",
+      "actual_zh_cn": "2026.12.31 · 以 Grok 5 beta 落地 · 晚 46 天",
+      "actual_url": "https://x.ai/news/grok-5",
+      "delta": "~10×",
+      "status": "landed",
       "window_start": "2026-11-10",
       "window_end": "2026-11-15",
-      "released_on": null,
-      "benchmark": true
+      "released_on": "2026-12-31",
+      "benchmark": true,
+      "count_from_deadline": true
     },
     {
       "id": "grok-4.8-dec",
@@ -77,15 +78,15 @@
       "expected_en": "Dec 21–27 · next week",
       "expected_zh": "12/21–12/27 · 下週",
       "expected_zh_cn": "12/21–12/27 · 下周",
-      "actual_en": "Pivoted Dec 24 · post-Christmas beta",
-      "actual_zh": "12/24 轉向 · 聖誕後 beta",
-      "actual_zh_cn": "12/24 转向 · 圣诞后 beta",
-      "actual_url": "https://x.com/elonmusk/status/2136222634945790377",
+      "actual_en": "Never as Grok 4.8 · landed Dec 31 as Grok 5",
+      "actual_zh": "從未以 Grok 4.8 發佈 · 12/31 以 Grok 5 落地",
+      "actual_zh_cn": "从未以 Grok 4.8 发布 · 12/31 以 Grok 5 落地",
+      "actual_url": "https://x.com/SpaceXSI/status/2138737888007487986",
       "delta": null,
-      "status": "pivoted",
+      "status": "landed",
       "window_start": "2026-12-21",
       "window_end": "2026-12-27",
-      "released_on": null,
+      "released_on": "2026-12-31",
       "benchmark": false
     }
   ]

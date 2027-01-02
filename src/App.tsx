@@ -24,7 +24,7 @@ const trackRecord = trackRecordData as TrackRecordData
 
 export default function App() {
   const { locale, setLocale, locales } = useLocale()
-  const { count, hold, toast } = useHoldCounter()
+  const { count, hold, toast } = useHoldCounter(data.status === 'landed_as_grok_5')
   const { enabled: snowEnabled, toggle: toggleSnow } = useSnow()
   const [dashTab, setDashTab] = useState<DashTab>('overview')
 

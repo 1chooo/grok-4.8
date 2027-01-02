@@ -58,7 +58,7 @@ const FEATURED_LAYOUT: CardLayout[] = [
     delay: '-1.5s',
   },
   {
-    id: 'elon-2026-12-24',
+    id: 'spacexsi-2026-12-31',
     className: 'hero-card-pos hero-card-e',
     tilt: '-5deg',
     dx: '7px',
@@ -78,7 +78,7 @@ const FEATURED_LAYOUT: CardLayout[] = [
     desktopOnly: true,
   },
   {
-    id: 'sui-2026-12-23',
+    id: 'elon-2027-01-01-beta',
     className: 'hero-card-pos hero-card-g',
     tilt: '4deg',
     dx: '6px',

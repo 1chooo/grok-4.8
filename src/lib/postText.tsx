@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 
-const TOKEN = /(@[A-Za-z0-9_]+|Grok\s*4\.8)/gi
+const TOKEN = /(@[A-Za-z0-9_]+|Grok\s*4\.8|Grok\s*5)/gi
 
 export function renderPostText(text: string): ReactNode[] {
   const parts = text.split(TOKEN)
@@ -13,7 +13,7 @@ export function renderPostText(text: string): ReactNode[] {
         </span>
       )
     }
-    if (/^Grok\s*4\.8$/i.test(part)) {
+    if (/^Grok\s*(?:4\.8|5)$/i.test(part)) {
       return (
         <span key={`${part}-${index}`} className="x-keyword">
           {part}

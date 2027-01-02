@@ -8,10 +8,10 @@ export interface MissionElapsed {
   totalMs: number
 }
 
-function compute(namedAt: string): MissionElapsed {
+function compute(namedAt: string, frozenAt?: string | null): MissionElapsed {
   const start = new Date(namedAt).getTime()
-  const now = Date.now()
-  const totalMs = Math.max(0, now - start)
+  const end = frozenAt ? new Date(frozenAt).getTime() : Date.now()
+  const totalMs = Math.max(0, end - start)
   const totalSeconds = Math.floor(totalMs / 1000)
   const days = Math.floor(totalSeconds / 86400)
   const hours = Math.floor((totalSeconds % 86400) / 3600)
@@ -20,16 +20,20 @@ function compute(namedAt: string): MissionElapsed {
   return { days, hours, minutes, seconds, totalMs }
 }
 
-export function useMissionElapsed(namedAt: string): MissionElapsed {
-  const [elapsed, setElapsed] = useState(() => compute(namedAt))
+export function useMissionElapsed(
+  namedAt: string,
+  frozenAt?: string | null,
+): MissionElapsed {
+  const [elapsed, setElapsed] = useState(() => compute(namedAt, frozenAt))
 
   useEffect(() => {
-    setElapsed(compute(namedAt))
+    setElapsed(compute(namedAt, frozenAt))
+    if (frozenAt) return
     const id = window.setInterval(() => {
-      setElapsed(compute(namedAt))
+      setElapsed(compute(namedAt, frozenAt))
     }, 1000)
     return () => window.clearInterval(id)
-  }, [namedAt])
+  }, [namedAt, frozenAt])
 
   return elapsed
 }

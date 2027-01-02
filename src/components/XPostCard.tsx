@@ -8,7 +8,9 @@ import { XAvatar } from './XAvatar'
 import { XLogo, XVerifiedBadge } from './XIcons'
 
 function badgeTone(handle: string): 'blue' | 'gold' {
-  if (handle === 'grok' || handle === 'bot' || handle === 'xai') return 'gold'
+  if (handle === 'grok' || handle === 'bot' || handle === 'xai' || handle === 'SpaceXSI') {
+    return 'gold'
+  }
   return 'blue'
 }
 
@@ -49,6 +51,7 @@ export function XPostCard({
       ? { event: reposted, person: repostedPerson }
       : null
   const replyHandle = event.in_reply_to?.replace(/^@/, '') ?? null
+  const onX = /(?:^https?:\/\/)?(?:www\.)?x\.com\//i.test(event.url)
 
   return (
     <article className="log-card x-post" data-open={open}>
@@ -74,16 +77,29 @@ export function XPostCard({
             <time dateTime={event.posted_at}>{formatPostDate(event.posted_at, locale)}</time>
           </p>
         </div>
-        <a
-          className="x-post-logo"
-          href={event.url}
-          target="_blank"
-          rel="noreferrer"
-          aria-label={t('openPostOnX', locale)}
-          title={t('openPostOnX', locale)}
-        >
-          <XLogo />
-        </a>
+        {onX ? (
+          <a
+            className="x-post-logo"
+            href={event.url}
+            target="_blank"
+            rel="noreferrer"
+            aria-label={t('openPostOnX', locale)}
+            title={t('openPostOnX', locale)}
+          >
+            <XLogo />
+          </a>
+        ) : (
+          <a
+            className="x-post-logo"
+            href={event.url}
+            target="_blank"
+            rel="noreferrer"
+            aria-label={t('openSource', locale)}
+            title={t('openSource', locale)}
+          >
+            ↗
+          </a>
+        )}
       </header>
 
       {replyHandle ? (
@@ -150,7 +166,7 @@ export function XPostCard({
           target="_blank"
           rel="noreferrer"
         >
-          {t('viewPostOnX', locale)}
+          {onX ? t('viewPostOnX', locale) : t('viewSource', locale)}
         </a>
       </footer>
     </article>

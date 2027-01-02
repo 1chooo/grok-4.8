@@ -9,10 +9,30 @@ export const copy = {
     'zh-TW': '跳票',
     'zh-CN': '跳票',
   },
+  landedStatus: {
+    en: 'Landed as Grok 5',
+    'zh-TW': '以 Grok 5 落地',
+    'zh-CN': '以 Grok 5 落地',
+  },
+  landedHeadline: {
+    en: 'Grok 4.8 never launched. It landed as Grok 5.',
+    'zh-TW': 'Grok 4.8 從未發佈。它以 Grok 5 落地。',
+    'zh-CN': 'Grok 4.8 从未发布。它以 Grok 5 落地。',
+  },
+  landedSubline: {
+    en: 'Limited beta, expanding from 1k to 10k users. The Grok 4.8 name never shipped.',
+    'zh-TW': '有限 beta，正從 1k 擴到 10k 用戶。Grok 4.8 這個名字從未出貨。',
+    'zh-CN': '有限 beta，正从 1k 扩到 10k 用户。Grok 4.8 这个名字从未出货。',
+  },
   holdCta: {
     en: 'Hold for launch 🫓',
     'zh-TW': '我也在等 🫓',
     'zh-CN': '我也在等 🫓',
+  },
+  holdCtaLanded: {
+    en: 'Logged the wait 🫓',
+    'zh-TW': '記下這段等待 🫓',
+    'zh-CN': '记下这段等待 🫓',
   },
   holdsLogged: {
     en: 'Holds',
@@ -149,6 +169,11 @@ export const copy = {
     'zh-TW': '仍在累計',
     'zh-CN': '仍在累计',
   },
+  delayFinal: {
+    en: 'final',
+    'zh-TW': '定案',
+    'zh-CN': '定案',
+  },
   delayNotOut: {
     en: 'still not out',
     'zh-TW': '尚未發佈',
@@ -205,6 +230,11 @@ export const copy = {
       'zh-TW': '安撫',
       'zh-CN': '安抚',
     },
+    landed: {
+      en: 'Landed',
+      'zh-TW': '落地',
+      'zh-CN': '落地',
+    },
   },
   viewReceipt: {
     en: 'View on X ↗',
@@ -215,6 +245,16 @@ export const copy = {
     en: 'View post on X ↗',
     'zh-TW': '在 X 查看原推 ↗',
     'zh-CN': '在 X 查看原帖 ↗',
+  },
+  viewSource: {
+    en: 'View source ↗',
+    'zh-TW': '查看來源 ↗',
+    'zh-CN': '查看来源 ↗',
+  },
+  openSource: {
+    en: 'Open source',
+    'zh-TW': '開啟來源',
+    'zh-CN': '打开来源',
   },
   openPostOnX: {
     en: 'Open post on X',
@@ -318,22 +358,37 @@ export function delayPromisedLabel(
 export function delayOutcomeLabel(
   locale: Locale,
   releasedOn: string | null,
+  shippedAsGrok5 = false,
 ): string {
   if (!releasedOn) return t('delayNotOut', locale)
   const day = formatDelayDay(releasedOn, locale)
+  if (shippedAsGrok5) {
+    if (locale === 'zh-TW') return `${day} 以 Grok 5 落地`
+    if (locale === 'zh-CN') return `${day} 以 Grok 5 落地`
+    return `landed as Grok 5 · ${day}`
+  }
   if (locale === 'zh-TW') return `${day} 發佈`
   if (locale === 'zh-CN') return `${day} 发布`
   return `shipped ${day}`
 }
 
-export function delayFootnote(locale: Locale, asOf: string): string {
+export function delayFootnote(locale: Locale, asOf: string, stillCounting: boolean): string {
+  if (stillCounting) {
+    if (locale === 'zh-TW') {
+      return `截止日 = Elon 首次宣佈窗口的最後一天。斜線 = 仍在累計，截至 ${asOf}。僅採用已核實的 xAI 發佈日與 @elonmusk 承諾。`
+    }
+    if (locale === 'zh-CN') {
+      return `截止日 = Elon 首次宣布窗口的最后一天。斜线 = 仍在累计，截至 ${asOf}。仅采用已核实的 xAI 发布日与 @elonmusk 承诺。`
+    }
+    return `Deadline = last day of Elon’s first announced window. Striped cap = still counting, as of ${asOf}. Verified xAI release dates and @elonmusk promises only.`
+  }
   if (locale === 'zh-TW') {
-    return `截止日 = Elon 首次宣佈窗口的最後一天。斜線 = 仍在累計，截至 ${asOf}。僅採用已核實的 xAI 發佈日與 @elonmusk 承諾。`
+    return `截止日 = Elon 首次宣佈窗口的最後一天。Grok 4.8 從未以該名稱發佈；延遲在 2026.12.31 以 Grok 5 落地時定格為 46 天。僅採用已核實的官方發佈日與 @elonmusk 承諾。`
   }
   if (locale === 'zh-CN') {
-    return `截止日 = Elon 首次宣布窗口的最后一天。斜线 = 仍在累计，截至 ${asOf}。仅采用已核实的 xAI 发布日与 @elonmusk 承诺。`
+    return `截止日 = Elon 首次宣布窗口的最后一天。Grok 4.8 从未以该名称发布；延迟在 2026.12.31 以 Grok 5 落地时定格为 46 天。仅采用已核实的官方发布日与 @elonmusk 承诺。`
   }
-  return `Deadline = last day of Elon’s first announced window. Striped cap = still counting, as of ${asOf}. Verified xAI release dates and @elonmusk promises only.`
+  return `Deadline = last day of Elon’s first announced window. Grok 4.8 never shipped under that name; the delay froze at 46 days when the model landed as Grok 5 on Dec 31. Verified official release dates and @elonmusk promises only.`
 }
 
 function formatDelayDay(isoDate: string, locale: Locale): string {
@@ -389,4 +444,15 @@ export const holdToasts = [
   'MISSION CLOCK TICKING — MODEL NOT',
   'FLATBREAD SECURED — LAUNCH VEHICLE MISSING',
   'GO/NO-GO: NO-GO — TRY AGAIN NEVER',
+] as const
+
+export const landedToasts = [
+  'HOLD LOGGED — NAMEPLATE NEVER FLEW',
+  'TELEMETRY ACK — LANDED AS GROK 5',
+  'PAD HOLD CONFIRMED — 4.8 STAYED IN THE HANGAR',
+  'REQUEST QUEUED — BETA, NOT THE NAME',
+  'HOLD ACCEPTED — 1.8T LOOPED, NEW CALLSIGN',
+  'MISSION CLOCK FROZEN — 46 DAYS LATE',
+  'FLATBREAD SECURED — FAIRING SAID GROK 5',
+  'GO/NO-GO: GO — WRONG NAME ON THE DOOR',
 ] as const

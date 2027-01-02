@@ -1,13 +1,13 @@
 {
-  "status": "not_released",
+  "status": "landed_as_grok_5",
   "named_at": "2026-09-13T21:24:00-04:00",
-  "released_at": null,
+  "released_at": "2026-12-31T15:43:42-05:00",
   "latest_promise": {
-    "window_text_en": "Shortly after Christmas — 1.8T looped beta",
-    "window_text_zh": "聖誕節後不久 — 1.8T LOOPED BETA",
-    "event_id": "elon-2026-12-24",
-    "promised_at": "2026-12-24T17:08:00-05:00",
-    "window_text_zh_cn": "圣诞节后不久 — 1.8T LOOPED BETA"
+    "window_text_en": "Landed as Grok 5 limited beta — 1k → 10k users",
+    "window_text_zh": "以 Grok 5 有限 beta 落地 — 1k → 10k 用戶",
+    "window_text_zh_cn": "以 Grok 5 有限 beta 落地 — 1k → 10k 用户",
+    "event_id": "elon-2027-01-01-beta",
+    "promised_at": "2027-01-01T17:31:37-05:00"
   },
   "spec_drift": [
     {
@@ -59,6 +59,16 @@
       "detail_zh": "改走 1.8T looped；聖誕節後至少先出 beta。",
       "label_zh_cn": "1.8T looped 圣诞后 beta",
       "detail_zh_cn": "改走 1.8T looped；圣诞节后至少先出 beta。"
+    },
+    {
+      "id": "drift-grok-5",
+      "date": "2026-12-31",
+      "label_en": "1.8T looped ships as Grok 5",
+      "label_zh": "1.8T looped 以 Grok 5 出貨",
+      "detail_en": "The model tracked as Grok 4.8 launched as a limited Grok 5 beta. The Grok 4.8 name never shipped.",
+      "detail_zh": "被追蹤為 Grok 4.8 的模型以有限 Grok 5 beta 上線。Grok 4.8 這個名字從未出貨。",
+      "label_zh_cn": "1.8T looped 以 Grok 5 出货",
+      "detail_zh_cn": "被追踪为 Grok 4.8 的模型以有限 Grok 5 beta 上线。Grok 4.8 这个名字从未出货。"
     }
   ],
   "people": [
@@ -75,10 +85,10 @@
       "scoreboard": {
         "promises": 4,
         "scrubs": 2,
-        "pivots": 3,
-        "note_en": "2.5T → variants → 1.7T → 1.8T looped",
-        "note_zh": "2.5T → 多變體 → 1.7T → 1.8T looped",
-        "note_zh_cn": "2.5T → 多变体 → 1.7T → 1.8T looped"
+        "pivots": 4,
+        "note_en": "2.5T → variants → 1.7T → 1.8T looped → shipped as Grok 5",
+        "note_zh": "2.5T → 多變體 → 1.7T → 1.8T looped → 以 Grok 5 出貨",
+        "note_zh_cn": "2.5T → 多变体 → 1.7T → 1.8T looped → 以 Grok 5 出货"
       },
       "display_zh_cn": "Elon Musk",
       "role_zh_cn": "官方来源",
@@ -164,9 +174,9 @@
         "promises": 0,
         "scrubs": 0,
         "pivots": 0,
-        "note_en": "AI date guesses missed. Echoes the after-Christmas beta framing.",
-        "note_zh": "AI 猜的日期都沒中。有呼應聖誕後 beta。",
-        "note_zh_cn": "AI 猜的日期都没中。有呼应圣诞后 beta。"
+        "note_en": "AI date guesses missed. Echoed the after-Christmas beta framing; the model later landed as Grok 5.",
+        "note_zh": "AI 猜的日期都沒中。有呼應聖誕後 beta；模型後來以 Grok 5 落地。",
+        "note_zh_cn": "AI 猜的日期都没中。有呼应圣诞后 beta；模型后来以 Grok 5 落地。"
       },
       "display_zh_cn": "Grok",
       "role_zh_cn": "AI 回复账号",
@@ -192,6 +202,116 @@
         "note_en": "Amplification only — no original ship-date promise.",
         "note_zh": "僅轉傳——沒有原創發佈承諾。",
         "note_zh_cn": "仅转发——没有原创发布承诺。"
+      }
+    },
+    {
+      "id": "leerob",
+      "handle": "leerob",
+      "name": "Lee Robinson",
+      "display_zh": "Lee Robinson",
+      "display_zh_cn": "Lee Robinson",
+      "role_en": "SpaceXSI",
+      "role_zh": "SpaceXSI",
+      "role_zh_cn": "SpaceXSI",
+      "bio_en": "Internal tester, then beta rollout notes. Called it Grok 4.8 on Dec 29; Grok 5 on Dec 31.",
+      "bio_zh": "內部測試，之後說明 beta 開放。12/29 仍稱 Grok 4.8；12/31 改稱 Grok 5。",
+      "bio_zh_cn": "内部测试，之后说明 beta 开放。12/29 仍称 Grok 4.8；12/31 改称 Grok 5。",
+      "official": true,
+      "scoreboard": {
+        "promises": 0,
+        "scrubs": 0,
+        "pivots": 1,
+        "note_en": "Name pivot only — no original Grok 4.8 ship-date promise.",
+        "note_zh": "僅名稱轉向——沒有原創 Grok 4.8 發佈承諾。",
+        "note_zh_cn": "仅名称转向——没有原创 Grok 4.8 发布承诺。"
+      }
+    },
+    {
+      "id": "spacexsi",
+      "handle": "SpaceXSI",
+      "name": "SpaceX Super Intelligence",
+      "display_zh": "SpaceX Super Intelligence",
+      "display_zh_cn": "SpaceX Super Intelligence",
+      "role_en": "Official account",
+      "role_zh": "官方帳號",
+      "role_zh_cn": "官方账号",
+      "bio_en": "Official launch posts and the Grok 5 news page.",
+      "bio_zh": "官方發佈貼文與 Grok 5 新聞頁。",
+      "bio_zh_cn": "官方发布帖与 Grok 5 新闻页。",
+      "official": true,
+      "scoreboard": {
+        "promises": 0,
+        "scrubs": 0,
+        "pivots": 0,
+        "note_en": "Launch receipts — the 1.8T looped model shipped as Grok 5.",
+        "note_zh": "發佈收據——1.8T looped 以 Grok 5 出貨。",
+        "note_zh_cn": "发布收据——1.8T looped 以 Grok 5 出货。"
+      }
+    },
+    {
+      "id": "aa",
+      "handle": "ArtificialAnlys",
+      "name": "Artificial Analysis",
+      "display_zh": "Artificial Analysis",
+      "display_zh_cn": "Artificial Analysis",
+      "role_en": "Independent evals",
+      "role_zh": "獨立評測",
+      "role_zh_cn": "独立评测",
+      "bio_en": "Third-party Intelligence Index and pricing notes for the Grok 5 launch.",
+      "bio_zh": "Grok 5 發佈時的第三方 Intelligence Index 與定價紀錄。",
+      "bio_zh_cn": "Grok 5 发布时的第三方 Intelligence Index 与定价记录。",
+      "official": false,
+      "scoreboard": {
+        "promises": 0,
+        "scrubs": 0,
+        "pivots": 0,
+        "note_en": "Eval receipt only — not a SpaceXSI ship-date promise.",
+        "note_zh": "僅評測收據——不是 SpaceXSI 發佈承諾。",
+        "note_zh_cn": "仅评测收据——不是 SpaceXSI 发布承诺。"
+      }
+    },
+    {
+      "id": "rauchg",
+      "handle": "rauchg",
+      "name": "Guillermo Rauch",
+      "display_zh": "Guillermo Rauch",
+      "display_zh_cn": "Guillermo Rauch",
+      "role_en": "Vercel CEO · beta tester",
+      "role_zh": "Vercel CEO · beta 測試者",
+      "role_zh_cn": "Vercel CEO · beta 测试者",
+      "bio_en": "Pre-release tester notes. Not a Vercel product-availability announcement.",
+      "bio_zh": "預發佈測試紀錄。不是 Vercel 產品上架公告。",
+      "bio_zh_cn": "预发布测试记录。不是 Vercel 产品上架公告。",
+      "official": false,
+      "scoreboard": {
+        "promises": 0,
+        "scrubs": 0,
+        "pivots": 0,
+        "note_en": "Hands-on beta notes only.",
+        "note_zh": "僅上手 beta 紀錄。",
+        "note_zh_cn": "仅上手 beta 记录。"
+      }
+    },
+    {
+      "id": "vineeth",
+      "handle": "VineethSendil",
+      "name": "Vineeth Sendilraj",
+      "display_zh": "Vineeth Sendilraj",
+      "display_zh_cn": "Vineeth Sendilraj",
+      "role_en": "SpaceXSI · Grok 5 launch",
+      "role_zh": "SpaceXSI · Grok 5 發佈",
+      "role_zh_cn": "SpaceXSI · Grok 5 发布",
+      "bio_en": "Launch receipt tying Grok 5 to the 1.8T looped C++ stack.",
+      "bio_zh": "把 Grok 5 對上 1.8T looped C++ 堆疊的發佈收據。",
+      "bio_zh_cn": "把 Grok 5 对上 1.8T looped C++ 堆叠的发布收据。",
+      "official": true,
+      "scoreboard": {
+        "promises": 0,
+        "scrubs": 0,
+        "pivots": 0,
+        "note_en": "Launch receipt — 1.8T looped, first model on the new C++ stack.",
+        "note_zh": "發佈收據——1.8T looped，新 C++ 堆疊上的第一個模型。",
+        "note_zh_cn": "发布收据——1.8T looped，新 C++ 堆叠上的第一个模型。"
       }
     }
   ],
@@ -231,6 +351,18 @@
         "grok-2026-12-02",
         "grok-2026-12-19",
         "elon-2026-12-24"
+      ]
+    },
+    {
+      "id": "anomaly-name-swap",
+      "title_en": "Grok 4.8 by Tuesday, Grok 5 by Thursday",
+      "title_zh": "週二還叫 Grok 4.8，週四變成 Grok 5",
+      "title_zh_cn": "周二还叫 Grok 4.8，周四变成 Grok 5",
+      "person": "elon",
+      "events": [
+        "leerob-2026-12-29",
+        "elon-2026-12-30-grok5",
+        "spacexsi-2026-12-31"
       ]
     }
   ],
@@ -424,9 +556,9 @@
       },
       "outcome": "missed",
       "superseded_by": null,
-      "note_en": "@grok AI reply, not a SpaceXSI press release. Guessed a full rollout “in the next few days.” Still waiting.",
-      "note_zh": "@grok 的 AI 回覆，不是 SpaceXSI 新聞稿。猜全量「就這幾天」。還在等。",
-      "note_zh_cn": "@grok 的 AI 回复，不是 SpaceXSI 新闻稿。猜全量「就这几天」。还在等。"
+      "note_en": "@grok AI reply, not a SpaceXSI press release. Guessed a full rollout “in the next few days.” That window missed. The model later landed as Grok 5, not Grok 4.8.",
+      "note_zh": "@grok 的 AI 回覆，不是 SpaceXSI 新聞稿。猜全量「就這幾天」。該窗口跳票。模型後來以 Grok 5 落地，不是 Grok 4.8。",
+      "note_zh_cn": "@grok 的 AI 回复，不是 SpaceXSI 新闻稿。猜全量「就这几天」。该窗口跳票。模型后来以 Grok 5 落地，不是 Grok 4.8。"
     },
     {
       "id": "sui-2026-11-30",
@@ -462,9 +594,9 @@
       },
       "outcome": "missed",
       "superseded_by": null,
-      "note_en": "Pressed for an exact hour, @grok guessed Dec 4, 9:00 AM PT. AI speculation — not an official date. Dec 4 came and went.",
-      "note_zh": "被追問確切時間，@grok 猜 12/4 早上 9:00 PT。AI 推測——不是官方日期。12/4 過了。",
-      "note_zh_cn": "被追问确切时间，@grok 猜 12/4 早上 9:00 PT。AI 推测——不是官方日期。12/4 过了。"
+      "note_en": "Pressed for an exact hour, @grok guessed Dec 4, 9:00 AM PT. AI speculation — not an official date. Dec 4 came and went. The model later landed as Grok 5.",
+      "note_zh": "被追問確切時間，@grok 猜 12/4 早上 9:00 PT。AI 推測——不是官方日期。12/4 過了。模型後來以 Grok 5 落地。",
+      "note_zh_cn": "被追问确切时间，@grok 猜 12/4 早上 9:00 PT。AI 推测——不是官方日期。12/4 过了。模型后来以 Grok 5 落地。"
     },
     {
       "id": "poteto-2026-12-07",
@@ -802,11 +934,11 @@
         "end": "2026-12-31",
         "text": "beta shortly after Christmas"
       },
-      "outcome": "pending",
-      "superseded_by": null,
-      "note_en": "The \"next week\" promise slipped. New promise: beta shortly after Christmas. Spec: 1.7T → 1.8T looped.",
-      "note_zh": "「下週」跳票。新餅：聖誕節後至少先出 beta。規格：1.7T → 1.8T looped。",
-      "note_zh_cn": "「下周」跳票。新饼：圣诞节后至少先出 beta。规格：1.7T → 1.8T looped。"
+      "outcome": "superseded",
+      "superseded_by": "spacexsi-2026-12-31",
+      "note_en": "The \"next week\" promise slipped. New promise: beta shortly after Christmas. Spec: 1.7T → 1.8T looped. A limited beta did land on Dec 31 — as Grok 5, not Grok 4.8.",
+      "note_zh": "「下週」跳票。新餅：聖誕節後至少先出 beta。規格：1.7T → 1.8T looped。12/31 確實落地有限 beta——名稱是 Grok 5，不是 Grok 4.8。",
+      "note_zh_cn": "「下周」跳票。新饼：圣诞节后至少先出 beta。规格：1.7T → 1.8T looped。12/31 确实落地有限 beta——名称是 Grok 5，不是 Grok 4.8。"
     },
     {
       "id": "sui-2026-12-24-called",
@@ -836,11 +968,11 @@
         "end": "2026-12-31",
         "text": "beta release after Christmas"
       },
-      "outcome": "pending",
-      "superseded_by": null,
-      "note_en": "@grok echoes the after-Christmas beta framing. Status: not released.",
-      "note_zh": "@grok 呼應聖誕後 beta。狀態：尚未發佈。",
-      "note_zh_cn": "@grok 呼应圣诞后 beta。状态：尚未发布。"
+      "outcome": "superseded",
+      "superseded_by": "spacexsi-2026-12-31",
+      "note_en": "@grok echoes the after-Christmas beta framing. A limited beta later landed on Dec 31 as Grok 5. The Grok 4.8 name never shipped.",
+      "note_zh": "@grok 呼應聖誕後 beta。有限 beta 後來在 12/31 以 Grok 5 落地。Grok 4.8 這個名字從未出貨。",
+      "note_zh_cn": "@grok 呼应圣诞后 beta。有限 beta 后来在 12/31 以 Grok 5 落地。Grok 4.8 这个名字从未出货。"
     },
     {
       "id": "sui-2026-12-24-leading",
@@ -885,9 +1017,9 @@
       "promised_window": null,
       "outcome": "n/a",
       "superseded_by": null,
-      "note_en": "Reply to @TimSweeneyEpic. Capability claim that unreleased Grok 4.8 is beating Gemini Neon on several benchmarks. 3.6T is framed as a later model needed to match Neon 2, not a replacement of the 1.8T Grok 4.8. Typo \"bearing\" kept as posted. Not a release.",
-      "note_zh": "回覆 @TimSweeneyEpic。能力宣稱：未發佈的 Grok 4.8 在多項基準勝過 Gemini Neon。3.6T 被說成之後用來追上 Neon 2 的模型，不是取代 1.8T Grok 4.8。原文錯字「bearing」照錄。不是發佈。",
-      "note_zh_cn": "回复 @TimSweeneyEpic。能力宣称：未发布的 Grok 4.8 在多项基准胜过 Gemini Neon。3.6T 被说成之后用来追上 Neon 2 的模型，不是取代 1.8T Grok 4.8。原文错字「bearing」照录。不是发布。",
+      "note_en": "Reply to @TimSweeneyEpic. Capability claim that unreleased Grok 4.8 is beating Gemini Neon on several benchmarks. 3.6T is framed as a later model needed to match Neon 2, not a replacement of the 1.8T Grok 4.8. Typo \"bearing\" kept as posted. Not a release. The 1.8T later shipped as Grok 5.",
+      "note_zh": "回覆 @TimSweeneyEpic。能力宣稱：未發佈的 Grok 4.8 在多項基準勝過 Gemini Neon。3.6T 被說成之後用來追上 Neon 2 的模型，不是取代 1.8T Grok 4.8。原文錯字「bearing」照錄。不是發佈。1.8T 後來以 Grok 5 出貨。",
+      "note_zh_cn": "回复 @TimSweeneyEpic。能力宣称：未发布的 Grok 4.8 在多项基准胜过 Gemini Neon。3.6T 被说成之后用来追上 Neon 2 的模型，不是取代 1.8T Grok 4.8。原文错字「bearing」照录。不是发布。1.8T 后来以 Grok 5 出货。",
       "in_reply_to": "TimSweeneyEpic"
     },
     {
@@ -901,9 +1033,9 @@
       "promised_window": null,
       "outcome": "n/a",
       "superseded_by": null,
-      "note_en": "Reply in the same thread. First public internal AA Intelligence Index v5.1.1 chart for the 1.8T candidate. Visible: 1.8T frontrunner #6 at 56.8; d47-500B front runner #13 at 46.7; d47-1224-soup (-a) #17 at 43.1; 1.8T SFT base #20 at 38.1; Grok 4.7 #26 at 34.4; 1.7T SFT base #29 at 32.6. Elon says later improvements are not on this chart. Still not released.",
-      "note_zh": "同一串回覆。首次公開 1.8T 候選的內部 AA Intelligence Index v5.1.1 圖。可見：1.8T frontrunner #6 為 56.8；d47-500B front runner #13 為 46.7；d47-1224-soup (-a) #17 為 43.1；1.8T SFT base #20 為 38.1；Grok 4.7 #26 為 34.4；1.7T SFT base #29 為 32.6。Elon 說之後的改進不在這張圖上。仍未發佈。",
-      "note_zh_cn": "同一串回复。首次公开 1.8T 候选的内部 AA Intelligence Index v5.1.1 图。可见：1.8T frontrunner #6 为 56.8；d47-500B front runner #13 为 46.7；d47-1224-soup (-a) #17 为 43.1；1.8T SFT base #20 为 38.1；Grok 4.7 #26 为 34.4；1.7T SFT base #29 为 32.6。Elon 说之后的改进不在这张图上。仍未发布。",
+      "note_en": "Reply in the same thread. First public internal AA Intelligence Index v5.1.1 chart for the 1.8T candidate. Visible: 1.8T frontrunner #6 at 56.8; d47-500B front runner #13 at 46.7; d47-1224-soup (-a) #17 at 43.1; 1.8T SFT base #20 at 38.1; Grok 4.7 #26 at 34.4; 1.7T SFT base #29 at 32.6. Elon says later improvements are not on this chart. Not a release. The 1.8T later shipped as Grok 5.",
+      "note_zh": "同一串回覆。首次公開 1.8T 候選的內部 AA Intelligence Index v5.1.1 圖。可見：1.8T frontrunner #6 為 56.8；d47-500B front runner #13 為 46.7；d47-1224-soup (-a) #17 為 43.1；1.8T SFT base #20 為 38.1；Grok 4.7 #26 為 34.4；1.7T SFT base #29 為 32.6。Elon 說之後的改進不在這張圖上。不是發佈。1.8T 後來以 Grok 5 出貨。",
+      "note_zh_cn": "同一串回复。首次公开 1.8T 候选的内部 AA Intelligence Index v5.1.1 图。可见：1.8T frontrunner #6 为 56.8；d47-500B front runner #13 为 46.7；d47-1224-soup (-a) #17 为 43.1；1.8T SFT base #20 为 38.1；Grok 4.7 #26 为 34.4；1.7T SFT base #29 为 32.6。Elon 说之后的改进不在这张图上。不是发布。1.8T 后来以 Grok 5 出货。",
       "in_reply_to": "elonmusk"
     },
     {
@@ -917,9 +1049,9 @@
       "promised_window": null,
       "outcome": "n/a",
       "superseded_by": null,
-      "note_en": "Reply to @tetsuoai, who quoted Elon's earlier Grok 4.8 / 1.8T benchmark post, said he built a Quake engine with Grok 4.7, and wants the 1.8T in Grok Build. Training-focus update: the unreleased 1.8T (Grok 4.8) is being tuned for aesthetics and realism of sims and games. Spelling \"esthetics\" kept as posted. Not a release, and the promised window is unchanged.",
-      "note_zh": "回覆 @tetsuoai。對方引用 Elon 稍早的 Grok 4.8／1.8T 基準貼文，說自己用 Grok 4.7 做了 Quake 引擎，並希望 1.8T 進 Grok Build。訓練焦點更新：未發佈的 1.8T（Grok 4.8）正在調校模擬與遊戲的美學與真實感。原文拼法「esthetics」照錄。不是發佈，承諾窗口不變。",
-      "note_zh_cn": "回复 @tetsuoai。对方引用 Elon 稍早的 Grok 4.8／1.8T 基准帖，说自己用 Grok 4.7 做了 Quake 引擎，并希望 1.8T 进 Grok Build。训练焦点更新：未发布的 1.8T（Grok 4.8）正在调校模拟与游戏的美学与真实感。原文拼法「esthetics」照录。不是发布，承诺窗口不变。",
+      "note_en": "Reply to @tetsuoai, who quoted Elon's earlier Grok 4.8 / 1.8T benchmark post, said he built a Quake engine with Grok 4.7, and wants the 1.8T in Grok Build. Training-focus update: the then-unreleased 1.8T (still called Grok 4.8) is being tuned for aesthetics and realism of sims and games. Spelling \"esthetics\" kept as posted. Not a release. The 1.8T later shipped as Grok 5.",
+      "note_zh": "回覆 @tetsuoai。對方引用 Elon 稍早的 Grok 4.8／1.8T 基準貼文，說自己用 Grok 4.7 做了 Quake 引擎，並希望 1.8T 進 Grok Build。訓練焦點更新：當時未發佈的 1.8T（仍稱 Grok 4.8）正在調校模擬與遊戲的美學與真實感。原文拼法「esthetics」照錄。不是發佈。1.8T 後來以 Grok 5 出貨。",
+      "note_zh_cn": "回复 @tetsuoai。对方引用 Elon 稍早的 Grok 4.8／1.8T 基准帖，说自己用 Grok 4.7 做了 Quake 引擎，并希望 1.8T 进 Grok Build。训练焦点更新：当时未发布的 1.8T（仍称 Grok 4.8）正在调校模拟与游戏的美学与真实感。原文拼法「esthetics」照录。不是发布。1.8T 后来以 Grok 5 出货。",
       "in_reply_to": "tetsuoai"
     },
     {
@@ -933,9 +1065,9 @@
       "promised_window": null,
       "outcome": "n/a",
       "superseded_by": null,
-      "note_en": "Reply to @XFreeze. New public capability claim that the unreleased Grok 1.8T meets or exceeds publicly accessible frontier models on real-world chip design. Not a release, no new date.",
-      "note_zh": "回覆 @XFreeze。新的公開能力宣稱：未發佈的 Grok 1.8T 在真實世界晶片設計上達到或超過可公開使用的前沿模型。不是發佈，沒有新日期。",
-      "note_zh_cn": "回复 @XFreeze。新的公开能力宣称：未发布的 Grok 1.8T 在真实世界芯片设计上达到或超过可公开使用的前沿模型。不是发布，没有新日期。",
+      "note_en": "Reply to @XFreeze. New public capability claim that the then-unreleased Grok 1.8T meets or exceeds publicly accessible frontier models on real-world chip design. Not a release, no new date. The 1.8T later shipped as Grok 5.",
+      "note_zh": "回覆 @XFreeze。新的公開能力宣稱：當時未發佈的 Grok 1.8T 在真實世界晶片設計上達到或超過可公開使用的前沿模型。不是發佈，沒有新日期。1.8T 後來以 Grok 5 出貨。",
+      "note_zh_cn": "回复 @XFreeze。新的公开能力宣称：当时未发布的 Grok 1.8T 在真实世界芯片设计上达到或超过可公开使用的前沿模型。不是发布，没有新日期。1.8T 后来以 Grok 5 出货。",
       "in_reply_to": "XFreeze"
     },
     {
@@ -949,9 +1081,9 @@
       "promised_window": null,
       "outcome": "n/a",
       "superseded_by": null,
-      "note_en": "Reply to @theaidesk_. New public capability claim that they had to create Codebench v5 because Grok 4.8 found v4 too easy. Not a release, no new date.",
-      "note_zh": "回覆 @theaidesk_。新的公開能力宣稱：因為 Grok 4.8 覺得 v4 太簡單，所以必須另做 Codebench v5。不是發佈，沒有新日期。",
-      "note_zh_cn": "回复 @theaidesk_。新的公开能力宣称：因为 Grok 4.8 觉得 v4 太简单，所以必须另做 Codebench v5。不是发布，没有新日期。",
+      "note_en": "Reply to @theaidesk_. New public capability claim that they had to create Codebench v5 because Grok 4.8 found v4 too easy. Not a release, no new date. The model later shipped as Grok 5.",
+      "note_zh": "回覆 @theaidesk_。新的公開能力宣稱：因為 Grok 4.8 覺得 v4 太簡單，所以必須另做 Codebench v5。不是發佈，沒有新日期。模型後來以 Grok 5 出貨。",
+      "note_zh_cn": "回复 @theaidesk_。新的公开能力宣称：因为 Grok 4.8 觉得 v4 太简单，所以必须另做 Codebench v5。不是发布，没有新日期。模型后来以 Grok 5 出货。",
       "in_reply_to": "theaidesk_"
     },
     {
@@ -965,10 +1097,178 @@
       "promised_window": null,
       "outcome": "n/a",
       "superseded_by": null,
-      "note_en": "Reply to @Polymarket, whose post said SpaceXSI's next Grok model was projected to be released tomorrow with a 90% chance. Elon says Grok 4.8 is only being beta tested within SpaceX, Tesla, and trusted partners. Limited internal/partner beta, not a public beta or full launch, and no new public release date. Polymarket's \"tomorrow\" projection is not an Elon promise. Status remains not released; the Dec 24 after-Christmas beta window is unchanged.",
-      "note_zh": "回覆 @Polymarket。對方貼文稱 SpaceXSI 下一代 Grok 模型預計明天發佈——90% 機率。Elon 說 Grok 4.8 目前只在 SpaceX、Tesla 與受信任合作夥伴內做 beta 測試。這是有限的內部／合作夥伴 beta，不是公開 beta 或全面上線，也沒有新的公開發佈日。Polymarket 的「明天」預測不是 Elon 的承諾。狀態仍為尚未發佈；12/24 聖誕後 beta 窗口不變。",
-      "note_zh_cn": "回复 @Polymarket。对方帖文称 SpaceXSI 下一代 Grok 模型预计明天发布——90% 概率。Elon 说 Grok 4.8 目前只在 SpaceX、Tesla 与受信任合作伙伴内做 beta 测试。这是有限的内部／合作伙伴 beta，不是公开 beta 或全面上线，也没有新的公开发布日。Polymarket 的「明天」预测不是 Elon 的承诺。状态仍为尚未发布；12/24 圣诞后 beta 窗口不变。",
+      "note_en": "Reply to @Polymarket, whose post said SpaceXSI's next Grok model was projected to be released tomorrow with a 90% chance. Elon says the model is only being beta tested within SpaceX, Tesla, and trusted partners. Limited internal/partner beta, not a public beta or full launch, and no new public release date. Polymarket's \"tomorrow\" projection is not an Elon promise. At this timestamp the public name was still Grok 4.8; the 1.8T later landed as Grok 5.",
+      "note_zh": "回覆 @Polymarket。對方貼文稱 SpaceXSI 下一代 Grok 模型預計明天發佈——90% 機率。Elon 說模型目前只在 SpaceX、Tesla 與受信任合作夥伴內做 beta 測試。這是有限的內部／合作夥伴 beta，不是公開 beta 或全面上線，也沒有新的公開發佈日。Polymarket 的「明天」預測不是 Elon 的承諾。此時公開名稱仍是 Grok 4.8；1.8T 後來以 Grok 5 落地。",
+      "note_zh_cn": "回复 @Polymarket。对方帖文称 SpaceXSI 下一代 Grok 模型预计明天发布——90% 概率。Elon 说模型目前只在 SpaceX、Tesla 与受信任合作伙伴内做 beta 测试。这是有限的内部／合作伙伴 beta，不是公开 beta 或全面上线，也没有新的公开发布日。Polymarket 的「明天」预测不是 Elon 的承诺。此时公开名称仍是 Grok 4.8；1.8T 后来以 Grok 5 落地。",
       "in_reply_to": "Polymarket"
+    },
+    {
+      "id": "leerob-2026-12-29",
+      "person": "leerob",
+      "url": "https://x.com/leerob/status/2138091427443749220",
+      "posted_at": "2026-12-29T20:54:54-05:00",
+      "quote": "Extremely impressed with Grok 4.8 so far during internal testing. Can't wait to get this model in your hands!",
+      "type": "tease",
+      "stamp": "new_promise",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": "elon-2026-12-30-grok5",
+      "note_en": "SpaceXSI-badged internal-testing note. Still using the Grok 4.8 name two days before the public Grok 5 beta. Not a ship date.",
+      "note_zh": "SpaceXSI 員工的內部測試紀錄。公開 Grok 5 beta 前兩天仍使用 Grok 4.8 這個名字。沒有發佈日。",
+      "note_zh_cn": "SpaceXSI 员工的内部测试记录。公开 Grok 5 beta 前两天仍使用 Grok 4.8 这个名字。没有发布日。"
+    },
+    {
+      "id": "elon-2026-12-30-grok5",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2138440381725319215",
+      "posted_at": "2026-12-30T20:01:31-05:00",
+      "quote": "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. \n\nMakes sense to call it Grok 5. \n\nWe have opened up usage of Grok 5 beta to a select number of users for feedback on what rough edges still need to be addressed.",
+      "type": "tease",
+      "stamp": "flipflop",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": "spacexsi-2026-12-31",
+      "note_en": "First Elon post in this log that drops the Grok 4.8 name and calls the new model Grok 5. Select-user beta, not a wide release. The 1.8T looped model this tracker followed never shipped as Grok 4.8.",
+      "note_zh": "本日誌中 Elon 首次放下 Grok 4.8 這個名字、改稱新模型為 Grok 5。少數用戶 beta，不是全面上線。本站追蹤的 1.8T looped 從未以 Grok 4.8 出貨。",
+      "note_zh_cn": "本日志中 Elon 首次放下 Grok 4.8 这个名字、改称新模型为 Grok 5。少数用户 beta，不是全面上线。本站追踪的 1.8T looped 从未以 Grok 4.8 出货。"
+    },
+    {
+      "id": "spacexsi-2026-12-31-news",
+      "person": "spacexsi",
+      "url": "https://x.ai/news/grok-5",
+      "posted_at": "2026-12-31T15:43:00-05:00",
+      "quote": "We're launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work.",
+      "type": "release",
+      "stamp": "landed",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Official SpaceXSI news post, Dec 31, 2026. Confirms Grok 5 is a 1.8 trillion parameter looped transformer, the first model on the new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. Launching in beta. docs.x.ai release notes checked the same day: no Grok 5 entry, so this news page is the official write-up.",
+      "note_zh": "SpaceXSI 官方新聞稿，2026.12.31。確認 Grok 5 是 1.8 兆參數 looped transformer，新 C++ 堆疊上的第一個模型，在 22 萬張 NVIDIA GPU 上訓練 11 天。以 beta 推出。同日查過 docs.x.ai 發佈紀錄：沒有 Grok 5 條目，故以這則新聞頁為官方書面紀錄。",
+      "note_zh_cn": "SpaceXSI 官方新闻稿，2026.12.31。确认 Grok 5 是 1.8 兆参数 looped transformer，新 C++ 堆叠上的第一个模型，在 22 万张 NVIDIA GPU 上训练 11 天。以 beta 推出。同日查过 docs.x.ai 发布记录：没有 Grok 5 条目，故以这则新闻页为官方书面记录。"
+    },
+    {
+      "id": "spacexsi-2026-12-31",
+      "person": "spacexsi",
+      "url": "https://x.com/SpaceXSI/status/2138737888007487986",
+      "posted_at": "2026-12-31T15:43:42-05:00",
+      "quote": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
+      "type": "release",
+      "stamp": "landed",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Official @SpaceXSI launch post. Public name is Grok 5. Limited beta, not a Grok 4.8 release. Delay clock freezes here: Nov 15 deadline → Dec 31 = 46 days.",
+      "note_zh": "@SpaceXSI 官方發佈文。公開名稱是 Grok 5。有限 beta，不是 Grok 4.8 發佈。延遲時鐘在此定格：11/15 截止日 → 12/31 ＝ 46 天。",
+      "note_zh_cn": "@SpaceXSI 官方发布文。公开名称是 Grok 5。有限 beta，不是 Grok 4.8 发布。延迟时钟在此定格：11/15 截止日 → 12/31 ＝ 46 天。"
+    },
+    {
+      "id": "aa-2026-12-31",
+      "person": "aa",
+      "url": "https://x.com/ArtificialAnlys/status/2138740972381184323",
+      "posted_at": "2026-12-31T15:55:58-05:00",
+      "quote": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models\n\nGrok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning\n\nCongratulations to @SpaceXSI and @ElonMusk on the release!\n\nKey takeaways\n\n➤ Grok 5 ranks #1 on AA-Briefcase: Grok 5 (max) scores 1822 Elo on AA-Briefcase, our benchmark for agentic knowledge work, slightly ahead of Claude Sonnet 5.5 (max)\n\n➤ Significantly improved Intelligence per dollar over Grok 4.7: At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)\n\n➤ The biggest gains come in terminal use: Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, substantial improvements over 13% and 25% for Grok 4.7 (xhigh)\n\n➤ Grok 5 is transparent and informative: Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%\n\nModel details\n\n➤ Context window: 500K tokens\n\n➤ Pricing: Split between standard ($2 input, $0.20 cached, $6 output / 1M tokens) and long context (>256K tokens; $4 input, $0.40 cached, $12 output / 1M tokens)\n\n➤ Cache discount: Increased from 75% for Grok 4.7 to 90% for Grok 5\n\n➤ Effort levels: low, medium, high, and max\n\n➤ Availability: Grok 5 is currently available upon request on the @SpaceXSI platform",
+      "type": "tease",
+      "stamp": "landed",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Independent eval receipt. AA lists 500K context, $2 / $0.20 / $6 per 1M tokens, long-context rates above 256K, effort levels low/medium/high/max, and availability upon request. Not a SpaceXSI ship-date promise.",
+      "note_zh": "獨立評測收據。AA 列出 500K 上下文、每 1M tokens $2 / $0.20 / $6、超過 256K 的長上下文費率、effort 為 low/medium/high/max，以及需申請才能使用。不是 SpaceXSI 發佈承諾。",
+      "note_zh_cn": "独立评测收据。AA 列出 500K 上下文、每 1M tokens $2 / $0.20 / $6、超过 256K 的长上下文费率、effort 为 low/medium/high/max，以及需申请才能使用。不是 SpaceXSI 发布承诺。"
+    },
+    {
+      "id": "leerob-2026-12-31",
+      "person": "leerob",
+      "url": "https://x.com/leerob/status/2138741602416001386",
+      "posted_at": "2026-12-31T15:58:28-05:00",
+      "quote": "I've been pleasantly surprised by Grok 5. It's dramatically better at coding, 3D, games, and has a really nice writing style.\n\nWe're opening up a beta to get more feedback before rolling it out to everyone. Check out the full evals below ↓",
+      "type": "tease",
+      "stamp": "landed",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "quoted_id": "aa-2026-12-31",
+      "note_en": "Same SpaceXSI engineer who called it Grok 4.8 on Dec 29. Now: Grok 5, beta first, everyone later. Quote-tweet of the Artificial Analysis launch thread.",
+      "note_zh": "同一位 12/29 還稱它 Grok 4.8 的 SpaceXSI 工程師。現在：Grok 5，先 beta，之後再全面開放。引用 Artificial Analysis 發佈串。",
+      "note_zh_cn": "同一位 12/29 还称它 Grok 4.8 的 SpaceXSI 工程师。现在：Grok 5，先 beta，之后再全面开放。引用 Artificial Analysis 发布串。"
+    },
+    {
+      "id": "rauchg-2026-12-31-beta",
+      "person": "rauchg",
+      "url": "https://x.com/rauchg/status/2138745027358831032",
+      "posted_at": "2026-12-31T16:12:05-05:00",
+      "quote": "I was able to test Grok 5 beta extensively pre-release on @fx.\n\nBy a huge margin the best SpaceXSI model ever. It has taste, it’s good at frontend, animation, WebGPU, data analysis…\n\n(Unsurprisingly?) great at math and physics simulations. Very fast, daily-driver-class model.",
+      "type": "tease",
+      "stamp": "landed",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Vercel CEO beta-tester note. Says he tested Grok 5 beta pre-release on @fx. Does not say Vercel or AI Gateway officially offers Grok 5.",
+      "note_zh": "Vercel CEO 的 beta 測試紀錄。說他在 @fx 上於預發佈階段大量測試 Grok 5 beta。並未說 Vercel 或 AI Gateway 官方提供 Grok 5。",
+      "note_zh_cn": "Vercel CEO 的 beta 测试记录。说他在 @fx 上于预发布阶段大量测试 Grok 5 beta。并未说 Vercel 或 AI Gateway 官方提供 Grok 5。"
+    },
+    {
+      "id": "vineeth-2026-12-31",
+      "person": "vineeth",
+      "url": "https://x.com/VineethSendil/status/2138746355203858560",
+      "posted_at": "2026-12-31T16:17:21-05:00",
+      "quote": "Excited to bring you Grok 5 🚀\n\nIt's the first model on our new C++ stack. 1.8T looped, trained in 11 days on 220k GPUs. \n\n- Terminal-Bench: 25.3% → 67.7%\n- FrontierSWE: 29.5% → 71.9%\n- GDPx: 4% → 30%\n- AA Index: 34 → 60\n- AA-Briefcase: 1628 → 1822 (#1)\n\nstill priced at $2/$6. lmk your thoughts!",
+      "type": "release",
+      "stamp": "landed",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "quoted_id": "spacexsi-2026-12-31",
+      "note_en": "Launch receipt that ties Grok 5 to the 1.8T looped model this tracker followed as Grok 4.8: first model on the new C++ stack, trained in 11 days on 220k GPUs. Quote-tweet of the official @SpaceXSI launch post.",
+      "note_zh": "發佈收據，把 Grok 5 對上本站原先追蹤為 Grok 4.8 的 1.8T looped：新 C++ 堆疊上的第一個模型，22 萬張 GPU、11 天訓練完成。引用 @SpaceXSI 官方發佈文。",
+      "note_zh_cn": "发布收据，把 Grok 5 对上本站原先追踪为 Grok 4.8 的 1.8T looped：新 C++ 堆叠上的第一个模型，22 万张 GPU、11 天训练完成。引用 @SpaceXSI 官方发布文。"
+    },
+    {
+      "id": "elon-2026-12-31-rsi",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2138751939575746665",
+      "posted_at": "2026-12-31T16:39:33-05:00",
+      "quote": "Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so. \n\nAs with Tesla making all its patents open source and SpaceX launching even directly competitive satellite constellations, we believe in helping others in our fields. \n\nhttps://frontier-rsi.org",
+      "type": "tease",
+      "stamp": "landed",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Launch-day capability claim under the Grok 5 name. No Grok 4.8 mention. Limited beta already open.",
+      "note_zh": "發佈日能力宣稱，使用 Grok 5 這個名字。沒再提 Grok 4.8。有限 beta 已開放。",
+      "note_zh_cn": "发布日能力宣称，使用 Grok 5 这个名字。没再提 Grok 4.8。有限 beta 已开放。"
+    },
+    {
+      "id": "rauchg-2026-12-31-webgl",
+      "person": "rauchg",
+      "url": "https://x.com/rauchg/status/2138758428969615707",
+      "posted_at": "2026-12-31T17:05:20-05:00",
+      "quote": "I asked Grok 5 to make me a realtime visualization of our @vercel AI Gateway dataset to illustrate token distributions.\n\nIt produced highly optimal WebGL code with no libraries or frameworks. It synthesizes the sand sound in realtime from the number of grains landing.\n\nNotice the hover effect. It's \"hit-testing\" live on the GPU by having the shader encode both visible sand and hidden IDs for each lab.\n\nIt's hard to explain how cool all this is. It takes exponentially more time to understand the code than to produce it, given how optimal and brilliant many of the details are.",
+      "type": "tease",
+      "stamp": "landed",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Rauch asked Grok 5 to visualize a Vercel AI Gateway dataset and posted the resulting WebGL demo. This is a tester receipt, not a claim that Vercel or AI Gateway officially offers Grok 5.",
+      "note_zh": "Rauch 請 Grok 5 視覺化一份 Vercel AI Gateway 資料集，並貼出產出的 WebGL demo。這是測試者收據，不是宣稱 Vercel 或 AI Gateway 官方提供 Grok 5。",
+      "note_zh_cn": "Rauch 请 Grok 5 可视化一份 Vercel AI Gateway 数据集，并贴出产出的 WebGL demo。这是测试者收据，不是宣称 Vercel 或 AI Gateway 官方提供 Grok 5。"
+    },
+    {
+      "id": "elon-2027-01-01-beta",
+      "person": "elon",
+      "url": "https://x.com/elonmusk/status/2139127433043341772",
+      "posted_at": "2027-01-01T17:31:37-05:00",
+      "quote": "Grok 5 Beta now expanding from 1k to 10k users. We appreciate all the critical feedback! Bug fixes are landing many times per day. \n\nImprovements are in work across the board. Better game graphics and sound landing later this week.",
+      "type": "release",
+      "stamp": "landed",
+      "promised_window": null,
+      "outcome": "n/a",
+      "superseded_by": null,
+      "note_en": "Limited beta expansion: 1k → 10k users. Still Grok 5, still a beta. The Grok 4.8 name never shipped.",
+      "note_zh": "有限 beta 擴張：1k → 10k 用戶。仍然是 Grok 5，仍然是 beta。Grok 4.8 這個名字從未出貨。",
+      "note_zh_cn": "有限 beta 扩张：1k → 10k 用户。仍然是 Grok 5，仍然是 beta。Grok 4.8 这个名字从未出货。"
     }
-  ]
+  ],
+  "shipped_as": "Grok 5"
 }

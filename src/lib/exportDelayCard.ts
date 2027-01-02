@@ -170,7 +170,7 @@ export async function renderDelayShareCard(
       ctx.fillRect(x, solidTop, barWidth, solidHeight)
       drawStripedCap(ctx, x, capTop, barWidth, capHeight)
     } else {
-      const mute = index === 1 ? '#71717a' : '#52525b'
+      const mute = bar.countFromDeadline ? '#fafafa' : index === 1 ? '#71717a' : '#52525b'
       ctx.fillStyle = mute
       ctx.fillRect(x, solidTop, barWidth, solidHeight)
     }
